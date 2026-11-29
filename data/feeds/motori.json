@@ -1,7 +1,31 @@
 {
   "category": "motori",
-  "updated": "2026-11-29T00:04:53.6662631Z",
+  "updated": "2026-11-29T07:14:14.0402621Z",
   "items": [
+    {
+      "id": "insideevs:2159ba6fb9c6",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Tesla, il nuovo chip AI5 va ai robot e le auto restano indietro",
+      "url": "https://insideevs.it/news/817073/tesla-ai5-optimus-auto/",
+      "image": "https://cdn.motor1.com/images/mgl/nA846o/s3/tesla-il-nuovo-chip-ai5-va-ai-robot-e-le-auto-restano-indietro.jpg",
+      "summary": "La scelta di tenere AI4 sulle Tesla incrocia la capacità produttiva a 3 nanometri di Global Unichip e TSMC",
+      "date": "2026-11-29T06:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:e2825ba71d82",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "BMW 750iL E38, il fascino del V12 e di una Serie 7 senza tempo",
+      "url": "https://it.motor1.com/news/817002/bmw-serie7-e38/",
+      "image": "https://cdn.motor1.com/images/mgl/7Z11kP/s3/bmw-750il-1994-2001-e38-im-fahrbericht.jpg",
+      "summary": "La BMW 750iL E38 è una delle ammiraglie più affascinanti della storia. Scopriamo il suo V12 da 326 CV, gli interni e come si guida oggi",
+      "date": "2026-11-29T06:00:00.0000000Z"
+    },
     {
       "id": "vaielettrico:e3465143caa1",
       "sourceId": "vaielettrico",
@@ -171,18 +195,6 @@
       "date": "2026-11-28T07:30:58.0000000Z"
     },
     {
-      "id": "motor1:e441e1fa7e4f",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Land Rover multicolore vale 151.000 euro",
-      "url": "https://it.motor1.com/news/813851/land-rover-defender-wotherspoon/",
-      "image": "https://cdn.motor1.com/images/mgl/rK6jWV/s3/land-rover-series-ii-art-car-by-sean-wotherspoon-1959.jpg",
-      "summary": "Sean Wotherspoon trasforma una Series II in un esemplare multicolore: interni rivisti, cerchi Wolf e un’ispirazione \"Arlecchino\"",
-      "date": "2026-11-28T06:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:9bb24946be3e",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -192,6 +204,18 @@
       "url": "https://insideevs.it/news/817067/auto-elettriche-ibride-emissioni-consumi/",
       "image": "https://cdn.motor1.com/images/mgl/P3VLW8/s3/green-ncap-quali-auto-sono-piu-efficienti.jpg",
       "summary": "La Ford Puma Gen-E conquista il 96% nei test di efficienza, dimostrando che anche in inverno si possono contenere i consumi",
+      "date": "2026-11-28T06:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:e441e1fa7e4f",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La Land Rover multicolore vale 151.000 euro",
+      "url": "https://it.motor1.com/news/813851/land-rover-defender-wotherspoon/",
+      "image": "https://cdn.motor1.com/images/mgl/rK6jWV/s3/land-rover-series-ii-art-car-by-sean-wotherspoon-1959.jpg",
+      "summary": "Sean Wotherspoon trasforma una Series II in un esemplare multicolore: interni rivisti, cerchi Wolf e un’ispirazione \"Arlecchino\"",
       "date": "2026-11-28T06:00:00.0000000Z"
     },
     {
@@ -291,18 +315,6 @@
       "date": "2026-11-27T17:00:23.0000000Z"
     },
     {
-      "id": "motor1:01a984f3d3bc",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Arriva l'Euro 7, cosa è e cosa cambia per le auto",
-      "url": "https://it.motor1.com/features/817069/euro-7-omologazione-cosa-quando-auto/",
-      "image": "https://cdn.motor1.com/images/mgl/BX10Q6/s3/auto-euro-7.jpg",
-      "summary": "Dal 29 novembre 2026 entrerà in vigore la normativa Euro 7 per le auto, ecco cosa sapere",
-      "date": "2026-11-27T17:00:00.0000000Z"
-    },
-    {
       "id": "motor1:b1d04f13d096",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -312,6 +324,18 @@
       "url": "https://it.motor1.com/news/817052/test-green-ncap-ibride-elettriche/",
       "image": "https://cdn.motor1.com/images/mgl/P3VLW8/s3/green-ncap-quali-auto-sono-piu-efficienti.jpg",
       "summary": "Green NCAP mette a confronto quattro SUV elettrici e ibridi plug-in, analizzandone consumi, efficienza ed emissioni ambientali",
+      "date": "2026-11-27T17:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:01a984f3d3bc",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Arriva l'Euro 7, cosa è e cosa cambia per le auto",
+      "url": "https://it.motor1.com/features/817069/euro-7-omologazione-cosa-quando-auto/",
+      "image": "https://cdn.motor1.com/images/mgl/BX10Q6/s3/auto-euro-7.jpg",
+      "summary": "Dal 29 novembre 2026 entrerà in vigore la normativa Euro 7 per le auto, ecco cosa sapere",
       "date": "2026-11-27T17:00:00.0000000Z"
     },
     {
@@ -423,18 +447,6 @@
       "date": "2026-11-27T14:00:00.0000000Z"
     },
     {
-      "id": "motor1:8802903007a9",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Ford GT41 è pronta a sfidare Ferrari, Toyota e le altre Hypercar a Le Mans",
-      "url": "https://it.motor1.com/news/817022/ford-gt41-hypercar-wec/",
-      "image": "https://cdn.motor1.com/images/mgl/NG6EwY/s3/ford-gt41-hypercar-2027.jpg",
-      "summary": "Ford svela la GT41, la nuova Hypercar ibrida con cui tornerà a Le Mans nel 2027 per puntare alla vittoria assoluta nella gara",
-      "date": "2026-11-27T14:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:7a895109f6d6",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -517,18 +529,6 @@
       "image": "https://cdn.motor1.com/images/mgl/0epk9j/s3/volvo-cars-is-training-aeon-humanoid-robots-for-future-work-in-factories.jpg",
       "summary": "Le prime unità Aeon sono in fase di addestramento nella fabbrica belga di Ghent. Il passo successivo è assegnare loro un vero lavoro.",
       "date": "2026-11-26T14:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:66576142e6d3",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Quanto influisce il freddo sull'autonomia EV? La classifica 2026",
-      "url": "https://insideevs.it/news/816845/autonomia-ev-freddo-test-2026/",
-      "image": "https://cdn.motor1.com/images/mgl/L36b4R/s3/autonomia-residua-al-freddo-la-classifica-2026.jpg",
-      "summary": "Tutte le auto perdono autonomia quando la temperatura scende sotto zero, ma alcune EV lo gestiscono meglio di altre.",
-      "date": "2026-11-26T12:00:00.0000000Z"
     }
   ]
 }
