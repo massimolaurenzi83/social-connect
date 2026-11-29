@@ -1,7 +1,19 @@
 {
   "category": "libri",
-  "updated": "2026-11-29T07:14:13.9390113Z",
+  "updated": "2026-11-29T16:21:01.4844147Z",
   "items": [
+    {
+      "id": "illibraio:8394de2497fd",
+      "sourceId": "illibraio",
+      "source": "Il Libraio",
+      "platform": "rss",
+      "category": "libri",
+      "title": "“La balena in collina”, una libreria gestita da madre e figlio: la storia da Pino Torinese",
+      "url": "https://www.illibraio.it/news/librerie/la-balena-in-collina-libreria-1513296/",
+      "image": null,
+      "summary": "Da circa un anno, a Pino Torinese, ha aperto \"La balena in collina\", una libreria gestita da madre e figlio, accomunati dalla passione per la lettura: Barbara (amante dell'arte) e Michele (appassionato di fumetti). Il...",
+      "date": "2026-11-29T05:58:09.0000000Z"
+    },
     {
       "id": "illibraio:0cc37923ac9f",
       "sourceId": "illibraio",
@@ -12,19 +24,31 @@
       "url": "https://www.illibraio.it/news/dautore/spazzatura-simon-pare-poupart-1507855/",
       "image": null,
       "summary": "\"Spesso le contingenze socioeconomiche impediscono alle persone di dedicarsi alla professione che vorrebbero svolgere. Molti netturbini si avvicinano a questo lavoro in modo occasionale…\". Non è così per il canadese S...",
-      "date": "2026-11-28T02:50:39.0000000Z"
+      "date": "2026-11-29T05:51:39.0000000Z"
     },
     {
-      "id": "illibraio:8394de2497fd",
+      "id": "illibraio:e541944cc650",
       "sourceId": "illibraio",
       "source": "Il Libraio",
       "platform": "rss",
       "category": "libri",
-      "title": "“La balena in collina”: a Pino Torinese una libreria gestita da madre e figlio",
-      "url": "https://www.illibraio.it/news/librerie/la-balena-in-collina-libreria-1513296/",
+      "title": "“Cos’altro hai combinato, Gary”: il doloroso memoir di John Niven sulla morte del fratello",
+      "url": "https://www.illibraio.it/news/narrativa/memoir-john-niven-fratello-1511705/",
       "image": null,
-      "summary": "Da circa un anno, a Pino Torinese, ha aperto \"La balena in collina\", libreria gestita da Barbara (amante dell'arte) e Michele (appassionato di fumetti), madre e figlio, accomunati dalla passione per la lettura. Il neg...",
-      "date": "2026-11-28T01:58:09.0000000Z"
+      "summary": "Straziante, onesto e drammaticamente vero: \"Cos'altro hai combinato, Gary\" è il primo memoir dello scrittore scozzese John Niven. Un libro dedicato alla scomparsa del fratello Gary, che ripercorre la gioventù a Irvine...",
+      "date": "2026-11-29T02:07:05.0000000Z"
+    },
+    {
+      "id": "illibraio:9549966bdd57",
+      "sourceId": "illibraio",
+      "source": "Il Libraio",
+      "platform": "rss",
+      "category": "libri",
+      "title": "“Solaris”: a Roma una nuova scuola di scrittura (che propone anche manuali)",
+      "url": "https://www.illibraio.it/news/editoria/solaris-nuova-scuola-di-scrittura-1514905/",
+      "image": null,
+      "summary": "12 docenti e un piano di studi personalizzato: \"Solaris - Il pianeta di chi scrive\" è una nuova scuola di scrittura, diretta (a Roma) da Giorgia Tribuiani e vicediretta da Elisabetta Foresti, che si rivolge \"non a chi...",
+      "date": "2026-11-29T00:52:28.0000000Z"
     },
     {
       "id": "illibraio:7ab38e4c25fe",
@@ -85,30 +109,6 @@
       "image": null,
       "summary": "Quali sono i nuovi libri da leggere nel corso dell'autunno 2026? Quali le novità da non mancare? Nel nostro speciale (in costante aggiornamento), oltre 260 consigli per tutti i gusti e le età, selezionati tra le ultim...",
       "date": "2026-11-27T08:18:17.0000000Z"
-    },
-    {
-      "id": "illibraio:009db7e744c0",
-      "sourceId": "illibraio",
-      "source": "Il Libraio",
-      "platform": "rss",
-      "category": "libri",
-      "title": "5 libri per (ri)scoprire la vita e il pensiero dell’autrice tedesca Christa Wolf",
-      "url": "https://www.illibraio.it/news/narrativa/christa-wolf-libri-1512759/",
-      "image": null,
-      "summary": "Dall'ascesa del nazismo alla nascita della DDR, fino ad arrivare alla caduta del Muro di Berlino e alla riunificazione delle due Germanie, la vita e le opere di Christa Wolf (1929-2011) sono state legate a doppio filo...",
-      "date": "2026-11-27T02:48:31.0000000Z"
-    },
-    {
-      "id": "illibraio:7118d5b2a547",
-      "sourceId": "illibraio",
-      "source": "Il Libraio",
-      "platform": "rss",
-      "category": "libri",
-      "title": "C’è una nuova libreria nel centro storico di Teramo, e ospiterà gruppi di lettura",
-      "url": "https://www.illibraio.it/news/librerie/libreria-ubik-teramo-1514347/",
-      "image": null,
-      "summary": "Nel centro di Teramo c'è una nuova libreria Ubik. Accoglie narrativa, saggistica, fumetti, manga, graphic novel, romance e libri per bambine e bambini, ma anche prodotti di cartoleria. E punta a diventare un riferimen...",
-      "date": "2026-11-27T01:57:39.0000000Z"
     }
   ]
 }
