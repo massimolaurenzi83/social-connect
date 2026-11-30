@@ -1,7 +1,79 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-11-30T03:46:44.8663872Z",
+  "updated": "2026-11-30T14:36:48.3799399Z",
   "items": [
+    {
+      "id": "cybersecurity360:225e52049864",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Artex, l’AI al servizio dei cyber criminali: vecchie tecniche di attacco a velocità macchina",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/artex-lai-al-servizio-dei-cyber-criminali-vecchie-tecniche-di-attacco-a-velocita-macchina/",
+      "image": null,
+      "summary": "Bastano cinque minuti a un agente AI per passare da una credenziale esposta su GitHub all'esfiltrazione di dati da Azure. Il caso Artex mostra come l'automazione offensiva amplifichi rischi già noti: credenziali espos...",
+      "date": "2026-11-30T13:30:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:86227ca686a4",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Come la caccia al bug nelle patch software rischia di creare nuove vulnerabilità",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/come-la-caccia-al-bug-nelle-patch-software-rischia-di-creare-nuove-vulnerabilita/",
+      "image": null,
+      "summary": "Il conteggio numerico delle correzioni negli aggiornamenti software non è un indice di sicurezza, ma un fattore di entropia che rischia di introdurre gravi regressioni nei sistemi aziendali e fornire un vantaggio agli...",
+      "date": "2026-11-30T11:30:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:d34da5a0c0a5",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Shadow AI: quando le aziende perdono il controllo su come prendono le decisioni",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/shadow-ai-quando-le-aziende-perdono-il-controllo-su-come-prendono-le-decisioni/",
+      "image": null,
+      "summary": "Se lo shadow IT rende opaco il luogo in cui si svolge un processo, la shadow AI rischia di rendere invisibile il modo in cui si formano le decisioni. Per le organizzazioni, la vera sfida non è vietare gli strumenti di...",
+      "date": "2026-11-30T11:15:47.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6df95b3ef222",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Con l’architettura agentica di Chrome Enterprise il browser è un’altra cosa",
+      "url": "https://www.cybersecurity360.it/outlook/larchitettura-agentica-di-chrome-enterprise-che-rivoluziona-il-browser/",
+      "image": null,
+      "summary": "Google ha dettagliato le difese multilivello per gli agenti in Chrome e le ha collocate nell’offerta a pagamento. Il browser smette di essere un client e diventa un perimetro con identità, permessi e registri. Nunzio ...",
+      "date": "2026-11-30T09:38:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:322e4b5bd6be",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Attacco al Ministero della Cultura, sottratti dati e hash delle password",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-al-ministero-della-cultura-sottratti-dati-e-hash-delle-password/",
+      "image": null,
+      "summary": "Il Ministero della Cultura ha rilevato un attacco informatico il 24 novembre 2026: sottratti dati del sistema documentale e hash delle password di alcuni utenti. L’amministrazione invita a cambiare le credenziali e ad...",
+      "date": "2026-11-30T08:48:08.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6e534fa77cff",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Black Friday Proton VPN Plus: sconto del 75% a 2,49 euro al mese per 2 anni su 10 dispositivi in oltre 140 Paesi",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/black-friday-proton-vpn-plus-sconto-75-per-cento-2-anni/",
+      "image": null,
+      "summary": "La promozione Black Friday di Proton VPN Plus propone uno sconto del 75%, con un canone di 2,49 euro al mese per due anni. Il servizio protegge la connessione, nasconde l'indirizzo IP e permette di accedere a contenut...",
+      "date": "2026-11-30T07:56:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:0a2a38055f52",
       "sourceId": "cybersecurity360",
@@ -49,78 +121,6 @@
       "image": null,
       "summary": "Hacker non identificati hanno violato Cloud One, la piattaforma multicloud dell’US Air Force. Il possibile accesso al piano di controllo, il blocco degli aggiornamenti e la natura dei dati ospitati alimentano i timori...",
       "date": "2026-11-27T15:32:32.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d8e4982d875e",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Oggi day one, domani co… lto impreparato",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/oggi-day-one-domani-co-lto-impreparato/",
-      "image": null,
-      "summary": "Saper guardare oltre il primo giorno d'implementazione di un software è fondamentale, soprattutto in tempi di accelerazione digitale in cui spesso il possibile problema del patching o si rinvia o non si affronta, espo...",
-      "date": "2026-11-27T15:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:91b0290186f9",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "NFS2ROOT, falla critica nel kernel Linux da dodici anni: come difendersi",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/nfs2root-falla-critica-nel-kernel-linux-da-dodici-anni-come-difendersi/",
-      "image": null,
-      "summary": "Una falla nel server NFS del kernel Linux, presente dal 2014, può consentire accesso remoto con privilegi di root. La ricerca OpenSec e gli aggiornamenti delle distribuzioni chiariscono quali sistemi sono esposti, com...",
-      "date": "2026-11-27T12:14:46.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:b7a9d6860fce",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Gmail e Outlook, i nuovi malware che rubano la posta dal browser",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/gmail-e-outlook-i-nuovi-malware-che-rubano-la-posta-dal-browser/",
-      "image": null,
-      "summary": "Due ricerche di Bitdefender e Gen Threat Labs documentano malware che intercettano Gmail e Outlook attraverso estensioni malevole dei browser. SYS010 punta anche agli account Meta Business, mentre Remus può riprendere...",
-      "date": "2026-11-27T11:27:31.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:a7ec2b2b0e1f",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Attacchi con agenti AI, il caso ARTEX e il nuovo rischio per le imprese",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/attacchi-con-agenti-ai-il-caso-artex-e-il-nuovo-rischio-per-le-imprese/",
-      "image": null,
-      "summary": "L'ACN ha rilevato campagne di cyber attacchi con agenti AI in Italia e cita ARTEX, già usato in operazioni internazionali. Le intrusioni nelle infrastrutture statunitensi ed europee mostrano perché imprese e PA devono...",
-      "date": "2026-11-27T11:04:21.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:b5f0571f5b7c",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Black Friday Proton Unlimited: sconto del 50% a 6,49 euro al mese con 500 GB di cloud crittografato, Proton VPN, Mail e Pass",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/black-friday-proton-unlimited-sconto-50-per-cento/",
-      "image": null,
-      "summary": "Proton propone per il Black Friday uno sconto del 50% sul piano annuale Unlimited. Il prezzo scende a 6,49 euro mensili, con 500 GB di spazio cloud e accesso ai principali servizi crittografati della suite L'articolo ...",
-      "date": "2026-11-27T10:44:27.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:487499f30237",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Lo stesso dato, personale per uno e non per l’altro: cosa cambia con la riforma del GDPR",
-      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/lo-stesso-dato-personale-per-uno-e-non-per-laltro-cosa-cambia-con-la-riforma-del-gdpr/",
-      "image": null,
-      "summary": "Il Digital Omnibus lascia invariata la definizione di dato personale del GDPR, ma il Consiglio UE propone di disciplinare la pseudonimizzazione con il nuovo articolo 25a. Dalla giurisprudenza europea alle linee guida ...",
-      "date": "2026-11-27T09:05:48.0000000Z"
     }
   ]
 }
