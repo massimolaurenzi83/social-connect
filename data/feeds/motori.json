@@ -1,7 +1,19 @@
 {
   "category": "motori",
-  "updated": "2026-11-29T22:46:29.8953823Z",
+  "updated": "2026-11-30T03:46:44.8560009Z",
   "items": [
+    {
+      "id": "motor1:5bd8168e7898",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Ram Rampage, dal Brasile con furore. La prova? Meglio il diesel della Rebel",
+      "url": "https://it.motor1.com/reviews/817124/ram-rampage-2027-rebel-rt-prova/",
+      "image": "https://cdn.motor1.com/images/mgl/lE4Rkg/s3/ram-rampage-2027-la-prova-su-strada.jpg",
+      "summary": "Ho provato Ram Rampage Rebel e R/T: il diesel da 200 CV batte, a mio avviso, il benzina da 272 CV, ottimo in fuori e comodo su strada",
+      "date": "2026-11-29T23:01:00.0000000Z"
+    },
     {
       "id": "hdmotori:c5d7d59ebc5f",
       "sourceId": "hdmotori",
@@ -99,18 +111,6 @@
       "date": "2026-11-29T08:00:49.0000000Z"
     },
     {
-      "id": "insideevs:2159ba6fb9c6",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Tesla, il nuovo chip AI5 va ai robot e le auto restano indietro",
-      "url": "https://insideevs.it/news/817073/tesla-ai5-optimus-auto/",
-      "image": "https://cdn.motor1.com/images/mgl/nA846o/s3/tesla-il-nuovo-chip-ai5-va-ai-robot-e-le-auto-restano-indietro.jpg",
-      "summary": "La scelta di tenere AI4 sulle Tesla incrocia la capacità produttiva a 3 nanometri di Global Unichip e TSMC",
-      "date": "2026-11-29T06:00:00.0000000Z"
-    },
-    {
       "id": "motor1:e2825ba71d82",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -120,6 +120,18 @@
       "url": "https://it.motor1.com/news/817002/bmw-serie7-e38/",
       "image": "https://cdn.motor1.com/images/mgl/7Z11kP/s3/bmw-750il-1994-2001-e38-im-fahrbericht.jpg",
       "summary": "La BMW 750iL E38 è una delle ammiraglie più affascinanti della storia. Scopriamo il suo V12 da 326 CV, gli interni e come si guida oggi",
+      "date": "2026-11-29T06:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:2159ba6fb9c6",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Tesla, il nuovo chip AI5 va ai robot e le auto restano indietro",
+      "url": "https://insideevs.it/news/817073/tesla-ai5-optimus-auto/",
+      "image": "https://cdn.motor1.com/images/mgl/nA846o/s3/tesla-il-nuovo-chip-ai5-va-ai-robot-e-le-auto-restano-indietro.jpg",
+      "summary": "La scelta di tenere AI4 sulle Tesla incrocia la capacità produttiva a 3 nanometri di Global Unichip e TSMC",
       "date": "2026-11-29T06:00:00.0000000Z"
     },
     {
@@ -279,18 +291,6 @@
       "date": "2026-11-28T08:00:51.0000000Z"
     },
     {
-      "id": "motor1:e441e1fa7e4f",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Land Rover multicolore vale 151.000 euro",
-      "url": "https://it.motor1.com/news/813851/land-rover-defender-wotherspoon/",
-      "image": "https://cdn.motor1.com/images/mgl/rK6jWV/s3/land-rover-series-ii-art-car-by-sean-wotherspoon-1959.jpg",
-      "summary": "Sean Wotherspoon trasforma una Series II in un esemplare multicolore: interni rivisti, cerchi Wolf e un’ispirazione \"Arlecchino\"",
-      "date": "2026-11-28T06:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:9bb24946be3e",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -300,6 +300,18 @@
       "url": "https://insideevs.it/news/817067/auto-elettriche-ibride-emissioni-consumi/",
       "image": "https://cdn.motor1.com/images/mgl/P3VLW8/s3/green-ncap-quali-auto-sono-piu-efficienti.jpg",
       "summary": "La Ford Puma Gen-E conquista il 96% nei test di efficienza, dimostrando che anche in inverno si possono contenere i consumi",
+      "date": "2026-11-28T06:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:e441e1fa7e4f",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La Land Rover multicolore vale 151.000 euro",
+      "url": "https://it.motor1.com/news/813851/land-rover-defender-wotherspoon/",
+      "image": "https://cdn.motor1.com/images/mgl/rK6jWV/s3/land-rover-series-ii-art-car-by-sean-wotherspoon-1959.jpg",
+      "summary": "Sean Wotherspoon trasforma una Series II in un esemplare multicolore: interni rivisti, cerchi Wolf e un’ispirazione \"Arlecchino\"",
       "date": "2026-11-28T06:00:00.0000000Z"
     },
     {
@@ -351,18 +363,6 @@
       "date": "2026-11-27T17:19:04.0000000Z"
     },
     {
-      "id": "motor1:b1d04f13d096",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Auto elettriche e ibride plug-in, ecco quali inquinano e consumano meno",
-      "url": "https://it.motor1.com/news/817052/test-green-ncap-ibride-elettriche/",
-      "image": "https://cdn.motor1.com/images/mgl/P3VLW8/s3/green-ncap-quali-auto-sono-piu-efficienti.jpg",
-      "summary": "Green NCAP mette a confronto quattro SUV elettrici e ibridi plug-in, analizzandone consumi, efficienza ed emissioni ambientali",
-      "date": "2026-11-27T17:00:00.0000000Z"
-    },
-    {
       "id": "motor1:01a984f3d3bc",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -372,6 +372,18 @@
       "url": "https://it.motor1.com/features/817069/euro-7-omologazione-cosa-quando-auto/",
       "image": "https://cdn.motor1.com/images/mgl/BX10Q6/s3/auto-euro-7.jpg",
       "summary": "Dal 29 novembre 2026 entrerà in vigore la normativa Euro 7 per le auto, ecco cosa sapere",
+      "date": "2026-11-27T17:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:b1d04f13d096",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Auto elettriche e ibride plug-in, ecco quali inquinano e consumano meno",
+      "url": "https://it.motor1.com/news/817052/test-green-ncap-ibride-elettriche/",
+      "image": "https://cdn.motor1.com/images/mgl/P3VLW8/s3/green-ncap-quali-auto-sono-piu-efficienti.jpg",
+      "summary": "Green NCAP mette a confronto quattro SUV elettrici e ibridi plug-in, analizzandone consumi, efficienza ed emissioni ambientali",
       "date": "2026-11-27T17:00:00.0000000Z"
     },
     {
@@ -420,18 +432,6 @@
       "url": "https://insideevs.it/news/817026/auto-elettriche-europa-quote-co2/",
       "image": "https://cdn.motor1.com/images/mgl/vx7bKQ/s3/auto-elettriche-francia-e-germania-volano-l-italia-resta-ferma-all-8.jpg",
       "summary": "La quota elettrica sale al 32% in Francia e al 29% in Germania. L'Italia cresce di tre punti, ma rimane molto lontana dalle due potenze",
-      "date": "2026-11-27T16:00:00.0000000Z"
-    },
-    {
-      "id": "motor1:eba99c2f41ac",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Arval, il noleggio che si è trasformato in un ecosistema di servizi",
-      "url": "https://it.motor1.com/features/817062/arval-servizi-noleggio/",
-      "image": "https://cdn.motor1.com/images/mgl/eoWmkP/s3/arval-servizi-e-proattivita-nel-futuro-del-noleggio.jpg",
-      "summary": "Da società di noleggio a fornitore di mobilità a 360°: ecco come funzionano i servizi Arval, uno per uno, per privati e aziende",
       "date": "2026-11-27T16:00:00.0000000Z"
     },
     {
