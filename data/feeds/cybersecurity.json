@@ -1,7 +1,103 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-01T05:03:39.5101105Z",
+  "updated": "2026-12-01T23:44:17.1031673Z",
   "items": [
+    {
+      "id": "cybersecurity360:4ea387f7cd3c",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cloud e AI, l’Europa sarà competitiva solo con regole comuni e verificabili",
+      "url": "https://www.cybersecurity360.it/legal/cloud-e-ai-leuropa-sara-competitiva-solo-con-regole-comuni-e-verificabili/",
+      "image": null,
+      "summary": "La risposta al rischio di frammentazione è un unico quadro europeo di sovranità, che valuti i servizi su criteri espliciti e misurabili: dove risiedono i dati, chi può accedervi, come è protetta la catena di fornitura...",
+      "date": "2026-12-01T16:02:20.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:45129554f6fb",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Attacchi informatici con AI: i casi in Regno Unito, Canada e Stati Uniti",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/attacchi-informatici-con-ai-i-casi-in-regno-unito-canada-e-stati-uniti/",
+      "image": null,
+      "summary": "Regno Unito, Canada e College Board negli Stati Uniti segnalano incidenti informatici in cui è coinvolta o sospettata l’AI, dopo il caso della Commissione europea. Gli attacchi informatici con AI mettono sotto pressio...",
+      "date": "2026-12-01T15:00:37.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:aa27193981c9",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Endpoint security: come proteggere i perimetri aziendali nell’era dell’AI",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/endpoint-security-come-proteggere-i-perimetri-aziendali-nellera-dellai/",
+      "image": null,
+      "summary": "Dalle credenziali compromesse agli infostealer, fino al ransomware e alle campagne di social engineering potenziate dall'intelligenza artificiale: come evolvono le minacce agli endpoint aziendali e quali controlli per...",
+      "date": "2026-12-01T11:12:17.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:921b61caa8a7",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber Monday NordVPN: sconto del 78% da 2,99 euro al mese, 3 mesi extra e garanzia di rimborso di 30 giorni",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/cyber-monday-nordvpn-continua-sconto-78-per-cento-3-mesi-extra/",
+      "image": null,
+      "summary": "Il Cyber Monday NordVPN propone uno sconto del 78%, con abbonamento da 2,99 euro al mese e tre mesi aggiuntivi. L'offerta comprende funzionalità avanzate per la privacy, la protezione dai malware e il blocco del phish...",
+      "date": "2026-12-01T09:31:27.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:015cd2667e17",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber security e PMI: come proteggere le piccole imprese dai rischi di rete",
+      "url": "https://www.cybersecurity360.it/corsi-cybersecurity/cybersecurity/cyber-security-e-pmi-come-proteggere-le-piccole-imprese-dai-rischi-di-rete/",
+      "image": null,
+      "summary": "L'interconnessione dei mercati rende le PMI un bersaglio strategico per gli attacchi informatici. L'analisi dei costi di gestione, delle minacce globali e dell'efficacia dei servizi gestiti per garantire la sicurezza ...",
+      "date": "2026-12-01T09:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:7ec505daf32e",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Automotive, la minaccia cyber passa dalle officine: falsi software diagnostici su GitHub",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/automotive-la-minaccia-cyber-passa-dalle-officine-falsi-software-diagnostici-su-github/",
+      "image": null,
+      "summary": "Per colpire le infrastrutture digitali dei costruttori automobilistici potrebbe bastare compromettere il computer di un'officina. La campagna individuata da Upstream, basata su falsi software diagnostici pubblicati su...",
+      "date": "2026-12-01T08:30:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:57b0b9ee1253",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "L’AI di Anthropic dimostra I limiti della crittografia post-quantistica: cosa cambia",
+      "url": "https://www.cybersecurity360.it/quantum-computing/claude-mette-alla-prova-la-crittografia-post-quantistica-cosa-cambia/",
+      "image": null,
+      "summary": "Anthropic ha pubblicato quattro studi sui reticoli con risultati ottenuti da Claude. La crittografia post quantistica si mostra meno sicura del precisgo. Il gruppo di esperti CIRG esclude una violazione pratica degli ...",
+      "date": "2026-12-01T08:00:56.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6afd4f54d396",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "DPIA: come costruire la valutazione d’impatto tra GDPR e AI Act",
+      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/dpia-come-costruire-la-valutazione-dimpatto-tra-gdpr-e-ai-act/",
+      "image": null,
+      "summary": "Un modulo compilato una volta per tutte non è una DPIA. La valutazione d'impatto richiede metodo, verifiche e aggiornamenti. Il raccordo con LIA e FRIA consente di costruire un sistema di valutazioni preventive coeren...",
+      "date": "2026-12-01T07:30:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:682bfd849d00",
       "sourceId": "cybersecurity360",
@@ -25,102 +121,6 @@
       "image": null,
       "summary": "La cyber sicurezza italiana non ha un unico titolare istituzionale, ma si fonda sulla complementarità delle competenze. Il protocollo DORA con la Guardia di Finanza offre l'occasione per riflettere sulla vera sfida de...",
       "date": "2026-11-30T16:30:54.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:c3c1d9311eee",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Catena del freddo: dagli ospedali ai supermercati, l’Italia scopre la sua fragilità cyber",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/catena-del-freddo-dagli-ospedali-ai-supermercati-litalia-scopre-la-sua-fragilita-cyber/",
-      "image": null,
-      "summary": "Dopo gli attacchi informatici alla catena del freddo in Europa, una ricerca di Abissi Group fotografa l'esposizione italiana: 811 indirizzi IP rendono accessibili online sistemi di controllo della refrigerazione. Una ...",
-      "date": "2026-11-30T15:07:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:225e52049864",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Artex, l’AI al servizio dei cyber criminali: vecchie tecniche di attacco a velocità macchina",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/artex-lai-al-servizio-dei-cyber-criminali-vecchie-tecniche-di-attacco-a-velocita-macchina/",
-      "image": null,
-      "summary": "Bastano cinque minuti a un agente AI per passare da una credenziale esposta su GitHub all'esfiltrazione di dati da Azure. Il caso Artex mostra come l'automazione offensiva amplifichi rischi già noti: credenziali espos...",
-      "date": "2026-11-30T13:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:86227ca686a4",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Come la caccia al bug nelle patch software rischia di creare nuove vulnerabilità",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/come-la-caccia-al-bug-nelle-patch-software-rischia-di-creare-nuove-vulnerabilita/",
-      "image": null,
-      "summary": "Il conteggio numerico delle correzioni negli aggiornamenti software non è un indice di sicurezza, ma un fattore di entropia che rischia di introdurre gravi regressioni nei sistemi aziendali e fornire un vantaggio agli...",
-      "date": "2026-11-30T11:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d34da5a0c0a5",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Shadow AI: quando le aziende perdono il controllo su come prendono le decisioni",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/shadow-ai-quando-le-aziende-perdono-il-controllo-su-come-prendono-le-decisioni/",
-      "image": null,
-      "summary": "Se lo shadow IT rende opaco il luogo in cui si svolge un processo, la shadow AI rischia di rendere invisibile il modo in cui si formano le decisioni. Per le organizzazioni, la vera sfida non è vietare gli strumenti di...",
-      "date": "2026-11-30T11:15:47.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:6df95b3ef222",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Con l’architettura agentica di Chrome Enterprise il browser è un’altra cosa",
-      "url": "https://www.cybersecurity360.it/outlook/larchitettura-agentica-di-chrome-enterprise-che-rivoluziona-il-browser/",
-      "image": null,
-      "summary": "Google ha dettagliato le difese multilivello per gli agenti in Chrome e le ha collocate nell’offerta a pagamento. Il browser smette di essere un client e diventa un perimetro con identità, permessi e registri. Nunzio ...",
-      "date": "2026-11-30T09:38:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:322e4b5bd6be",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Attacco al Ministero della Cultura, sottratti dati e hash delle password",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-al-ministero-della-cultura-sottratti-dati-e-hash-delle-password/",
-      "image": null,
-      "summary": "Il Ministero della Cultura ha rilevato un attacco informatico il 24 novembre 2026: sottratti dati del sistema documentale e hash delle password di alcuni utenti. L’amministrazione invita a cambiare le credenziali e ad...",
-      "date": "2026-11-30T08:48:08.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:6e534fa77cff",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Black Friday Proton VPN Plus: sconto del 75% a 2,49 euro al mese per 2 anni su 10 dispositivi in oltre 140 Paesi",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/black-friday-proton-vpn-plus-sconto-75-per-cento-2-anni/",
-      "image": null,
-      "summary": "La promozione Black Friday di Proton VPN Plus propone uno sconto del 75%, con un canone di 2,49 euro al mese per due anni. Il servizio protegge la connessione, nasconde l'indirizzo IP e permette di accedere a contenut...",
-      "date": "2026-11-30T07:56:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:0a2a38055f52",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "SAP, l’incidente su GitHub riapre il tema della sicurezza della software supply chain",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/sap-lincidente-su-github-riapre-il-tema-della-sicurezza-della-software-supply-chain/",
-      "image": null,
-      "summary": "SAP conferma attività sospette, mentre le ricostruzioni giornalistiche indicano un possibile furto di token e la manipolazione del codice sorgente su GitHub. Non risultano accessi non autorizzati ai dati dei clienti, ...",
-      "date": "2026-11-27T18:29:00.0000000Z"
     }
   ]
 }
