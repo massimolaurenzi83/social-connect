@@ -1,7 +1,43 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-11-30T14:36:48.3799399Z",
+  "updated": "2026-12-01T05:03:39.5101105Z",
   "items": [
+    {
+      "id": "cybersecurity360:682bfd849d00",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "QR Code, nuovo cavallo di Troia: il phishing cambia volto e così la difesa",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/qr-code-nuovo-cavallo-di-troia-il-phishing-cambia-volto-e-cosi-la-difesa/",
+      "image": null,
+      "summary": "Secondo Microsoft Threat Intelligence, le campagne di \" quishing \" (QR phishing) sono passate da 7,6 milioni a 18,7 milioni nel giro di soli due mesi. Ogni tecnologia che diventa parte della normalità può trasformarsi...",
+      "date": "2026-11-30T16:59:21.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:d16a7b879afb",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber sicurezza nazionale, la sfida non è attribuire nuove competenze ma fare sistema",
+      "url": "https://www.cybersecurity360.it/legal/cyber-sicurezza-nazionale-la-sfida-non-e-attribuire-nuove-competenze-ma-fare-sistema/",
+      "image": null,
+      "summary": "La cyber sicurezza italiana non ha un unico titolare istituzionale, ma si fonda sulla complementarità delle competenze. Il protocollo DORA con la Guardia di Finanza offre l'occasione per riflettere sulla vera sfida de...",
+      "date": "2026-11-30T16:30:54.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:c3c1d9311eee",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Catena del freddo: dagli ospedali ai supermercati, l’Italia scopre la sua fragilità cyber",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/catena-del-freddo-dagli-ospedali-ai-supermercati-litalia-scopre-la-sua-fragilita-cyber/",
+      "image": null,
+      "summary": "Dopo gli attacchi informatici alla catena del freddo in Europa, una ricerca di Abissi Group fotografa l'esposizione italiana: 811 indirizzi IP rendono accessibili online sistemi di controllo della refrigerazione. Una ...",
+      "date": "2026-11-30T15:07:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:225e52049864",
       "sourceId": "cybersecurity360",
@@ -85,42 +121,6 @@
       "image": null,
       "summary": "SAP conferma attività sospette, mentre le ricostruzioni giornalistiche indicano un possibile furto di token e la manipolazione del codice sorgente su GitHub. Non risultano accessi non autorizzati ai dati dei clienti, ...",
       "date": "2026-11-27T18:29:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:f926f3cfa9cd",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Carta d’Identità Elettronica nel mirino: il phishing si evolve e punta alle identità digitali",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/carta-didentita-elettronica-nel-mirino-il-phishing-si-evolve-e-punta-alle-identita-digitali/",
-      "image": null,
-      "summary": "Il CERT-AgID ha individuato una campagna di phishing contro la Carta d'Identità Elettronica che sfrutta il nome dell'Agenzia delle Entrate. I criminali interagiscono in tempo reale con le vittime per sottrarre le cred...",
-      "date": "2026-11-27T17:25:14.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:52070fd3e54b",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "CRA, arrivano i primi standard europei: la sicurezza entra nel ciclo di vita del prodotto",
-      "url": "https://www.cybersecurity360.it/legal/cra-arrivano-i-primi-standard-europei-la-sicurezza-entra-nel-ciclo-di-vita-del-prodotto/",
-      "image": null,
-      "summary": "La pubblicazione delle norme EN 40000-1-1 ed EN 40000-1-2 rappresenta un passaggio concreto nell’attuazione del Cyber Resilience Act. Non conferiscono automaticamente una presunzione di conformità, ma offrono ai fabbr...",
-      "date": "2026-11-27T15:38:41.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:201b7cdf8adb",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Hacker nel cuore delle forze armate USA: quanto è grave l’attacco a Cloud One",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/hacker-nel-cuore-delle-forze-armate-usa-quanto-e-grave-lattacco-a-cloud-one/",
-      "image": null,
-      "summary": "Hacker non identificati hanno violato Cloud One, la piattaforma multicloud dell’US Air Force. Il possibile accesso al piano di controllo, il blocco degli aggiornamenti e la natura dei dati ospitati alimentano i timori...",
-      "date": "2026-11-27T15:32:32.0000000Z"
     }
   ]
 }
