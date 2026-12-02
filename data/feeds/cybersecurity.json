@@ -1,7 +1,91 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-01T23:44:17.1031673Z",
+  "updated": "2026-12-02T18:34:28.6891258Z",
   "items": [
+    {
+      "id": "cybersecurity360:5f01e5a090ca",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber Resilience Act: la sicurezza informatica nei prodotti",
+      "url": "https://www.cybersecurity360.it/legal/cyber-resilience-act-la-sicurezza-informatica-nei-prodotti/",
+      "image": null,
+      "summary": "Il nuovo provvedimento europeo in materia di cyber security sposta il contesto di applicazione dalle organizzazioni ai prodotti commerciali con elementi digitali. I soggetti coinvolti dovranno assicurare le misure di ...",
+      "date": "2026-12-02T16:35:13.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:0de43b5bce67",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "SilentAir, intercettati  gli Sms con autenticazione 2FA: le raccomandazioni degli operatori mobili",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/silentair-lintercettazione-dellautenticazione-2fa-via-sms-i-protocolli-di-segnalazione-rientrano-nella-sicurezza-nazionale/",
+      "image": null,
+      "summary": "Dall'indagine della società svedese Enea emerge che un attore di livello statale finora sconosciuto ha preso il controllo di nodi di rete di operatori mobili in almeno sei Paesi asiatici, per deviare e intercettare ch...",
+      "date": "2026-12-02T15:05:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:b671ee015acc",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Proton VPN con sconto del 70% a 2,99 euro al mese: server in oltre 140 Paesi e garanzia di rimborso di 30 giorni",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/proton-vpn-sconto-70-per-cento-2-99-mese-oltre-140-paesi/",
+      "image": null,
+      "summary": "Proton VPN propone il piano Plus biennale a 2,99 euro al mese, con uno sconto del 70%. L'abbonamento comprende oltre 20.000 server in 140 Paesi, protezione per dieci dispositivi e una garanzia di rimborso di 30 giorni...",
+      "date": "2026-12-02T10:37:54.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:34ff70808442",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Digital Operational Resilience: il nuovo modello organizzativo IT/OT per l’industria europea, fra NIS2 e CRA",
+      "url": "https://www.cybersecurity360.it/legal/digital-operational-resilience-il-nuovo-modello-organizzativo-it-ot-per-lindustria-europea-fra-nis2-e-cra/",
+      "image": null,
+      "summary": "La sfida per le imprese europee non consiste nel raggiungere la sola conformità normativa, ma nel costruire un modello di governo integrato del rischio digitale capace di mettere in relazione tecnologia, produzione, s...",
+      "date": "2026-12-02T10:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:02c8d1529fbe",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Google, stop al training AI sulle ricerche senza perdere la cronologia",
+      "url": "https://www.cybersecurity360.it/legal/google-stop-al-training-ai-sulle-ricerche-senza-perdere-la-cronologia/",
+      "image": null,
+      "summary": "Google introduce un controllo separato per escludere le attività future nei servizi di ricerca dall’addestramento dell’AI generativa, mantenendo la cronologia attiva. La funzione arriverà gradualmente anche in Italia:...",
+      "date": "2026-12-02T08:34:20.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:18d30384e260",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Guardrail e capacità difensiva: i limiti del safety alignment per i cyber defender",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/guardrail-e-capacita-difensiva-i-limiti-del-safety-alignment-per-i-cyber-defender/",
+      "image": null,
+      "summary": "Giudicare un guardrail soltanto dal punto di vista dell'abuso è fuorviante. In un campo, in cui chi difende parla la stessa lingua di chi attacca, un alignment tarato solo sull’uso improprio rischia di consegnare sist...",
+      "date": "2026-12-02T08:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6d330e4e1807",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "TYPO3, la falla da 6.3 che rimette in discussione le priorità di patch",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/typo3-la-falla-da-6-3-che-rimette-in-discussione-le-priorita-di-patch/",
+      "image": null,
+      "summary": "La CVE-2026-125160 vale 6.3 su dieci nella scala che usiamo per decidere le priorità. Eppure è l'unica delle dieci falle corrette da TYPO3 il 17 novembre a essere sfruttata in attacchi reali, è in KEV dal 30 novembre,...",
+      "date": "2026-12-02T07:43:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:4ea387f7cd3c",
       "sourceId": "cybersecurity360",
@@ -37,90 +121,6 @@
       "image": null,
       "summary": "Dalle credenziali compromesse agli infostealer, fino al ransomware e alle campagne di social engineering potenziate dall'intelligenza artificiale: come evolvono le minacce agli endpoint aziendali e quali controlli per...",
       "date": "2026-12-01T11:12:17.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:921b61caa8a7",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber Monday NordVPN: sconto del 78% da 2,99 euro al mese, 3 mesi extra e garanzia di rimborso di 30 giorni",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/cyber-monday-nordvpn-continua-sconto-78-per-cento-3-mesi-extra/",
-      "image": null,
-      "summary": "Il Cyber Monday NordVPN propone uno sconto del 78%, con abbonamento da 2,99 euro al mese e tre mesi aggiuntivi. L'offerta comprende funzionalità avanzate per la privacy, la protezione dai malware e il blocco del phish...",
-      "date": "2026-12-01T09:31:27.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:015cd2667e17",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber security e PMI: come proteggere le piccole imprese dai rischi di rete",
-      "url": "https://www.cybersecurity360.it/corsi-cybersecurity/cybersecurity/cyber-security-e-pmi-come-proteggere-le-piccole-imprese-dai-rischi-di-rete/",
-      "image": null,
-      "summary": "L'interconnessione dei mercati rende le PMI un bersaglio strategico per gli attacchi informatici. L'analisi dei costi di gestione, delle minacce globali e dell'efficacia dei servizi gestiti per garantire la sicurezza ...",
-      "date": "2026-12-01T09:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:7ec505daf32e",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Automotive, la minaccia cyber passa dalle officine: falsi software diagnostici su GitHub",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/automotive-la-minaccia-cyber-passa-dalle-officine-falsi-software-diagnostici-su-github/",
-      "image": null,
-      "summary": "Per colpire le infrastrutture digitali dei costruttori automobilistici potrebbe bastare compromettere il computer di un'officina. La campagna individuata da Upstream, basata su falsi software diagnostici pubblicati su...",
-      "date": "2026-12-01T08:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:57b0b9ee1253",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "L’AI di Anthropic dimostra I limiti della crittografia post-quantistica: cosa cambia",
-      "url": "https://www.cybersecurity360.it/quantum-computing/claude-mette-alla-prova-la-crittografia-post-quantistica-cosa-cambia/",
-      "image": null,
-      "summary": "Anthropic ha pubblicato quattro studi sui reticoli con risultati ottenuti da Claude. La crittografia post quantistica si mostra meno sicura del precisgo. Il gruppo di esperti CIRG esclude una violazione pratica degli ...",
-      "date": "2026-12-01T08:00:56.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:6afd4f54d396",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "DPIA: come costruire la valutazione d’impatto tra GDPR e AI Act",
-      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/dpia-come-costruire-la-valutazione-dimpatto-tra-gdpr-e-ai-act/",
-      "image": null,
-      "summary": "Un modulo compilato una volta per tutte non è una DPIA. La valutazione d'impatto richiede metodo, verifiche e aggiornamenti. Il raccordo con LIA e FRIA consente di costruire un sistema di valutazioni preventive coeren...",
-      "date": "2026-12-01T07:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:682bfd849d00",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "QR Code, nuovo cavallo di Troia: il phishing cambia volto e così la difesa",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/qr-code-nuovo-cavallo-di-troia-il-phishing-cambia-volto-e-cosi-la-difesa/",
-      "image": null,
-      "summary": "Secondo Microsoft Threat Intelligence, le campagne di \" quishing \" (QR phishing) sono passate da 7,6 milioni a 18,7 milioni nel giro di soli due mesi. Ogni tecnologia che diventa parte della normalità può trasformarsi...",
-      "date": "2026-11-30T16:59:21.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d16a7b879afb",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber sicurezza nazionale, la sfida non è attribuire nuove competenze ma fare sistema",
-      "url": "https://www.cybersecurity360.it/legal/cyber-sicurezza-nazionale-la-sfida-non-e-attribuire-nuove-competenze-ma-fare-sistema/",
-      "image": null,
-      "summary": "La cyber sicurezza italiana non ha un unico titolare istituzionale, ma si fonda sulla complementarità delle competenze. Il protocollo DORA con la Guardia di Finanza offre l'occasione per riflettere sulla vera sfida de...",
-      "date": "2026-11-30T16:30:54.0000000Z"
     }
   ]
 }
