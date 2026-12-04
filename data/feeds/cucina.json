@@ -1,7 +1,19 @@
 {
   "category": "cucina",
-  "updated": "2026-12-03T19:58:38.6133937Z",
+  "updated": "2026-12-04T10:12:06.1974842Z",
   "items": [
+    {
+      "id": "giallozafferano:d36d43816681",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Pizza ai 4 formaggi",
+      "url": "https://ricette.giallozafferano.it/Pizza-ai-4-formaggi.html",
+      "image": "https://www.giallozafferano.it/images/369-36933/Pizza-ai-4-formaggi_1200x800.jpg",
+      "summary": "La pizza ai 4 formaggi è una variante bianca della classica pizza, perfetta per chi ama i sapori decisi e le consistenze filanti. In questa ricetta vi proponiamo una versione di pizza in teglia alta e morbida , con un...",
+      "date": "2026-12-03T16:23:00.0000000Z"
+    },
     {
       "id": "dissapore:b62607a0c002",
       "sourceId": "dissapore",
@@ -229,18 +241,6 @@
       "image": "https://www.giallozafferano.it/images/369-36919/Ghirlanda-di-bigne-al-caffe_1200x800.jpg",
       "summary": "Un centrotavola di Natale bello da vedere e tutto da gustare: la ghirlanda di bignè al caffè è un modo originale e goloso per arricchire il buffet dei dolci delle feste . Protagonisti di questa ricetta sono i bignè , ...",
       "date": "2026-12-01T14:16:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:fa77232e9fd8",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Dolce di Natale in 15 minuti",
-      "url": "https://ricette.giallozafferano.it/Dolce-di-Natale-in-15-minuti.html",
-      "image": "https://www.giallozafferano.it/images/369-36917/Dolce-di-Natale-in-15-minuti_1200x800.jpg",
-      "summary": "Il dolce di Natale in 15 minuti è la ricetta perfetta per portare in tavola un dessert delle feste goloso e scenografico senza trascorrere troppo tempo in cucina. Un dolce senza forno che ricorda nella forma una charl...",
-      "date": "2026-12-01T11:08:00.0000000Z"
     },
     {
       "id": "dissapore:cbc286558326",

@@ -1,7 +1,43 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-03T19:58:38.6144413Z",
+  "updated": "2026-12-04T10:12:06.1439636Z",
   "items": [
+    {
+      "id": "cybersecurity360:8d1a4b160efd",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Digital Omnibus e GDPR: dove finisce la semplificazione e dove inizia la deregolazione",
+      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/digital-omnibus-e-gdpr-dove-finisce-la-semplificazione-e-dove-inizia-la-deregolazione/",
+      "image": null,
+      "summary": "Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data breach al legittimo interesse per l'AI e ...",
+      "date": "2026-12-04T09:45:21.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:84af028365e6",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cloudflare, post-quantum entro il 2027: cosa cambia per i clienti italiani",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/cloudflare-post-quantum-entro-il-2027-cosa-cambia-per-i-clienti-italiani/",
+      "image": null,
+      "summary": "Cloudflare anticipa dal 2029 al 2027 la migrazione alla crittografia post-quantistica. I clienti italiani beneficeranno degli aggiornamenti della rete, ma devono verificare server, certificati, VPN e fornitori per pro...",
+      "date": "2026-12-04T08:10:29.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:7bc5b53a6c5f",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Migrazione post-quantistica, la guida per le imprese italiane",
+      "url": "https://www.cybersecurity360.it/quantum-computing/migrazione-post-quantistica-la-guida-per-le-imprese-italiane/",
+      "image": null,
+      "summary": "La roadmap ACN fissa tempi e criteri per la migrazione post-quantistica. Una guida per le imprese italiane su rischi, inventario, algoritmi, fornitori, obblighi e primi 90 giorni, letta dal punto di vista di chi attac...",
+      "date": "2026-12-04T07:52:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:30429f9a2dc1",
       "sourceId": "cybersecurity360",
@@ -85,42 +121,6 @@
       "image": null,
       "summary": "La crittografia post quantum protegge dati, comunicazioni e identità dalla minaccia dei computer quantistici. Come funzionano i nuovi algoritmi, quali standard adottare, dove applicarli e come organizzare la migrazion...",
       "date": "2026-12-03T08:29:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:ce5140e7cb02",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Crittografia post-quantum, il rischio AI spinge USA e Big Tech ad accelerare",
-      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantum-il-rischio-ai-spinge-usa-e-big-tech-ad-accelerare/",
-      "image": null,
-      "summary": "A ziende di intelligenza artificiale hanno rivelato in via riservata al Governo USA scoperte che incidono sulla sicurezza di alcuni sistemi crittografici. Il CEO di Cloudflare indica RSA e curve ellittiche come tecnol...",
-      "date": "2026-12-03T08:04:26.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:c3a5f0263531",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Attacchi cyber alla catena del freddo: chi sono gli iraniani di Shahih Kaveh",
-      "url": "https://www.cybersecurity360.it/outlook/attacchi-cyber-alla-catena-del-freddo-chi-sono-gli-iraniani-di-shahih-kaveh/",
-      "image": null,
-      "summary": "Negli anni scorsi questo gruppo di hacktivisti, che si ritiene legato ai guardiani della rivoluzione, ha colpito Negli Usa e in Israele. Adesso la Francia li accusa di aver mandato in tilt i frigoriferi di numerosi su...",
-      "date": "2026-12-03T07:36:29.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:2dc2ff1c555c",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Il fornitore ha un incidente: quando partono le 24 ore della NIS2",
-      "url": "https://www.cybersecurity360.it/legal/il-fornitore-ha-un-incidente-quando-partono-le-24-ore-della-nis2/",
-      "image": null,
-      "summary": "Quando l'incidente nasce da un fornitore, per il cliente possono partire più orologi insieme: NIS2, GDPR, DORA. Ma le informazioni per rispettarli viaggiano con l'orologio del fornitore. Ecco chi notifica cosa, in qua...",
-      "date": "2026-12-03T07:30:00.0000000Z"
     }
   ]
 }
