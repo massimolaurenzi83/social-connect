@@ -1,7 +1,92 @@
 {
   "category": "scienza",
-  "updated": "2026-12-04T10:12:06.1902334Z",
+  "updated": "2026-12-04T19:08:45.4653434Z",
   "items": [
+    {
+      "id": "media-inaf:5a148e8a7718",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "A Bianca Poggianti l’onorificenza di Ufficiale Omri",
+      "url": "https://www.media.inaf.it/2026/12/04/a-bianca-poggianti-lonorificenza-di-ufficiale-omri/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Bianca-Poggianti-150x150.jpeg",
+      "summary": "La direttrice dell'Inaf di Padova e accademica dei Lincei Bianca Maria Poggianti – prima donna alla guida della sede padovana – è tra gli insigniti dell'Ordine al merito della Repubblica Italiana celebrati ieri al Tea...",
+      "date": "2026-12-04T16:30:56.0000000Z"
+    },
+    {
+      "id": "media-inaf:5c36063f436f",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Orsetti d’acqua alla conquista di Marte",
+      "url": "https://www.media.inaf.it/2026/12/04/tardigradi-sopravvivenzai-marte/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/tardigrade-preview-150x150.jpg",
+      "summary": "Minuscoli, ma straordinariamente resistenti, i tardigradi potrebbero sopravvivere su Marte per oltre mille anni in uno stato di dormienza. A suggerirlo è uno studio, pubblicato su Astrobiology, nel quale un gruppo di ...",
+      "date": "2026-12-04T14:47:57.0000000Z"
+    },
+    {
+      "id": "media-inaf:c39855ddfe62",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Fusione di due stelle in tempo reale",
+      "url": "https://www.media.inaf.it/2026/12/04/fusione-di-due-stelle-in-tempo-reale/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/AT_2025abao-150x150.jpg",
+      "summary": "Un team di ricerca ha ricostruito completamente cosa è successo prima, durante e dopo la fusione di un sistema binario di stelle nella galassia di Andromeda. Il team monitorava questo sistema dal 2023. Le prove finali...",
+      "date": "2026-12-04T13:04:47.0000000Z"
+    },
+    {
+      "id": "geopop:Ek1mnBOtsF0",
+      "sourceId": "geopop",
+      "source": "Geopop",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "Il farmaco contro il tumore al pancreas metastatico sarà a carico del SSN: ecco perché è importante",
+      "url": "https://www.youtube.com/watch?v=Ek1mnBOtsF0",
+      "image": "https://i.ytimg.com/vi/Ek1mnBOtsF0/hqdefault.jpg",
+      "summary": "",
+      "videoId": "Ek1mnBOtsF0",
+      "date": "2026-12-04T12:00:18.0000000Z"
+    },
+    {
+      "id": "focus:738b84163e24",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Che ore sono, sulla Luna?",
+      "url": "https://www.focus.it/scienza/spazio/il-tempo-della-luna-come-calcoleremo-il-fuso-orario-lunare",
+      "image": "https://www.focus.it/images/2026/12/02/tempo-lunare_w630.jpg?imbypass=true",
+      "summary": "Proposti due modi per definire l'ora lunare, il tempo che scandirà le prossime missioni sulla Luna: quale sceglieremo? Il dibattito è aperto.",
+      "date": "2026-12-04T11:00:00.0000000Z"
+    },
+    {
+      "id": "focus:a5804ea55103",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Quanti animali vivono nelle nostre case?",
+      "url": "https://www.focus.it/ambiente/animali/quanti-animali-vivono-nelle-nostre-case",
+      "image": "https://www.focus.it/images/2026/12/02/coccinella_w630.jpg?imbypass=true",
+      "summary": "Gli ambienti domestici sono un ecosistema ricchissimo e poco studiato: ecco con quanti e quali animali condividiamo le nostre case (spesso senza saperlo).",
+      "date": "2026-12-04T09:00:00.0000000Z"
+    },
+    {
+      "id": "focus:357fa702c2e1",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Il trizio: una sfida chiave per le future centrali a fusione",
+      "url": "https://www.focus.it/native/il-trizio-una-sfida-chiave-per-le-future-centrali-a-fusione",
+      "image": "https://www.focus.it/images/2026/12/02/sistema-glovebox-progettato-per-la-gestione-del-trizio-nell-active-gas-handling-system-presso-culham-campus-di-ukaea_w630.jpg?imbypass=true",
+      "summary": "Le future centrali a fusione avranno bisogno di un tipo di idrogeno così raro che in tutto il mondo ce ne sono 25-30 chili. Per questo una parte crescente della ricerca si concentra su come fabbricarlo e riciclarlo",
+      "date": "2026-12-04T08:00:00.0000000Z"
+    },
     {
       "id": "focus:6dea8ef7a127",
       "sourceId": "focus",
@@ -48,7 +133,7 @@
       "title": "Nebulosa Africa: la prima immagine di MeerKat+",
       "url": "https://www.media.inaf.it/2026/12/03/inaugurazione-meerkat-extension-sudafrica/",
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Figura-1_bis-150x150.png",
-      "summary": "Importante traguardo per la radioastronomia con la presentazione delle prime immagini del progetto MeerKat+. Il risultato è frutto della collaborazione internazionale per ampliare le capacità del radiotelescopio precu...",
+      "summary": "Presentate le prime immagini del progetto MeerKat+. Un importante traguardo per la radioastronomia, frutto della collaborazione internazionale per ampliare le capacità del radiotelescopio precursore di Skao. Roberto R...",
       "date": "2026-12-03T17:08:59.0000000Z"
     },
     {
@@ -62,6 +147,18 @@
       "image": "https://www.focus.it/images/2026/12/02/maf-taranto_w630.jpg?imbypass=true",
       "summary": "Si è chiusa alla Scuola Sottufficiali della Marina Militare la tappa tarantina del Mondadori Academy Forum Orienta. In due giorni sono arrivati più di 5.000 studenti. Il secondo giorno, in quattro aule, si è parlato d...",
       "date": "2026-12-03T15:00:00.0000000Z"
+    },
+    {
+      "id": "focus:680bbbc18ef3",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Il computer fatto di atomi",
+      "url": "https://www.focus.it/native/il-computer-fatto-di-atomi-ENI",
+      "image": "https://www.focus.it/images/2026/11/27/eniquantic_w630.jpg?imbypass=true",
+      "summary": "Atomi di itterbio immobilizzati dalla luce e supercalcolatori da record: così Eni costruisce in Italia le macchine per progettare l'energia di domani.",
+      "date": "2026-12-03T14:00:00.0000000Z"
     },
     {
       "id": "media-inaf:28611c7e41d4",
@@ -235,42 +332,6 @@
       "date": "2026-12-02T14:05:31.0000000Z"
     },
     {
-      "id": "focus:32506a3e22e4",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Bambini e schermi: le età più critiche sono due",
-      "url": "https://www.focus.it/comportamento/psicologia/bambini-e-schermi-le-eta-piu-critiche-sono-due",
-      "image": "https://www.focus.it/images/2026/11/27/bambini-e-schermi_w630.jpg?imbypass=true",
-      "summary": "Al di là della regola del limitare l'uso di schermi nei bambini, sembrano esserci due finestre di crescita in cui gli effetti negativi sono maggiori.",
-      "date": "2026-12-02T11:00:00.0000000Z"
-    },
-    {
-      "id": "focus:9197d898d645",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Mai un novembre così caldo (per il Pianeta)",
-      "url": "https://www.focus.it/ambiente/ecologia/novembre-2026-primo-mese-sopra-2-gradi-riscaldamento-globale",
-      "image": "https://www.focus.it/images/2026/12/01/el-ni-o-in-california_w630.jpg?imbypass=true",
-      "summary": "Il mese di novembre 2026 ha superato ogni precedente record di riscaldamento della superficie terrestre: l'effetto combinato di gas serra ed El Niño.",
-      "date": "2026-12-02T09:00:00.0000000Z"
-    },
-    {
-      "id": "focus:84d871b41552",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Le parole inventate dal fascismo che usiamo ancora",
-      "url": "https://www.focus.it/cultura/storia/bevanda-arlecchino-al-posto-di-cocktail-e-guidoslitta-per-bob-la-guerra-del-fascismo-alle-parole-straniere-e-cosa-ne-resta",
-      "image": "https://www.focus.it/images/2026/11/18/mussolini--roma_w630.jpg?imbypass=true",
-      "summary": "Tra leggi, propaganda e una commissione dedicata, il fascismo provò a ripulire l'italiano da ogni influenza straniera, ma qualcosa è rimasto nel nostro vocabolario...",
-      "date": "2026-12-02T07:00:00.0000000Z"
-    },
-    {
       "id": "geopop:s53LgIvqWH0",
       "sourceId": "geopop",
       "source": "Geopop",
@@ -282,18 +343,6 @@
       "summary": "",
       "videoId": "s53LgIvqWH0",
       "date": "2026-12-02T06:00:17.0000000Z"
-    },
-    {
-      "id": "focus:918f2b08071d",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Quanti anni hanno davvero i tuoi organi?",
-      "url": "https://www.focus.it/scienza/salute/quanti-anni-hanno-i-tuoi-organi-non-invecchiano-tutti-insieme-ecco-come-scoprire-la-loro-vera-eta",
-      "image": "https://www.focus.it/images/2026/12/01/organi-corpo-umano_w630.jpg?imbypass=true",
-      "summary": "Dal cuore al fegato fino alle ovaie, ogni parte del corpo ha un proprio orologio biologico. Una persona su cinque ha organi che invecchiano troppo in fretta, accelerando il declino degli altri.",
-      "date": "2026-12-02T05:00:00.0000000Z"
     },
     {
       "id": "media-inaf:87882fe81485",
@@ -333,30 +382,6 @@
       "date": "2026-12-01T12:21:03.0000000Z"
     },
     {
-      "id": "media-inaf:7530b24067cc",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "L’orto spaziale cambia menù",
-      "url": "https://www.media.inaf.it/2026/12/01/orto-spaziale-cetrioli-fragole-basilico/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/11/SpaceCrops_thanksgiving-150x150.jpg",
-      "summary": "Nuove colture, sulla Terra e sulla Stazione spaziale internazionale, in vista delle future missioni lunari e marziane: i test di coltivazione in condizioni simulate aprono la strada a specie selezionate per il volo sp...",
-      "date": "2026-12-01T06:58:20.0000000Z"
-    },
-    {
-      "id": "media-inaf:91bd862bc76e",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "L’Alzheimer visto dallo spazio",
-      "url": "https://www.media.inaf.it/2026/11/30/alzheimer-microgravita/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/11/alziss-150x150.jpg",
-      "summary": "Stesse cellule di partenza, ma risposte diverse all’ambiente spaziale a seconda delle mutazioni genetiche. Uno studio pubblicato su Science Advances indaga alcuni dei meccanismi molecolari associati all’Alzheimer attr...",
-      "date": "2026-11-30T19:46:21.0000000Z"
-    },
-    {
       "id": "geopop:doZ5ug3NirU",
       "sourceId": "geopop",
       "source": "Geopop",
@@ -368,18 +393,6 @@
       "summary": "",
       "videoId": "doZ5ug3NirU",
       "date": "2026-11-30T17:30:03.0000000Z"
-    },
-    {
-      "id": "media-inaf:9a2b797eb1c1",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Energia oscura in evoluzione: è l’energia del vuoto?",
-      "url": "https://www.media.inaf.it/2026/11/30/descrivere-energia-oscura-con-la-cromodinamica-quantistica/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/11/Expansion-univers_Pfeiffer_1000x680-150x150.jpg",
-      "summary": "Uno fra i misteri più grandi della cosmologia contemporanea potrebbe essere spiegato da una già ben nota teoria della fisica delle particelle, la cromodinamica quantistica. È quanto suggerisce uno studio, condotto da ...",
-      "date": "2026-11-30T12:38:33.0000000Z"
     },
     {
       "id": "geopop:_lforYG0Lr4",
@@ -458,19 +471,6 @@
       "summary": "",
       "videoId": "wBUWHs8x34A",
       "date": "2026-11-25T11:00:07.0000000Z"
-    },
-    {
-      "id": "geopop:qxfbj1VTxII",
-      "sourceId": "geopop",
-      "source": "Geopop",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "25 novembre, i dati Istat delle violenze sulle donne prima dei 16 anni",
-      "url": "https://www.youtube.com/watch?v=qxfbj1VTxII",
-      "image": "https://i.ytimg.com/vi/qxfbj1VTxII/hqdefault.jpg",
-      "summary": "",
-      "videoId": "qxfbj1VTxII",
-      "date": "2026-11-25T06:00:21.0000000Z"
     },
     {
       "id": "curiuss:7NuGhDyHN3U",

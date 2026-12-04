@@ -1,7 +1,67 @@
 {
   "category": "ai",
-  "updated": "2026-12-04T10:12:06.1693516Z",
+  "updated": "2026-12-04T19:08:45.4323774Z",
   "items": [
+    {
+      "id": "ai4business:3d503a399693",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Navigli (La Sapienza, Babelscape): “Dobbiamo cambiare il criterio con cui misuriamo il progresso dell’AI”",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-manager/navigli-la-sapienza-babelscape-dobbiamo-cambiare-il-criterio-con-cui-misuriamo-il-progresso-dellai/",
+      "image": null,
+      "summary": "Non basta chiedersi se un modello AI sia più potente di quello precedente. Dobbiamo valutare anche se sia più affidabile, più trasparente, più sostenibile e più comprensibile, come indica il professore di intelligenza...",
+      "date": "2026-12-04T17:29:42.0000000Z"
+    },
+    {
+      "id": "ai4business:fe2f8b0d5657",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Agenti AI in banca: quali riscontri chiedono le autorità di vigilanza",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/agenti-ai-in-banca-la-vigilanza-chiede-riscontri/",
+      "image": null,
+      "summary": "Il 31 dicembre scade il termine per la relazione che Banca d'Italia e Ivass chiedono ai vigilati sui rischi cyber legati all'AI. La Bce esamina i piani delle banche significative, Washington e Londra interrogano gli i...",
+      "date": "2026-12-04T16:21:40.0000000Z"
+    },
+    {
+      "id": "ai4business:e9cd6de19cc4",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "AI in azienda, perché l’adozione comincia dai processi reali",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-in-azienda-perche-ladozione-comincia-dai-processi-reali/",
+      "image": null,
+      "summary": "Una giornata accanto a chi guida un’impresa può aiutare a capire dove l’intelligenza artificiale è utile e dove invece servono dati migliori o decisioni più chiare. È la proposta di JoinX, che lega la sperimentazione ...",
+      "date": "2026-12-04T15:26:02.0000000Z"
+    },
+    {
+      "id": "ai4business:da0f140e2641",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "ChatGPT Dots, guida completa agli assistenti AI che lavorano in autonomia",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/chatgpt-dots-guida-completa-agli-assistenti-ai-che-lavorano-in-autonomia/",
+      "image": null,
+      "summary": "I Dots di OpenAI arrivano in Italia anche per gli abbonati a ChatGPT Plus. Dotati di un computer virtuale nel cloud, questi agenti AI proattivi possono gestire progetti, monitorare informazioni e svolgere attività in ...",
+      "date": "2026-12-04T12:28:36.0000000Z"
+    },
+    {
+      "id": "ai4business:ce09373d9b9f",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Qwen4 di Alibaba in azienda: quanta memoria serve davvero",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/qwen4-di-alibaba-in-azienda-quanta-memoria-serve-davvero/",
+      "image": null,
+      "summary": "Qwen4-35B-A3B è un modello di intelligenza artificiale scaricabile e usabile anche in azienda grazie alla licenza Apache 2.0. La sigla misura solo il calcolo per frammento di testo: il file a 4 bit pesa 36 GB, occupa ...",
+      "date": "2026-12-04T10:52:06.0000000Z"
+    },
     {
       "id": "ai4business:0503b9beeb06",
       "sourceId": "ai4business",
@@ -73,66 +133,6 @@
       "image": null,
       "summary": "Google presenta Gemini 4 Live e Live Translate: risposte vocali più rapide, traduzione in oltre 70 lingue e video proattivo. Ecco i dati dichiarati, i servizi interessati e le condizioni di accesso per sviluppatori e ...",
       "date": "2026-12-03T11:22:09.0000000Z"
-    },
-    {
-      "id": "ai4business:17027db651b8",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Agenti AI e METR: il codice accelera, il giudizio frena l’auto-miglioramento",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/agenti-ai-e-metr-il-codice-corre-il-giudizio-frena-lauto-miglioramento/",
-      "image": null,
-      "summary": "I rapporti METR di novembre mostrano agenti AI capaci di compiti tecnici da 27 ore e già utili ad accelerare la ricerca sui modelli, ma deboli nello scegliere gli esperimenti e nel valutare il lavoro di altri agenti. ...",
-      "date": "2026-12-03T10:49:20.0000000Z"
-    },
-    {
-      "id": "ai4business:04b8b2422b8d",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "OpenAI e Salesforce, il CRM si apre agli agenti e ai nuovi prezzi",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/openai-e-salesforce-il-crm-si-apre-agli-agenti-e-ai-nuovi-prezzi/",
-      "image": null,
-      "summary": "Con ChatGPTforce, i team commerciali possono usare i dati e i processi Salesforce in ChatGPT e delegare attività ai Dots. Il gruppo apre anche agli agenti rivali e annuncia tariffe per azione: una strategia per difend...",
-      "date": "2026-12-03T09:24:01.0000000Z"
-    },
-    {
-      "id": "ai4business:34d4f05dea73",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "EFAI, oltre un miliardo di risorse per la ricerca AI europea",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/efai-oltre-un-miliardo-di-risorse-per-la-ricerca-ai-europea/",
-      "image": null,
-      "summary": "Sette Paesi, Italia compresa, lanciano EFAI con il sostegno della Commissione UE. Oltre un miliardo di euro di risorse previste, infrastrutture condivise e un laboratorio senza scopo di lucro per sviluppare nuove arch...",
-      "date": "2026-12-03T09:09:50.0000000Z"
-    },
-    {
-      "id": "ai4business:c98273f931f2",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Credito e Agentic AI: come cambiano processi e decisioni",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/credito-e-agentic-ai-come-cambiano-processi-e-decisioni/",
-      "image": null,
-      "summary": "Dalla verifica dei documenti al monitoraggio delle pratiche, l’Agentic AI apre nuove possibilità per banche e istituti di credito. Il vantaggio competitivo dipenderà dalla capacità di integrare piattaforme, conoscenza...",
-      "date": "2026-12-03T08:05:00.0000000Z"
-    },
-    {
-      "id": "ai4business:66bf05707f0e",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "AI nelle imprese, solo il 14% dispone di una roadmap operativa",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-nelle-imprese-solo-il-14-dispone-di-una-roadmap-operativa/",
-      "image": null,
-      "summary": "Oltre tre imprese innovative su quattro utilizzano l’AI generativa, ma appena il 14% dispone di una roadmap operativa. La ricerca dell’Osservatorio AI4Innovation del Politecnico di Milano evidenzia il divario tra adoz...",
-      "date": "2026-12-02T17:20:40.0000000Z"
     },
     {
       "id": "guerredirete:2359de731f91",

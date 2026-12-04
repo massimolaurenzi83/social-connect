@@ -1,7 +1,91 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-04T10:12:06.1439636Z",
+  "updated": "2026-12-04T19:08:45.4353993Z",
   "items": [
+    {
+      "id": "cybersecurity360:90c3fbca71eb",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Inserzioni truffa su Facebook e Instagram, il DSA mette alla prova Meta",
+      "url": "https://www.cybersecurity360.it/legal/inserzioni-truffa-su-facebook-e-instagram-il-dsa-mette-alla-prova-meta/",
+      "image": null,
+      "summary": "L’UE contesta in via preliminare a Meta la gestione delle inserzioni truffa su Facebook e Instagram. Bruxelles chiede controlli più efficaci sugli inserzionisti e sulle campagne. Il caso mette a fuoco quanta esposizio...",
+      "date": "2026-12-04T17:17:53.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:2e63b7bdee83",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "La truffa dei 200 euro per confermare il ristorante: data breach di Superb",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/la-truffa-dellacconto-per-confermare-il-ristorante-data-breach-di-superb/",
+      "image": null,
+      "summary": "Il data breach di Superb, piattaforma danese di prenotazioni, ha esposto i recapiti di 30mila ospiti in Europa. Coinvolti anche ristoranti italiani: i criminali chiedono false caparre via WhatsApp. Cosa devono fare cl...",
+      "date": "2026-12-04T16:58:01.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:c4e9e507edd4",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "React2Keys, i server dimenticati e 50.000 credenziali rubate: quando la patch non basta",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/react2keys-i-server-dimenticati-e-50-000-credenziali-rubate-quando-la-patch-non-basta/",
+      "image": null,
+      "summary": "La campagna React2Keys ha rubato oltre 50.000 credenziali da server Next.js non aggiornati sfruttando React2Shell. Aggiornare non basta: l'attaccante lascia una chiave SSH e le credenziali già rubate restano valide, q...",
+      "date": "2026-12-04T16:46:41.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:37fdbd0e069b",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Legge di bilancio e cyber sicurezza: più risorse per ACN, ma occorre cambiare passo",
+      "url": "https://www.cybersecurity360.it/cybersecurity-nazionale/legge-di-bilancio-e-cyber-sicurezza-piu-risorse-per-acn-ma-occorre-cambiare-passo/",
+      "image": null,
+      "summary": "Oltre 9 milioni di euro per l'ACN e 525 milioni per contrastare la guerra ibrida: le nuove risorse previste dalla Legge di bilancio rappresentano un segnale positivo. Ma la crescente velocità degli attacchi informatic...",
+      "date": "2026-12-04T16:19:15.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:0edf7f81b2c5",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Attacchi con agenti AI: Regno Unito e Canada spengono i servizi, e l’Italia?",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/attacchi-con-agenti-ai-regno-unito-e-canada-spengono-i-servizi-e-litalia/",
+      "image": null,
+      "summary": "Regno Unito e Canada hanno messo offline servizi pubblici dopo attacchi dichiarati come assistiti da AI, mentre CISA e ACN descrivono lo stesso fenomeno anche in Italia. Gli agenti non cambiano le tecniche, ma riducon...",
+      "date": "2026-12-04T15:45:50.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:4ad60e3b4b51",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Master in cyber security, breve guida per una scelta a misura di obiettivi",
+      "url": "https://www.cybersecurity360.it/outlook/master-in-cyber-security-breve-guida-per-una-scelta-a-misura-di-obiettivi/",
+      "image": null,
+      "summary": "I percorsi universitari italiani in sicurezza informatica con iscrizioni aperte fra dicembre e i primi del 2027 riuniti in una guida per scegliere il master in base al profilo professionale che si vuole raggiungere L'...",
+      "date": "2026-12-04T14:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:704aaea3cad1",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Truffe via PEC, falsi ordini della Procura di Roma per rubare dati",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/truffe-via-pec-falsi-ordini-della-procura-di-roma-per-rubare-dati/",
+      "image": null,
+      "summary": "Il CERT-AgID segnala truffe via PEC a nome della Procura di Roma contro alberghi e società immobiliari. I criminali puntano ai documenti dei clienti usando caselle registrate a nome della «polizia»: perché l'indagine ...",
+      "date": "2026-12-04T11:34:17.0000000Z"
+    },
     {
       "id": "cybersecurity360:8d1a4b160efd",
       "sourceId": "cybersecurity360",
@@ -15,6 +99,18 @@
       "date": "2026-12-04T09:45:21.0000000Z"
     },
     {
+      "id": "cybersecurity360:d1eb8775d019",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "MySupport e FirmaDigitale: le app di facciata dello spyware italiano",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/mysupport-e-firmadigitale-le-app-di-facciata-dello-spyware-italiano/",
+      "image": null,
+      "summary": "MySupport era sull’App Store di Apple, FirmaDigitale per Android imitava un servizio per i richiedenti asilo. Le inchieste su UltraMob e Morpheus mostrano come app apparentemente legittime possano diventare strumenti ...",
+      "date": "2026-12-04T09:08:00.0000000Z"
+    },
+    {
       "id": "cybersecurity360:84af028365e6",
       "sourceId": "cybersecurity360",
       "source": "Cybersecurity360",
@@ -25,102 +121,6 @@
       "image": null,
       "summary": "Cloudflare anticipa dal 2029 al 2027 la migrazione alla crittografia post-quantistica. I clienti italiani beneficeranno degli aggiornamenti della rete, ma devono verificare server, certificati, VPN e fornitori per pro...",
       "date": "2026-12-04T08:10:29.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:7bc5b53a6c5f",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Migrazione post-quantistica, la guida per le imprese italiane",
-      "url": "https://www.cybersecurity360.it/quantum-computing/migrazione-post-quantistica-la-guida-per-le-imprese-italiane/",
-      "image": null,
-      "summary": "La roadmap ACN fissa tempi e criteri per la migrazione post-quantistica. Una guida per le imprese italiane su rischi, inventario, algoritmi, fornitori, obblighi e primi 90 giorni, letta dal punto di vista di chi attac...",
-      "date": "2026-12-04T07:52:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:30429f9a2dc1",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cybersecurity in Italia, perché troppo budget va all’estero",
-      "url": "https://www.cybersecurity360.it/cybersecurity-nazionale/cybersecurity-in-italia-il-42-spende-oltre-meta-del-budget-fuori-europa/",
-      "image": null,
-      "summary": "Il rapporto ACN-Politecnico di Milano fotografa la cybersecurity in Italia: il 42% delle grandi organizzazioni spende oltre metà del budget in soluzioni extraeuropee. Una filiera forte nell’integrazione ma debole nell...",
-      "date": "2026-12-03T15:51:07.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:b80166e6d640",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Il Garante sanziona Sicuritalia: 2 milioni per la geolocalizzazione delle guardie giurate",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/geolocalizzazione-guardie-giurate-il-garante-sanziona-sicuritalia-il-titolo-autorizzativo-va-ottenuto-prima/",
-      "image": null,
-      "summary": "Per nove anni la posizione delle guardie è stata rilevata ogni 120 secondi. L'autorizzazione è stata chiesta, sollecitata e mai ottenuta in tempo, e l'informativa negava la geolocalizzazione mentre il sistema la esegu...",
-      "date": "2026-12-03T15:44:51.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:bdc1c92cf82d",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Carte rubate con l’AI: molte ancora attive, 18mila italiane esposte",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/carte-rubate-con-lai-molte-ancora-attive-18mila-italiane-esposte/",
-      "image": null,
-      "summary": "Il furto di carte di pagamento con agenti AI ha esposto i dati di 18.313 carte attribuite a emittenti italiani. Secondo SOCRadar, diversi emittenti confermano che molte carte del campione mondiale sono ancora attive. ...",
-      "date": "2026-12-03T14:10:24.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:e94e87c68e37",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Surfshark: offerta VPN a tempo limitato a 2,09 euro al mese,  3 mesi extra e dispositivi illimitati",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/offerta-vpn-2-09-euro-mese-3-mesi-extra-dispositivi-illimitati/",
-      "image": null,
-      "summary": "Surfshark propone una VPN a 2,09 euro al mese con il piano Starter di 24 mesi, tre mesi aggiuntivi e dispositivi illimitati. L'offerta comprende anche una prova gratuita di 7 giorni e una garanzia di rimborso di 30 gi...",
-      "date": "2026-12-03T10:34:19.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:3ee615a12a5e",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Architettura di sicurezza e gestione dell’errore umano",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/architettura-di-sicurezza-e-gestione-dellerrore-umano/",
-      "image": null,
-      "summary": "Progettare la protezione dei sistemi informatici partendo dalla certezza che gli utenti commetteranno errori consente di contenere i danni, combinando automazione, liste di autorizzazione e controlli di frequenza per ...",
-      "date": "2026-12-03T09:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d370dbda7773",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "AI-native networking: quando è la rete a diventare intelligente",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/ai-native-networking-quando-e-la-rete-a-diventare-intelligente/",
-      "image": null,
-      "summary": "La rete è stato progettata per garantire connettività, disponibilità e prestazioni, ma l’evoluzione delle architetture cloud, la diffusione dell’edge computing e dell’intelligenza artificiale sta imponendo un cambio d...",
-      "date": "2026-12-03T08:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:05211f6de628",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Transizione post-quantum: l’evoluzione degli standard crittografici per la tutela dei dati aziendali",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/crittografia-post-quantistica-per-la-tutela-dei-dati-aziendali/",
-      "image": null,
-      "summary": "La crittografia post quantum protegge dati, comunicazioni e identità dalla minaccia dei computer quantistici. Come funzionano i nuovi algoritmi, quali standard adottare, dove applicarli e come organizzare la migrazion...",
-      "date": "2026-12-03T08:29:00.0000000Z"
     }
   ]
 }
