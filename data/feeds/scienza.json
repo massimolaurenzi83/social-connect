@@ -1,7 +1,31 @@
 {
   "category": "scienza",
-  "updated": "2026-12-05T09:52:38.1136237Z",
+  "updated": "2026-12-05T18:33:32.3132338Z",
   "items": [
+    {
+      "id": "focus:f66ccab34f76",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Gaia: due miliardi di stelle e 23 buchi neri",
+      "url": "https://www.focus.it/scienza/spazio/due-miliardi-di-stelle-23-buchi-neri-e-un-mondo-con-due-soli-ecco-cosa-c-e-nel-nuovo-scrigno-di-gaia",
+      "image": "https://www.focus.it/images/2026/12/03/gaia-via-lattea_w630.jpg?imbypass=true",
+      "summary": "L'ESA rilascia oltre 400 terabyte di dati: oltre al censimento di migliaia di pianeti giganti, emerge il buco nero più massiccio mai osservato, pari a 37 volte il Sole. La missione Gaia rivoluziona la mappa della Via ...",
+      "date": "2026-12-05T11:00:00.0000000Z"
+    },
+    {
+      "id": "focus:176a865c5109",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Bolzano, una nuova grotta con resti di orsi ladini",
+      "url": "https://www.focus.it/cultura/storia/scoperta-in-alta-badia-una-grotta-piena-di-resti-di-orsi-ladini",
+      "image": "https://www.focus.it/images/2026/11/18/scheletro-ursus-ladinicus_w630.jpg?imbypass=true",
+      "summary": "A quasi 3.000 metri di altezza una guida alpina ha trovato una grotta con centinaia di ossa di orsi ladini, una “sorella” della grotta di Conturines.",
+      "date": "2026-12-05T10:00:00.0000000Z"
+    },
     {
       "id": "focus:ac5b1c6fd17c",
       "sourceId": "focus",
@@ -40,18 +64,6 @@
       "date": "2026-12-05T05:00:00.0000000Z"
     },
     {
-      "id": "focus:5e837223b624",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "L'incidente al centro di ricerca nucleare russo",
-      "url": "https://www.focus.it/scienza/scienze/incendio-nel-centro-nucleare-russo-di-sarov-ci-sono-rischi-per-l-italia-cosa-sappiamo-sulle-radiazioni",
-      "image": "https://www.focus.it/images/2026/12/05/sarov_w630.jpg?imbypass=true",
-      "summary": "Cinque morti in un incendio nel centro di ricerca nucleare russo di Sarov. Gli esperti di SIMA spiegano quali sono i rischi per la salute e perché al momento non c'è motivo di allarme in Italia.",
-      "date": "2026-12-05T00:00:00.0000000Z"
-    },
-    {
       "id": "focus:2b05b3df387d",
       "sourceId": "focus",
       "source": "Focus",
@@ -61,6 +73,18 @@
       "url": "https://www.focus.it/scienza/spazio/natale-tra-le-stelle",
       "image": "https://www.focus.it/images/2026/12/05/museo_w630.jpg?imbypass=true",
       "summary": "Lanciatori da costruire, orti in orbita e una base su Marte da salvare. A Milano il Museo della Scienza dedica tre settimane allo spazio, con una novità: il primo satellite italiano.",
+      "date": "2026-12-05T00:00:00.0000000Z"
+    },
+    {
+      "id": "focus:5e837223b624",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "L'incidente al centro di ricerca nucleare russo",
+      "url": "https://www.focus.it/scienza/scienze/incendio-nel-centro-nucleare-russo-di-sarov-ci-sono-rischi-per-l-italia-cosa-sappiamo-sulle-radiazioni",
+      "image": "https://www.focus.it/images/2026/12/05/sarov_w630.jpg?imbypass=true",
+      "summary": "Cinque morti in un incendio nel centro di ricerca nucleare russo di Sarov. Gli esperti di SIMA spiegano quali sono i rischi per la salute e perché al momento non c'è motivo di allarme in Italia.",
       "date": "2026-12-05T00:00:00.0000000Z"
     },
     {
@@ -210,18 +234,6 @@
       "date": "2026-12-03T15:00:00.0000000Z"
     },
     {
-      "id": "focus:680bbbc18ef3",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Il computer fatto di atomi",
-      "url": "https://www.focus.it/native/il-computer-fatto-di-atomi-ENI",
-      "image": "https://www.focus.it/images/2026/11/27/eniquantic_w630.jpg?imbypass=true",
-      "summary": "Atomi di itterbio immobilizzati dalla luce e supercalcolatori da record: così Eni costruisce in Italia le macchine per progettare l'energia di domani.",
-      "date": "2026-12-03T14:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:28611c7e41d4",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -245,18 +257,6 @@
       "summary": "",
       "videoId": "ZJ9UWskX7U8",
       "date": "2026-12-03T12:00:14.0000000Z"
-    },
-    {
-      "id": "focus:f420bea280d0",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Il mistero dell'iscrizione fantasma del Colosseo",
-      "url": "https://www.focus.it/cultura/storia/iscrizione-fantasma-colosseo-forse-tributo-domiziano",
-      "image": "https://www.focus.it/images/2026/12/02/colosseo-roma_w630.jpg?imbypass=true",
-      "summary": "Una scansione laser sui fori lasciati da antiche lettere in bronzo al Colosseo propone una nuova ipotesi sulla dedica perduta: potrebbe celebrare i lavori di rinnovamento voluti da Domiziano.",
-      "date": "2026-12-03T12:00:00.0000000Z"
     },
     {
       "id": "media-inaf:aa6f8195183a",

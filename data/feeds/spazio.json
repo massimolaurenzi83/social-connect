@@ -1,7 +1,19 @@
 {
   "category": "spazio",
-  "updated": "2026-12-05T09:52:38.0848708Z",
+  "updated": "2026-12-05T18:33:32.3289163Z",
   "items": [
+    {
+      "id": "astronautinews:4eb43167f19a",
+      "sourceId": "astronautinews",
+      "source": "AstronautiNEWS",
+      "platform": "rss",
+      "category": "spazio",
+      "title": "Flyby della Terra per Europa Clipper",
+      "url": "https://www.astronautinews.it/2026/12/flyby-della-terra-per-europa-clipper/",
+      "image": "https://www.astronautinews.it/wp-content/uploads/2026/12/NASA-EuropaClipper-flyby-2026.png",
+      "summary": "Alle 21:14 italiane di lunedì 3 dicembre, la sonda statunitense in viaggio verso il sistema gioviano, ha sfiorato la Terra passando a soli 3.228 km mentre si trovava sopra il continente africano. La manovra, chiamata ...",
+      "date": "2026-12-05T14:00:00.0000000Z"
+    },
     {
       "id": "astronautinews:74ac61278ba0",
       "sourceId": "astronautinews",
@@ -133,18 +145,6 @@
       "image": "https://www.astronautinews.it/wp-content/uploads/2026/10/JAXA-mmx-mars-mission.jpg",
       "summary": "È finalmente iniziata la missione robotica giapponese Martian Moons eXploration (MMX) che, per la prima volta, tenterà di riportare a Terra campioni di suolo da Fobos , la maggiore delle due lune marziane. Il decollo,...",
       "date": "2026-10-20T17:00:00.0000000Z"
-    },
-    {
-      "id": "astronautinews:0c6e79f4d138",
-      "sourceId": "astronautinews",
-      "source": "AstronautiNEWS",
-      "platform": "rss",
-      "category": "spazio",
-      "title": "È rientrato l’equipaggio della missione SpaceX Crew-12",
-      "url": "https://www.astronautinews.it/2026/10/e-rientrato-lequipaggio-della-missione-spacex-crew-12/",
-      "image": "https://www.astronautinews.it/wp-content/uploads/2026/10/unnamed2.jpg",
-      "summary": "Dopo oltre sette mesi a bordo della Stazione Spaziale Internazionale ( ISS ), la missione SpaceX Crew-12 della NASA è ammarata giovedì 8 ottobre nell’Oceano Pacifico, al largo della costa di Los Angeles. «Jessica, Jac...",
-      "date": "2026-10-12T09:00:00.0000000Z"
     }
   ]
 }

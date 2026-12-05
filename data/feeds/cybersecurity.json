@@ -1,7 +1,19 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-05T09:52:38.1078401Z",
+  "updated": "2026-12-05T18:33:32.3017908Z",
   "items": [
+    {
+      "id": "cybersecurity360:7bc5b53a6c5f",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Migrazione post-quantistica, la guida per le imprese italiane",
+      "url": "https://www.cybersecurity360.it/quantum-computing/migrazione-post-quantistica-la-guida-per-le-imprese-italiane/",
+      "image": null,
+      "summary": "La roadmap ACN fissa tempi e criteri per la migrazione post-quantistica. Una guida per le imprese italiane su rischi, inventario, algoritmi, fornitori, obblighi e primi 90 giorni, letta dal punto di vista di chi attac...",
+      "date": "2026-12-05T09:52:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:90c3fbca71eb",
       "sourceId": "cybersecurity360",
@@ -109,18 +121,6 @@
       "image": null,
       "summary": "MySupport era sull’App Store di Apple, FirmaDigitale per Android imitava un servizio per i richiedenti asilo. Le inchieste su UltraMob e Morpheus mostrano come app apparentemente legittime possano diventare strumenti ...",
       "date": "2026-12-04T09:08:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:84af028365e6",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cloudflare, post-quantum entro il 2027: cosa cambia per i clienti italiani",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/cloudflare-post-quantum-entro-il-2027-cosa-cambia-per-i-clienti-italiani/",
-      "image": null,
-      "summary": "Cloudflare anticipa dal 2029 al 2027 la migrazione alla crittografia post-quantistica. I clienti italiani beneficeranno degli aggiornamenti della rete, ma devono verificare server, certificati, VPN e fornitori per pro...",
-      "date": "2026-12-04T08:10:29.0000000Z"
     }
   ]
 }
