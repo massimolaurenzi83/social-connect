@@ -1,7 +1,19 @@
 {
   "category": "cucina",
-  "updated": "2026-12-04T19:08:45.4530971Z",
+  "updated": "2026-12-05T01:47:41.7454117Z",
   "items": [
+    {
+      "id": "giallozafferano:2690ac43023a",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Crostata al tiramisù",
+      "url": "https://ricette.giallozafferano.it/Crostata-al-tiramisu.html",
+      "image": "https://www.giallozafferano.it/images/369-36945/Crostata-al-tiramisu_1200x800.jpg",
+      "summary": "La crostata al tiramisù è un dessert raffinato e goloso che nasce dall'incontro di due grandi classici della pasticceria: la crostata e il tiramisù. Un dolce che racchiude tutti i sapori amati da sempre in una veste n...",
+      "date": "2026-12-04T16:09:00.0000000Z"
+    },
     {
       "id": "giallozafferano:4b321d8e3083",
       "sourceId": "giallozafferano",
@@ -217,18 +229,6 @@
       "image": "https://www.giallozafferano.it/images/202-20205/Friselle-con-cotechino-e-lenticchie-per-capodanno_1200x800.jpg",
       "summary": "Con le friselle con cotechino e lenticchie portate in tavola un antipasto che unisce il gusto della tradizione a una presentazione originale, perfetta per le festività natalizie . Cotechino e lenticchie , il grande cl...",
       "date": "2026-12-02T15:02:14.0000000Z"
-    },
-    {
-      "id": "giallozafferano:f5a6a3ab190f",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Centrotavola di stelline",
-      "url": "https://ricette.giallozafferano.it/Centrotavola-di-stelline-per-natale.html",
-      "image": "https://www.giallozafferano.it/images/152-15233/Centrotavola-di-stelline-per-natale_1200x800.jpg",
-      "summary": "Il centrotavola di stelline porta sulla tavola delle feste tutta la golosità di una decorazione da condividere! Se avete già scelto il menu della Vigilia o quello di Natale , è il momento di pensare a un dettaglio spe...",
-      "date": "2026-12-02T14:54:46.0000000Z"
     },
     {
       "id": "dissapore:a89f00fce0e2",

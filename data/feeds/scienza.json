@@ -1,7 +1,31 @@
 {
   "category": "scienza",
-  "updated": "2026-12-04T19:08:45.4653434Z",
+  "updated": "2026-12-05T01:47:41.7273542Z",
   "items": [
+    {
+      "id": "focus:2b05b3df387d",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Natale tra le stelle",
+      "url": "https://www.focus.it/scienza/spazio/natale-tra-le-stelle",
+      "image": "https://www.focus.it/images/2026/12/05/museo_w630.jpg?imbypass=true",
+      "summary": "Lanciatori da costruire, orti in orbita e una base su Marte da salvare. A Milano il Museo della Scienza dedica tre settimane allo spazio, con una novità: il primo satellite italiano.",
+      "date": "2026-12-05T00:00:00.0000000Z"
+    },
+    {
+      "id": "focus:5e837223b624",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "L'incidente al centro di ricerca nucleare russo",
+      "url": "https://www.focus.it/scienza/scienze/incendio-nel-centro-nucleare-russo-di-sarov-ci-sono-rischi-per-l-italia-cosa-sappiamo-sulle-radiazioni",
+      "image": "https://www.focus.it/images/2026/12/05/sarov_w630.jpg?imbypass=true",
+      "summary": "Cinque morti in un incendio nel centro di ricerca nucleare russo di Sarov. Gli esperti di SIMA spiegano quali sono i rischi per la salute e perché al momento non c'è motivo di allarme in Italia.",
+      "date": "2026-12-05T00:00:00.0000000Z"
+    },
     {
       "id": "media-inaf:5a148e8a7718",
       "sourceId": "media-inaf",
@@ -222,18 +246,6 @@
       "date": "2026-12-03T09:00:00.0000000Z"
     },
     {
-      "id": "focus:93cb590267ed",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Come si sopravviveva al gelo senza i termosifoni?",
-      "url": "https://www.focus.it/cultura/storia/animali-in-casa-letti-condivisi-e-zuppe-ecco-come-si-sopravviveva-al-gelo-prima-dei-termosifoni",
-      "image": "https://www.focus.it/images/2026/11/19/freddo-camino_w630.jpg?imbypass=true",
-      "summary": "Prima dell'arrivo dei termosifoni, battere i denti in casa d'inverno era una condizione comune a tutti i ceti sociali, dai contadini ai nobili di Versailles. Ecco le ingegnose strategie per difenderci dal freddo nei s...",
-      "date": "2026-12-03T08:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:aa6f8195183a",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -244,18 +256,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Gemini_Generated_Image_f1ymarf1ymarf1ym-150x150.jpeg",
       "summary": "Analizzando dati fotometrici del telescopio spaziale Tess della Nasa e dati spettroscopici dello strumento Harps-N installato al Telescopio nazionale Galileo, uno studio guidato da Mattia D’Arpa dell’Inaf di Palermo h...",
       "date": "2026-12-03T06:58:42.0000000Z"
-    },
-    {
-      "id": "focus:262cc723a79a",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Nella mente di un giudice",
-      "url": "https://www.focus.it/comportamento/psicologia/fame-tifo-sportivo-e-falsi-ricordi-sono-solo-alcune-delle-trappole-mentali-che-possono-cambiare-l-esito-di-un-processo",
-      "image": "https://www.focus.it/images/2026/12/02/tribunale-milano_w630.jpg?imbypass=true",
-      "summary": "Un calo di zuccheri, l'aspetto fisico dell'imputato o persino la sconfitta della squadra del cuore possono influenzare la sentenza di un giudice, mentre errori inconsapevoli nella memoria dei testimoni possono determi...",
-      "date": "2026-12-03T05:00:00.0000000Z"
     },
     {
       "id": "media-inaf:bfdc00f3ed72",
@@ -328,7 +328,7 @@
       "title": "Da Gaia, tre miliardi di oggetti e 23 nuovi buchi neri",
       "url": "https://www.media.inaf.it/2026/12/02/gaia-dr4/",
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/preview-dr4-150x150.jpg",
-      "summary": "Con la Data Release 4 (Dr4), il primo grande rilascio di dati di Gaia, l’Esa pubblica la metà delle osservazioni raccolte dalla missione: 1,5 miliardi di misure su 2,8 miliardi di stelle e altri oggetti celesti, tra c...",
+      "summary": "Con la Data Release 4 (Dr4), il primo grande rilascio di dati di Gaia, l’Esa pubblica la metà delle osservazioni raccolte dalla missione: 1500 miliardi di misure su 2,8 miliardi di stelle e altri oggetti celesti, tra ...",
       "date": "2026-12-02T14:05:31.0000000Z"
     },
     {
