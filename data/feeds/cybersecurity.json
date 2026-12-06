@@ -1,7 +1,19 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-05T18:33:32.3017908Z",
+  "updated": "2026-12-06T00:31:50.2306945Z",
   "items": [
+    {
+      "id": "cybersecurity360:862fa572bf61",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Mooney conferma l’attacco informatico e il furto di dati: cosa sappiamo",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/",
+      "image": null,
+      "summary": "Mooney conferma un attacco informatico con esfiltrazione di dati e dichiara di aver bloccato l’intrusione, effettuato le notifiche previste e respinto le richieste di riscatto. Resta da accertare l’entità del furto ri...",
+      "date": "2026-12-05T19:44:39.0000000Z"
+    },
     {
       "id": "cybersecurity360:7bc5b53a6c5f",
       "sourceId": "cybersecurity360",
@@ -109,18 +121,6 @@
       "image": null,
       "summary": "Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data breach al legittimo interesse per l'AI e ...",
       "date": "2026-12-04T09:45:21.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d1eb8775d019",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "MySupport e FirmaDigitale: le app di facciata dello spyware italiano",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/mysupport-e-firmadigitale-le-app-di-facciata-dello-spyware-italiano/",
-      "image": null,
-      "summary": "MySupport era sull’App Store di Apple, FirmaDigitale per Android imitava un servizio per i richiedenti asilo. Le inchieste su UltraMob e Morpheus mostrano come app apparentemente legittime possano diventare strumenti ...",
-      "date": "2026-12-04T09:08:00.0000000Z"
     }
   ]
 }
