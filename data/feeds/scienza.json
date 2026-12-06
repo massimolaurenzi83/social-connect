@@ -1,7 +1,43 @@
 {
   "category": "scienza",
-  "updated": "2026-12-06T08:05:33.1599152Z",
+  "updated": "2026-12-06T17:02:11.5292511Z",
   "items": [
+    {
+      "id": "focus:01f6921caaef",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Il quartiere dei robot a Singapore",
+      "url": "https://www.focus.it/tecnologia/innovazione/a-singapore-c-e-un-intero-quartiere-dove-i-robot-puliscono-fanno-consegne-e-chiamano-l-ascensore",
+      "image": "https://www.focus.it/images/2026/12/04/robot-umani_w630.jpg?imbypass=true",
+      "summary": "Al Punggol Digital District una rete di oltre 20.000 sensori permette a robot di aziende diverse di attraversare tornelli, aprire porte e consegnare pacchi tra gli edifici. Un esperimento nato per rispondere al calo d...",
+      "date": "2026-12-06T11:00:00.0000000Z"
+    },
+    {
+      "id": "focus:0f25e657ca07",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Abbiamo scoperto due nuovi tardigradi corazzati",
+      "url": "https://www.focus.it/ambiente/animali/abbiamo-scoperto-due-nuovi-tardigradi-corazzati",
+      "image": "https://www.focus.it/images/2026/12/04/tardigradi_w630.jpg?imbypass=true",
+      "summary": "Sulla cima di una montagna sottomarina nell’Atlantico abbiamo scoperto due nuove specie di tardigradi, corazzati e con bizzarri genitali.",
+      "date": "2026-12-06T07:00:00.0000000Z"
+    },
+    {
+      "id": "focus:a40e6f52f0d7",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Stare in fila può farci ammalare",
+      "url": "https://www.focus.it/scienza/salute/stare-in-fila-puo-farci-ammalare-ecco-come-ridurre-il-rischio-di-inalare-i-virus-altrui",
+      "image": "https://www.focus.it/images/2026/12/02/in-coda-al-gate_w630.jpg?imbypass=true",
+      "summary": "La fisica dei fluidi offre una soluzione per ridurre al minimo il tempo trascorso immersi nelle goccioline respiratorie di chi ci precede nella fila.",
+      "date": "2026-12-06T05:00:00.0000000Z"
+    },
     {
       "id": "focus:f66ccab34f76",
       "sourceId": "focus",
@@ -173,18 +209,6 @@
       "date": "2026-12-04T08:00:00.0000000Z"
     },
     {
-      "id": "focus:6dea8ef7a127",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Chi erano davvero gli elfi?",
-      "url": "https://www.focus.it/cultura/curiosita/prima-dell-elf-on-the-shelf-chi-erano-davvero-gli-elfi",
-      "image": "https://www.focus.it/images/2026/12/03/elf-on-the-shelf_w630.jpg?imbypass=true",
-      "summary": "Elf on the Shelf è una tradizione americana e deriva da un libro illustrato, ma l'origine degli elfi si trova nella mitologia norrena e anglosassone.",
-      "date": "2026-12-04T07:00:00.0000000Z"
-    },
-    {
       "id": "geopop:Bsw-4HPfWCk",
       "sourceId": "geopop",
       "source": "Geopop",
@@ -198,18 +222,6 @@
       "date": "2026-12-04T06:00:05.0000000Z"
     },
     {
-      "id": "focus:26d753843499",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Perché ti spaventi se senti urlare?",
-      "url": "https://www.focus.it/comportamento/psicologia/perche-il-cervello-si-attiva-cosi-velocemente-in-risposta-a-un-urlo-o-un-allarme",
-      "image": "https://www.focus.it/images/2026/12/03/sotto-shock_w630.jpg?imbypass=true",
-      "summary": "Una scorciatoia tra due regioni del cervello fa in modo che i suoni dal forte contenuto emotivo mettano in allerta ancora prima di essere analizzati.",
-      "date": "2026-12-04T05:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:e32a83327245",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -220,18 +232,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Figura-1_bis-150x150.png",
       "summary": "Presentate le prime immagini del progetto MeerKat+. Un importante traguardo per la radioastronomia, frutto della collaborazione internazionale per ampliare le capacità del radiotelescopio precursore di Skao. Roberto R...",
       "date": "2026-12-03T17:08:59.0000000Z"
-    },
-    {
-      "id": "focus:2425dadd04d0",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Forum Orienta Taranto: due giorni tra aule piene e strade possibili",
-      "url": "https://www.focus.it/comportamento/scuola-e-universita/forum-orienta-taranto-la-sorpresa-e-nell-offerta",
-      "image": "https://www.focus.it/images/2026/12/02/maf-taranto_w630.jpg?imbypass=true",
-      "summary": "Si è chiusa alla Scuola Sottufficiali della Marina Militare la tappa tarantina del Mondadori Academy Forum Orienta. In due giorni sono arrivati più di 5.000 studenti. Il secondo giorno, in quattro aule, si è parlato d...",
-      "date": "2026-12-03T15:00:00.0000000Z"
     },
     {
       "id": "media-inaf:28611c7e41d4",

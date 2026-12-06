@@ -1,7 +1,31 @@
 {
   "category": "cripto",
-  "updated": "2026-12-06T08:05:33.1702281Z",
+  "updated": "2026-12-06T17:02:11.5786219Z",
   "items": [
+    {
+      "id": "cryptonomist:0ccda43922d5",
+      "sourceId": "cryptonomist",
+      "source": "The Cryptonomist",
+      "platform": "rss",
+      "category": "cripto",
+      "title": "BitGo e la crittografia: Belshe non trova prove di un briefing USA",
+      "url": "https://cryptonomist.ch/2026/12/06/bitgo-e-la-crittografia/",
+      "image": null,
+      "summary": "BitGo e la crittografia: il CEO Mike Belshe afferma di non trovare prove di un briefing del governo sulle private key di Bitcoin.",
+      "date": "2026-12-06T08:32:01.0000000Z"
+    },
+    {
+      "id": "cryptonomist:29a0950fa30c",
+      "sourceId": "cryptonomist",
+      "source": "The Cryptonomist",
+      "platform": "rss",
+      "category": "cripto",
+      "title": "La transazione quantum-resistant su Bitcoin si firma in circa 20 secondi",
+      "url": "https://cryptonomist.ch/2026/12/06/transazione-quantum-resistant-su-bitcoin/",
+      "image": null,
+      "summary": "La nuova transazione quantum-resistant su Bitcoin è stata realizzata in maniera efficace da ricercatori di Yale e NYU.",
+      "date": "2026-12-06T08:29:38.0000000Z"
+    },
     {
       "id": "cryptonomist:b22c6bce4c50",
       "sourceId": "cryptonomist",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "L'Antminer S21 XP di Bitmain ha coperto i costi di energia il 4 dicembre, a differenza del modello S21 standard.",
       "date": "2026-12-04T15:26:09.0000000Z"
-    },
-    {
-      "id": "cryptonomist:1e72fbc5e20f",
-      "sourceId": "cryptonomist",
-      "source": "The Cryptonomist",
-      "platform": "rss",
-      "category": "cripto",
-      "title": "La transizione di Celestia alla crittografia post-quantistica accelera",
-      "url": "https://cryptonomist.ch/2026/12/04/crittografia-post-quantistica-di-celestia/",
-      "image": null,
-      "summary": "Celestia Labs accelera la crittografia post-quantistica di Celestia, già pianificata entro il 2029, senza interventi immediati per gli utenti.",
-      "date": "2026-12-04T15:25:05.0000000Z"
-    },
-    {
-      "id": "cryptonomist:a02b31f51d79",
-      "sourceId": "cryptonomist",
-      "source": "The Cryptonomist",
-      "platform": "rss",
-      "category": "cripto",
-      "title": "Minaccia quantistica per Bitcoin, Smith: con firme post-quantistiche si potrebbe scendere sotto 1 TPS senza blocchi più grandi",
-      "url": "https://cryptonomist.ch/2026/12/04/minaccia-quantistica-per-bitcoin/",
-      "image": null,
-      "summary": "La minaccia quantistica per Bitcoin richiede nuove soluzioni crittografiche, secondo Chris Smith, che propone firme opzionali e blocchi più grandi.",
-      "date": "2026-12-04T15:13:07.0000000Z"
     }
   ]
 }

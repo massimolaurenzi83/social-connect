@@ -1,7 +1,19 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-06T08:05:33.1806898Z",
+  "updated": "2026-12-06T17:02:11.5709951Z",
   "items": [
+    {
+      "id": "ferrovie:8151051c3d07",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Ferrovie, nuovi treni, investimenti e infrastrutture, le notizie della settimana",
+      "url": "https://www.ferrovie.info/treni-reali/ferrovie-nuovi-treni-investimenti-e-infrastrutture-le-notizie-della-settimana.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10529/IMG_28529_risultato~3.jpg",
+      "summary": "Il settore ferroviario italiano continua a essere interessato da importanti novità, tra nuove consegne di materiale rotabile, progetti per il potenziamento dei servizi e investimenti nelle infrastrutture. Prosegue il ...",
+      "date": "2026-12-06T10:45:08.0000000Z"
+    },
     {
       "id": "ferrovie:27c2309a51b4",
       "sourceId": "ferrovie",
@@ -133,18 +145,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10608/ALn663_1196.JPG",
       "summary": "Si allungano sensibilmente i tempi per il ripristino della circolazione ferroviaria sulla linea del Tenda , dopo la frana che lo scorso 25 novembre ha interessato la tratta nei pressi di Airole. Al termine della prima...",
       "date": "2026-12-04T07:46:19.0000000Z"
-    },
-    {
-      "id": "ferrovie:d2e89f5af8dc",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Pescara-Roma, confermati i treni regionali fino a Termini, deroga temporanea a gennaio",
-      "url": "https://www.ferrovie.info/treni-reali/pescara-roma-confermati-i-treni-regionali-fino-a-termini-deroga-temporanea-a-gennaio.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10002/761D3228.jpg",
-      "summary": "Resta confermato il collegamento diretto tra Pescara e Roma Termini per i treni regionali veloci della relazione abruzzese, dopo il confronto tra la Regione e Rete Ferroviaria Italiana . La comunicazione è arrivata da...",
-      "date": "2026-12-04T07:39:35.0000000Z"
     }
   ]
 }
