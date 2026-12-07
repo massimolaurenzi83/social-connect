@@ -1,7 +1,19 @@
 {
   "category": "motori",
-  "updated": "2026-12-06T23:16:17.7016525Z",
+  "updated": "2026-12-07T04:21:24.8510246Z",
   "items": [
+    {
+      "id": "motor1:a3efe5aafdd5",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Skoda Octavia cambia tutto sotto il cofano, ora è anche full hybrid",
+      "url": "https://it.motor1.com/reviews/817808/skoda-octavia-2027-hybrid-prova/",
+      "image": "https://cdn.motor1.com/images/mgl/y21JXb/s3/skoda-octavia-wagon.-la-prova-su-strada.jpg",
+      "summary": "La familiare boema accoglie il nuovo full hybrid Volkswagen da 136 o 170 CV. L'ho provata, ecco come va e quanto consuma",
+      "date": "2026-12-06T23:00:00.0000000Z"
+    },
     {
       "id": "vaielettrico:a6909f0e5c07",
       "sourceId": "vaielettrico",
@@ -183,18 +195,6 @@
       "date": "2026-12-06T06:00:00.0000000Z"
     },
     {
-      "id": "insideevs:f94a8b720fec",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Auto elettriche usate, l'AI può cambiare tutto",
-      "url": "https://insideevs.it/news/817242/batterie-elettriche-ai-durata/",
-      "image": "https://cdn.motor1.com/images/mgl/Znljj3/s3/auto-elettriche-usate-l-ai-puo-cambiare-tutto.jpg",
-      "summary": "Un nuovo modello di intelligenza artificiale stima salute e vita residua delle batterie analizzando i dati di ricarica",
-      "date": "2026-12-06T06:00:00.0000000Z"
-    },
-    {
       "id": "vaielettrico:706e8737e798",
       "sourceId": "vaielettrico",
       "source": "Vaielettrico",
@@ -291,18 +291,6 @@
       "date": "2026-12-05T06:43:32.0000000Z"
     },
     {
-      "id": "insideevs:1ac891a59dfd",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Batterie al sodio, la svolta industriale è sempre più vicina",
-      "url": "https://insideevs.it/news/817241/batterie-oltre-litio-chimiche-auto/",
-      "image": "https://cdn.motor1.com/images/mgl/zx0RRb/s3/batterie-al-sodio-la-svolta-industriale-e-sempre-piu-vicina.jpg",
-      "summary": "Gli accordi di fornitura superano 70 GWh e la parità di costo con le celle LFP è attesa entro fine 2026. Ma non per tutti gli impieghi",
-      "date": "2026-12-05T06:00:00.0000000Z"
-    },
-    {
       "id": "motor1:c41dd329de94",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -312,6 +300,18 @@
       "url": "https://it.motor1.com/news/817200/galpin-rocket-speedster-storia/",
       "image": "https://cdn.motor1.com/images/mgl/W8b2Wq/s3/galpin-rocket-speedster-concept-2015.jpg",
       "summary": "Presentata nel 2015 a Pebble Beach, abbina un V8 da 750 CV a una carrozzeria allargata e alla configurazione a due posti",
+      "date": "2026-12-05T06:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:1ac891a59dfd",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Batterie al sodio, la svolta industriale è sempre più vicina",
+      "url": "https://insideevs.it/news/817241/batterie-oltre-litio-chimiche-auto/",
+      "image": "https://cdn.motor1.com/images/mgl/zx0RRb/s3/batterie-al-sodio-la-svolta-industriale-e-sempre-piu-vicina.jpg",
+      "summary": "Gli accordi di fornitura superano 70 GWh e la parità di costo con le celle LFP è attesa entro fine 2026. Ma non per tutti gli impieghi",
       "date": "2026-12-05T06:00:00.0000000Z"
     },
     {
@@ -351,18 +351,6 @@
       "date": "2026-12-04T17:00:00.0000000Z"
     },
     {
-      "id": "motor1:aebd97bd948b",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "GWM 2027, tutte le novità in arrivo",
-      "url": "https://it.motor1.com/news/817781/gwm-2027-novita-modelli/",
-      "image": "https://cdn.motor1.com/images/mgl/ko8ORM/s3/novita-gwm-2027.jpg",
-      "summary": "La Jolion Max nelle concessionarie a 30.000 euro, a metà anno i grandi fuoristrada Tank 500 e Tank 700",
-      "date": "2026-12-04T16:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:335a26e34e77",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -372,6 +360,18 @@
       "url": "https://insideevs.it/news/817839/slate-pickup-elettrico-pannello-solare/",
       "image": "https://cdn.motor1.com/images/mgl/3WBR9x/s3/slate-truck-solar-tonneau-cover-by-worksport.jpg",
       "summary": "Un copri cassone con pannelli solari da 300 W promette energia gratis per il pickup. Ecco quanto costa e come funziona",
+      "date": "2026-12-04T16:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:aebd97bd948b",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "GWM 2027, tutte le novità in arrivo",
+      "url": "https://it.motor1.com/news/817781/gwm-2027-novita-modelli/",
+      "image": "https://cdn.motor1.com/images/mgl/ko8ORM/s3/novita-gwm-2027.jpg",
+      "summary": "La Jolion Max nelle concessionarie a 30.000 euro, a metà anno i grandi fuoristrada Tank 500 e Tank 700",
       "date": "2026-12-04T16:00:00.0000000Z"
     },
     {
@@ -409,18 +409,6 @@
       "image": "https://cdn.motor1.com/images/mgl/9mWZXv/s3/tesla-cybercab-robotaxi.jpg",
       "summary": "Tesla apre le vendite ai privati, ma solo pochi potranno acquistarlo. Per la diffusione su larga scala bisognerà aspettare il 2027",
       "date": "2026-12-04T14:20:19.0000000Z"
-    },
-    {
-      "id": "motor1:808fbf7e5c51",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "DR Automobiles Groupe festeggia 20 anni e riporta la produzione in Italia",
-      "url": "https://it.motor1.com/news/817817/dr-automobiles-groupe-20-anni/",
-      "image": "https://cdn.motor1.com/images/mgl/bgOLvk/s3/dr-automobiles-groupe-festeggia-20-anni-e-riporta-la-produzione-in-italia.jpg",
-      "summary": "Dal 2027 il gruppo riporta la produzione in Italia, con un nuovo impianto a Macchia d'Isernia",
-      "date": "2026-12-04T14:00:00.0000000Z"
     },
     {
       "id": "insideevs:b394df31d116",
@@ -517,6 +505,18 @@
       "image": "https://cdn.motor1.com/images/mgl/eoWqgV/s3/auto-elettrica-usata-il-certificato-che-ti-dice-quanta-batteria-e-rimasta.jpg",
       "summary": "Il certificato dello stato di salute confronta la capacità attuale della batteria con quella originale di fabbrica",
       "date": "2026-12-03T13:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:b2716a8e9910",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Ponte dell’Immacolata, quanto spendi davvero in auto elettrica in autostrada",
+      "url": "https://insideevs.it/news/817248/ponte-immacolata-2026-viaggio-auto-elettrica/",
+      "image": "https://cdn.motor1.com/images/mgl/7Z1RGo/s3/ponte-dell-immacolata-quanto-spendi-davvero-in-auto-elettrica-in-autostrada.jpg",
+      "summary": "Da Milano a Bolzano, da Roma a Firenze: quanto si spende alle colonnine HPC e come risparmiare scegliendo la tariffa giusta",
+      "date": "2026-12-03T12:00:00.0000000Z"
     },
     {
       "id": "motor1:d4714e39fbc0",
