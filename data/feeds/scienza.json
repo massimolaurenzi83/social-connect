@@ -1,7 +1,68 @@
 {
   "category": "scienza",
-  "updated": "2026-12-07T04:21:24.8379016Z",
+  "updated": "2026-12-07T15:54:07.8477759Z",
   "items": [
+    {
+      "id": "focus:1ab8cda013c7",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Quando è nato il Sistema sanitario in Italia?",
+      "url": "https://www.focus.it/cultura/storia/dalla-mutua-alle-case-di-comunita-come-sta-cambiando-sistema-sanitario-nazionale-come-ci-siamo-arrivati",
+      "image": "https://www.focus.it/images/2026/12/03/ospedale-siena_w630.jpg?imbypass=true",
+      "summary": "Ripercorriamo le tappe che hanno portato alla nascita del Sistema sanitario nazionale: dalle Congregazioni di carità napoleoniche ai medici condotti di fine Ottocento, passando per il caos delle casse mutue fino alla ...",
+      "date": "2026-12-07T11:00:00.0000000Z"
+    },
+    {
+      "id": "media-inaf:b9dcd20041ef",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Tutti i colori di Euclid",
+      "url": "https://www.media.inaf.it/2026/12/07/tutti-i-colori-di-euclid/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/cover-nisp-150x150.jpg",
+      "summary": "Oltre alle immagini di un ventesimo del cielo, la Data Release 1 della missione Euclid contiene un gran numero di spettri, ottenuti scomponendo la luce dei corpi celesti in tutti i suoi “colori”. Per toccare con mano ...",
+      "date": "2026-12-07T10:22:58.0000000Z"
+    },
+    {
+      "id": "focus:8aa6fdd71dc7",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Il dinosauro con l’aria condizionata nel becco",
+      "url": "https://www.focus.it/ambiente/animali/il-dinosauro-con-l-aria-condizionata-nel-becco",
+      "image": "https://www.focus.it/images/2026/12/03/tethyshadros-insularis_w630.jpg?imbypass=true",
+      "summary": "Nuove scoperte su “Antonio”, il dinosauro di Trieste, rivelano che il suo becco era completamente diverso da come pensassimo.",
+      "date": "2026-12-07T08:00:00.0000000Z"
+    },
+    {
+      "id": "geopop:dwnXdtdZluI",
+      "sourceId": "geopop",
+      "source": "Geopop",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "Quante partite bisogna vincere per diventare il campione del più grande campionato del mondo?",
+      "url": "https://www.youtube.com/watch?v=dwnXdtdZluI",
+      "image": "https://i.ytimg.com/vi/dwnXdtdZluI/hqdefault.jpg",
+      "summary": "",
+      "videoId": "dwnXdtdZluI",
+      "date": "2026-12-07T06:00:39.0000000Z"
+    },
+    {
+      "id": "focus:af1bb7007819",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Perché il cuore adulto non si autoripara?",
+      "url": "https://www.focus.it/scienza/salute/perche-il-cuore-adulto-non-si-autoripara",
+      "image": "https://www.focus.it/images/2026/12/02/cuore-che-batte_w630.jpg?imbypass=true",
+      "summary": "Una funzione fondamentale del cuore impedisce meccanismi di autorigenerazione in caso di danno cellulare.",
+      "date": "2026-12-07T05:00:00.0000000Z"
+    },
     {
       "id": "focus:01f6921caaef",
       "sourceId": "focus",
@@ -100,18 +161,6 @@
       "date": "2026-12-05T05:00:00.0000000Z"
     },
     {
-      "id": "focus:2b05b3df387d",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Natale tra le stelle",
-      "url": "https://www.focus.it/scienza/spazio/natale-tra-le-stelle",
-      "image": "https://www.focus.it/images/2026/12/05/museo_w630.jpg?imbypass=true",
-      "summary": "Lanciatori da costruire, orti in orbita e una base su Marte da salvare. A Milano il Museo della Scienza dedica tre settimane allo spazio, con una novità: il primo satellite italiano.",
-      "date": "2026-12-05T00:00:00.0000000Z"
-    },
-    {
       "id": "focus:5e837223b624",
       "sourceId": "focus",
       "source": "Focus",
@@ -121,6 +170,18 @@
       "url": "https://www.focus.it/scienza/scienze/incendio-nel-centro-nucleare-russo-di-sarov-ci-sono-rischi-per-l-italia-cosa-sappiamo-sulle-radiazioni",
       "image": "https://www.focus.it/images/2026/12/05/sarov_w630.jpg?imbypass=true",
       "summary": "Cinque morti in un incendio nel centro di ricerca nucleare russo di Sarov. Gli esperti di SIMA spiegano quali sono i rischi per la salute e perché al momento non c'è motivo di allarme in Italia.",
+      "date": "2026-12-05T00:00:00.0000000Z"
+    },
+    {
+      "id": "focus:2b05b3df387d",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Natale tra le stelle",
+      "url": "https://www.focus.it/scienza/spazio/natale-tra-le-stelle",
+      "image": "https://www.focus.it/images/2026/12/05/museo_w630.jpg?imbypass=true",
+      "summary": "Lanciatori da costruire, orti in orbita e una base su Marte da salvare. A Milano il Museo della Scienza dedica tre settimane allo spazio, con una novità: il primo satellite italiano.",
       "date": "2026-12-05T00:00:00.0000000Z"
     },
     {
@@ -171,42 +232,6 @@
       "summary": "",
       "videoId": "Ek1mnBOtsF0",
       "date": "2026-12-04T12:00:18.0000000Z"
-    },
-    {
-      "id": "focus:738b84163e24",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Che ore sono, sulla Luna?",
-      "url": "https://www.focus.it/scienza/spazio/il-tempo-della-luna-come-calcoleremo-il-fuso-orario-lunare",
-      "image": "https://www.focus.it/images/2026/12/02/tempo-lunare_w630.jpg?imbypass=true",
-      "summary": "Proposti due modi per definire l'ora lunare, il tempo che scandirà le prossime missioni sulla Luna: quale sceglieremo? Il dibattito è aperto.",
-      "date": "2026-12-04T11:00:00.0000000Z"
-    },
-    {
-      "id": "focus:a5804ea55103",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Quanti animali vivono nelle nostre case?",
-      "url": "https://www.focus.it/ambiente/animali/quanti-animali-vivono-nelle-nostre-case",
-      "image": "https://www.focus.it/images/2026/12/02/coccinella_w630.jpg?imbypass=true",
-      "summary": "Gli ambienti domestici sono un ecosistema ricchissimo e poco studiato: ecco con quanti e quali animali condividiamo le nostre case (spesso senza saperlo).",
-      "date": "2026-12-04T09:00:00.0000000Z"
-    },
-    {
-      "id": "focus:357fa702c2e1",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Il trizio: una sfida chiave per le future centrali a fusione",
-      "url": "https://www.focus.it/native/il-trizio-una-sfida-chiave-per-le-future-centrali-a-fusione",
-      "image": "https://www.focus.it/images/2026/12/02/sistema-glovebox-progettato-per-la-gestione-del-trizio-nell-active-gas-handling-system-presso-culham-campus-di-ukaea_w630.jpg?imbypass=true",
-      "summary": "Le future centrali a fusione avranno bisogno di un tipo di idrogeno così raro che in tutto il mondo ce ne sono 25-30 chili. Per questo una parte crescente della ricerca si concentra su come fabbricarlo e riciclarlo",
-      "date": "2026-12-04T08:00:00.0000000Z"
     },
     {
       "id": "geopop:Bsw-4HPfWCk",
@@ -383,18 +408,6 @@
       "date": "2026-12-01T17:30:16.0000000Z"
     },
     {
-      "id": "media-inaf:8e4b4ebc34d9",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Gaia Dr4, mercoledì il nuovo rilascio dati",
-      "url": "https://www.media.inaf.it/2026/12/01/gaia-dr4-evento/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2024/11/Fig2-2-150x150.jpg",
-      "summary": "Alle ore 12:00 di domani, mercoledì 2 dicembre, l'Agenzia spaziale europea (Esa) e il consorzio Dpac (Data Processing and Analysis Consortium) renderanno pubblica la Data Release 4 (Dr4) di Gaia, il satellite astromet...",
-      "date": "2026-12-01T12:21:03.0000000Z"
-    },
-    {
       "id": "geopop:doZ5ug3NirU",
       "sourceId": "geopop",
       "source": "Geopop",
@@ -445,19 +458,6 @@
       "summary": "",
       "videoId": "Om2FOYZ7X9c",
       "date": "2026-11-27T06:00:39.0000000Z"
-    },
-    {
-      "id": "geopop:flHY7ju-kkM",
-      "sourceId": "geopop",
-      "source": "Geopop",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "Cosa faccio dopo il diploma? Le alternative a lavoro e università per gli amanti della scienza",
-      "url": "https://www.youtube.com/watch?v=flHY7ju-kkM",
-      "image": "https://i.ytimg.com/vi/flHY7ju-kkM/hqdefault.jpg",
-      "summary": "",
-      "videoId": "flHY7ju-kkM",
-      "date": "2026-11-26T17:30:36.0000000Z"
     },
     {
       "id": "curiuss:W6VI4sGOij4",

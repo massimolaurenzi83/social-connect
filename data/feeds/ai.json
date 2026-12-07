@@ -1,7 +1,43 @@
 {
   "category": "ai",
-  "updated": "2026-12-07T04:21:24.8528904Z",
+  "updated": "2026-12-07T15:54:07.8501599Z",
   "items": [
+    {
+      "id": "ai4business:df764c078de4",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "OpenEuroLLM: al Cineca il primo modello AI aperto del progetto europeo",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/openeurollm-al-cineca-il-primo-modello-ai-aperto-del-progetto-europeo/",
+      "image": null,
+      "summary": "Il consorzio OpenEuroLLM presenta Prelude 9B, addestrato con 1.024 GPU sul supercomputer Leonardo del Cineca. Il modello apre pesi, codice e informazioni sui dati, eguaglia Qwen3.5 9B nei test multilingue del progetto...",
+      "date": "2026-12-07T15:26:58.0000000Z"
+    },
+    {
+      "id": "ai4business:b64f34c4774b",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "AI risk management: cosa deve sapere il Cda nel 2027",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-risk-management-cosa-deve-sapere-il-cda-nel-2027/",
+      "image": null,
+      "summary": "Come strutturare un framework di AI risk management per il consiglio di amministrazione: rischi legali e reputazionali, AI Act con le nuove scadenze, NIST AI RMF e ISO 42001, comitati, propensione al rischio, metriche...",
+      "date": "2026-12-07T11:12:32.0000000Z"
+    },
+    {
+      "id": "ai4business:a7fa3bff10d0",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Crittografia post-quantistica: l’avviso della NSA. Per i responsabili della sicurezza urge l’inventario",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/crittografia-post-quantistica-lavviso-della-nsa-per-i-responsabili-della-sicurezza-urge-linventario/",
+      "image": null,
+      "summary": "La NSA ha chiesto di accelerare la crittografia post-quantistica dopo le scoperte segnalate da società di AI, senza dire quali algoritmi siano coinvolti. Chrome ha fissato il 15 marzo 2027 per le CA con chiavi P-256. ...",
+      "date": "2026-12-07T09:47:13.0000000Z"
+    },
     {
       "id": "ai4business:23613c0f07d2",
       "sourceId": "ai4business",
@@ -87,30 +123,6 @@
       "date": "2026-12-04T09:15:57.0000000Z"
     },
     {
-      "id": "ai4business:6b4671cb6113",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Sanders: l’AI è un’emergenza, il Congresso fermi i modelli avanzati",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/sanders-lai-e-unemergenza-il-congresso-fermi-i-modelli-avanzati/",
-      "image": null,
-      "summary": "Il senatore Usa Bernie Sanders definisce l’AI un’emergenza nazionale e chiede al Congresso una pausa sui sistemi avanzati e il divieto di superintelligenza. La proposta è ancora da approvare; Anthropic intanto rinvia ...",
-      "date": "2026-12-04T08:00:00.0000000Z"
-    },
-    {
-      "id": "ai4business:0598cb79c0d2",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "La sfida dell’AI alla crittografia: che rivelano gli ultimi allarmi",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/la-sfida-dellai-alla-crittografia-che-rivelano-gli-ultimi-allarmi/",
-      "image": null,
-      "summary": "AI e crittografia: le nuove scoperte matematiche spingono NSA e otto Big Tech ad accelerare la migrazione post-quantistica. RSA e curve ellittiche sono sotto osservazione, ma non ci sono prove pubbliche di una violazi...",
-      "date": "2026-12-03T14:53:44.0000000Z"
-    },
-    {
       "id": "guerredirete:9ede4d02a7b9",
       "sourceId": "guerredirete",
       "source": "Guerre di Rete",
@@ -121,18 +133,6 @@
       "image": "https://www.guerredirete.it/img/asset/YXNzZXRzL2FydGljb2xpLWZlYXR1cmVkL2NoZS1jb3NhLWZhLWxpbnRlbGxpZ2VuemEtYXJ0aWZpY2lhbGUtaW4tZ3VlcnJhLnBuZw/che-cosa-fa-lintelligenza-artificiale-in-guerra.png?w=1280&amp;h=720&amp;fit=crop&amp;s=67c09b5b28e84a5a685232e6fbecb372",
       "summary": "Ci preoccupiamo di un'intelligenza artificiale che domani potrebbe sfuggire al controllo umano, mentre già oggi affidiamo a sistemi fallibili decisioni dalle conseguenze potenzialmente catastrofiche.",
       "date": "2026-12-03T13:17:00.0000000Z"
-    },
-    {
-      "id": "ai4business:189d60dc5519",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Open Innovation: integrare le tecnologie emergenti nei processi industriali consolidati",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/open-innovation-integrare-le-tecnologie-emergenti-nei-processi-industriali-consolidati/",
-      "image": null,
-      "summary": "L’Open innovation amplia l’accesso a competenze e tecnologie, ma introduce rischi legati alla compatibilità, alla proprietà intellettuale e alla continuità operativa. L’AIOps può fornire dati sull’impatto delle soluzi...",
-      "date": "2026-12-03T12:04:56.0000000Z"
     },
     {
       "id": "guerredirete:2359de731f91",

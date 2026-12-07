@@ -1,7 +1,91 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-07T04:21:24.8428473Z",
+  "updated": "2026-12-07T15:54:07.8724021Z",
   "items": [
+    {
+      "id": "cybersecurity360:a08654186a9a",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "L’auto aziendale sa sempre dove si trova. Il datore di lavoro, meglio di no",
+      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/lauto-aziendale-sa-sempre-dove-si-trova-il-datore-di-lavoro-meglio-di-no/",
+      "image": null,
+      "summary": "Le auto aziendali di ultima generazione escono dalla fabbrica con la geolocalizzazione a bordo e l'accesso ai dati arriva per primo all'azienda. Quando il veicolo è assegnato a un solo dipendente, magari anche per uso...",
+      "date": "2026-12-07T15:31:08.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6c53ddf0a740",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Crittografia e AI: distinguere l’urgenza dall’emergenza",
+      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-e-ai-distinguere-lurgenza-dallemergenza/",
+      "image": null,
+      "summary": "Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle responsabilità e sul rapporto tra con...",
+      "date": "2026-12-07T14:57:14.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:bafa107eff02",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Antivirus aziendale per PMI Kaspersky Small Office Security: suite completa con VPN, gestore password, Security Awareness Training e buono Amazon",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/antivirus-aziendale-pmi-kaspersky-small-office-security-vpn/",
+      "image": null,
+      "summary": "Kaspersky Small Office Security Premium propone una suite di sicurezza informatica per cinque utenti, con antivirus, VPN, password manager e formazione. Il piano triennale costa 575 euro in promozione e include anche ...",
+      "date": "2026-12-07T10:13:43.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:d33879e233aa",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Compliance aliena",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/compliance-aliena/",
+      "image": null,
+      "summary": "La percezione di una compliance digitale europea come \"aliena\" è un tema pari al noto elefante nella stanza, dal momento che gli obiettivi pur condivisibili delle norme spesso vengono accompagnati da oneri sproporzion...",
+      "date": "2026-12-07T09:30:38.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:1217ea47ceb8",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Crittografia post-quantum, l’appello ACN dopo le scoperte sull’AI",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/crittografia-post-quantum-lappello-acn-dopo-le-scoperte-sullai/",
+      "image": null,
+      "summary": "Anthropic e OpenAI confermano di aver individuato debolezze in una parte della crittografia oggi in uso. Gli algoritmi coinvolti restano riservati. L’ACN chiede a PA e imprese di accelerare la migrazione post-quantum ...",
+      "date": "2026-12-07T09:22:04.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:dbd808ac7c1b",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Edifici intelligenti, così la cyber security entra negli impianti di casa",
+      "url": "https://www.cybersecurity360.it/outlook/edifici-intelligenti-cybersecurity/",
+      "image": null,
+      "summary": "Climatizzazione, illuminazione, accessi e consumi energetici dipendono sempre più da sistemi connessi. L’istituto statunitense di riferimento per gli standard tecnologici mette nero su bianco cosa fare per proteggerli...",
+      "date": "2026-12-07T09:06:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:60f542fb4730",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Crittografia post-quantistica: quali app e servizi la usano già",
+      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantistica-quali-app-e-servizi-la-usano-gia/",
+      "image": null,
+      "summary": "OpenAI e Anthropic anticipano la migrazione al primo semestre del 2027. La crittografia post-quantistica è già disponibile su browser, Signal e iMessage, ma non tutte le connessioni e le firme sono protette. Il punto ...",
+      "date": "2026-12-07T06:37:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:862fa572bf61",
       "sourceId": "cybersecurity360",
@@ -37,90 +121,6 @@
       "image": null,
       "summary": "L’UE contesta in via preliminare a Meta la gestione delle inserzioni truffa su Facebook e Instagram. Bruxelles chiede controlli più efficaci sugli inserzionisti e sulle campagne. Il caso mette a fuoco quanta esposizio...",
       "date": "2026-12-04T17:17:53.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:2e63b7bdee83",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "La truffa dei 200 euro per confermare il ristorante: data breach di Superb",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/la-truffa-dellacconto-per-confermare-il-ristorante-data-breach-di-superb/",
-      "image": null,
-      "summary": "Il data breach di Superb, piattaforma danese di prenotazioni, ha esposto i recapiti di 30mila ospiti in Europa. Coinvolti anche ristoranti italiani: i criminali chiedono false caparre via WhatsApp. Cosa devono fare cl...",
-      "date": "2026-12-04T16:58:01.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:c4e9e507edd4",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "React2Keys, i server dimenticati e 50.000 credenziali rubate: quando la patch non basta",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/react2keys-i-server-dimenticati-e-50-000-credenziali-rubate-quando-la-patch-non-basta/",
-      "image": null,
-      "summary": "La campagna React2Keys ha rubato oltre 50.000 credenziali da server Next.js non aggiornati sfruttando React2Shell. Aggiornare non basta: l'attaccante lascia una chiave SSH e le credenziali già rubate restano valide, q...",
-      "date": "2026-12-04T16:46:41.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:37fdbd0e069b",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Legge di bilancio e cyber sicurezza: più risorse per ACN, ma occorre cambiare passo",
-      "url": "https://www.cybersecurity360.it/cybersecurity-nazionale/legge-di-bilancio-e-cyber-sicurezza-piu-risorse-per-acn-ma-occorre-cambiare-passo/",
-      "image": null,
-      "summary": "Oltre 9 milioni di euro per l'ACN e 525 milioni per contrastare la guerra ibrida: le nuove risorse previste dalla Legge di bilancio rappresentano un segnale positivo. Ma la crescente velocità degli attacchi informatic...",
-      "date": "2026-12-04T16:19:15.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:0edf7f81b2c5",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Attacchi con agenti AI: Regno Unito e Canada spengono i servizi, e l’Italia?",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/attacchi-con-agenti-ai-regno-unito-e-canada-spengono-i-servizi-e-litalia/",
-      "image": null,
-      "summary": "Regno Unito e Canada hanno messo offline servizi pubblici dopo attacchi dichiarati come assistiti da AI, mentre CISA e ACN descrivono lo stesso fenomeno anche in Italia. Gli agenti non cambiano le tecniche, ma riducon...",
-      "date": "2026-12-04T15:45:50.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:4ad60e3b4b51",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Master in cyber security, breve guida per una scelta a misura di obiettivi",
-      "url": "https://www.cybersecurity360.it/outlook/master-in-cyber-security-breve-guida-per-una-scelta-a-misura-di-obiettivi/",
-      "image": null,
-      "summary": "I percorsi universitari italiani in sicurezza informatica con iscrizioni aperte fra dicembre e i primi del 2027 riuniti in una guida per scegliere il master in base al profilo professionale che si vuole raggiungere L'...",
-      "date": "2026-12-04T14:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:704aaea3cad1",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Truffe via PEC, falsi ordini della Procura di Roma per rubare dati",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/truffe-via-pec-falsi-ordini-della-procura-di-roma-per-rubare-dati/",
-      "image": null,
-      "summary": "Il CERT-AgID segnala truffe via PEC a nome della Procura di Roma contro alberghi e società immobiliari. I criminali puntano ai documenti dei clienti usando caselle registrate a nome della «polizia»: perché l'indagine ...",
-      "date": "2026-12-04T11:34:17.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:8d1a4b160efd",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Digital Omnibus e GDPR: dove finisce la semplificazione e dove inizia la deregolazione",
-      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/digital-omnibus-e-gdpr-dove-finisce-la-semplificazione-e-dove-inizia-la-deregolazione/",
-      "image": null,
-      "summary": "Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data breach al legittimo interesse per l'AI e ...",
-      "date": "2026-12-04T09:45:21.0000000Z"
     }
   ]
 }
