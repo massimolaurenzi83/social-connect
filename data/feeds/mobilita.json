@@ -1,7 +1,19 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-08T16:00:52.6199337Z",
+  "updated": "2026-12-09T01:48:33.3517792Z",
   "items": [
+    {
+      "id": "ferrovie:fa030bb0d26a",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Sicilia Express 2026, biglietti in vendita dall’11 dicembre a partire da 29,90 euro",
+      "url": "https://www.ferrovie.info/treni-reali/sicilia-express-2026-biglietti-in-vendita-dall11-dicembre-a-partire-da-29-90-euro.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10529/normal_Treno_European_Sleeper_Arenaways_Milano_2002.jpg",
+      "summary": "Il treno speciale per raggiungere la Sicilia durante le festività natalizie si prepara a tornare sui binari con una nuova edizione e quattro collegamenti tra il Nord Italia e l’Isola. Il Sicilia Express sarà nuovament...",
+      "date": "2026-12-08T17:55:01.0000000Z"
+    },
     {
       "id": "ferrovie:c141bdcaf898",
       "sourceId": "ferrovie",
@@ -133,18 +145,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10529/normal_Treno_European_Sleeper_Arenaways_Milano_2006.jpg",
       "summary": "È stato formalizzato un passaggio importante per l’organizzazione del Sicilia Express Natale 2026 , il servizio ferroviario dedicato ai siciliani che vivono e lavorano fuori dall’isola. La Regione Siciliana ha dispost...",
       "date": "2026-12-04T14:51:46.0000000Z"
-    },
-    {
-      "id": "ferrovie:8366a74eccb2",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Galleria di Base del Brennero, completati tutti gli scavi delle gallerie ferroviarie",
-      "url": "https://www.ferrovie.info/treni-reali/galleria-di-base-del-brennero-completati-tutti-gli-scavi-delle-gallerie-ferroviarie.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10001/BBT_405.jpg",
-      "summary": "La Galleria di Base del Brennero raggiunge uno dei traguardi più importanti della sua realizzazione, con il completamento dello scavo di tutte le gallerie ferroviarie . Il risultato arriva al termine di anni di lavori...",
-      "date": "2026-12-04T11:15:50.0000000Z"
     }
   ]
 }

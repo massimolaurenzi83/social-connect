@@ -1,7 +1,19 @@
 {
   "category": "scienza",
-  "updated": "2026-12-08T16:00:52.6309221Z",
+  "updated": "2026-12-09T01:48:33.3792222Z",
   "items": [
+    {
+      "id": "focus:1eca85304ad1",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Le prime immagini dal telescopio Roman",
+      "url": "https://www.focus.it/scienza/spazio/nancy-grace-roman-space-telescope-prime-sette-immagini-nasa",
+      "image": "https://www.focus.it/images/2026/12/08/grande-nube-di-magellano_w630.jpg?imbypass=true",
+      "summary": "La NASA presenta le prime sette immagini del telescopio spaziale Nancy Grace Roman: dalla Nebulosa della Carena al centro della Via Lattea, tutti i dettagli.",
+      "date": "2026-12-08T16:00:00.0000000Z"
+    },
     {
       "id": "media-inaf:5774848687a9",
       "sourceId": "media-inaf",
@@ -183,18 +195,6 @@
       "image": "https://www.focus.it/images/2026/11/18/scheletro-ursus-ladinicus_w630.jpg?imbypass=true",
       "summary": "A quasi 3.000 metri di altezza una guida alpina ha trovato una grotta con centinaia di ossa di orsi ladini, una “sorella” della grotta di Conturines.",
       "date": "2026-12-05T10:00:00.0000000Z"
-    },
-    {
-      "id": "focus:ac5b1c6fd17c",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Più di 4.000 specie soffriranno El Niño",
-      "url": "https://www.focus.it/ambiente/animali/piu-di-4-000-specie-soffriranno-il-caldo-di-el-ni-o",
-      "image": "https://www.focus.it/images/2026/12/04/super-el-nino_w630.jpg?imbypass=true",
-      "summary": "El Niño promette di essere il più estremo di sempre, e il caldo metterà a rischio più di 4.000 specie in tutto il mondo.",
-      "date": "2026-12-05T07:00:00.0000000Z"
     },
     {
       "id": "geopop:UYoY0KrOtno",
