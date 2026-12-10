@@ -1,7 +1,19 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-09T13:45:52.9032422Z",
+  "updated": "2026-12-10T04:42:21.8016959Z",
   "items": [
+    {
+      "id": "ferrovie:c8840b6f85ce",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "FFS Cargo ordina a Stadler fino a 55 locomotive ibride per la manovra",
+      "url": "https://www.ferrovie.info/treni-reali/ffs-cargo-ordina-a-stadler-fino-a-55-locomotive-ibride-per-la-manovra.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10001/normal_euroC-CAB_stadler_1.jpg",
+      "summary": "Una nuova generazione di locomotive ibride si prepara a rivoluzionare le operazioni di manovra del traffico merci svizzero. FFS Cargo Svizzera ha ordinato a Stadler fino a 55 nuove locomotive di manovra a doppia alime...",
+      "date": "2026-12-09T14:32:25.0000000Z"
+    },
     {
       "id": "ferrovie:dc2f12ab11e8",
       "sourceId": "ferrovie",
@@ -133,18 +145,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10702/FS_ETR500_02_Mairago.jpg",
       "summary": "Le notizie brevi dal mondo ferroviario, in Italia e all'estero, con aggiornamenti nel corso della giornata. Una raccolta in costante evoluzione per seguire le novità su treni, infrastrutture, stazioni, trasporti e azi...",
       "date": "2026-12-07T08:46:21.0000000Z"
-    },
-    {
-      "id": "ferrovie:8151051c3d07",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Ferrovie, nuovi treni, investimenti e infrastrutture, le notizie della settimana",
-      "url": "https://www.ferrovie.info/treni-reali/ferrovie-nuovi-treni-investimenti-e-infrastrutture-le-notizie-della-settimana.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10529/IMG_28529_risultato~3.jpg",
-      "summary": "Il settore ferroviario italiano continua a essere interessato da importanti novità, tra nuove consegne di materiale rotabile, progetti per il potenziamento dei servizi e investimenti nelle infrastrutture. Prosegue il ...",
-      "date": "2026-12-06T10:45:08.0000000Z"
     }
   ]
 }

@@ -1,7 +1,32 @@
 {
   "category": "scienza",
-  "updated": "2026-12-09T13:45:52.9095095Z",
+  "updated": "2026-12-10T04:42:21.8039673Z",
   "items": [
+    {
+      "id": "media-inaf:52fdb95d9d6e",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Come ti scopro un’esoluna",
+      "url": "https://www.media.inaf.it/2026/12/09/scoprire-esolune/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/cfa-056-exoplanet_exomoons3F-150x150.jpg",
+      "summary": "Grazie alla radiazione infrarossa emessa da Storm 58, un giovane gigante gassoso nella nebulosa di Orione, il telescopio spaziale James Webb ha individuato segnali compatibili con la presenza di tre satelliti naturali...",
+      "date": "2026-12-09T18:49:38.0000000Z"
+    },
+    {
+      "id": "geopop:rhPJmljMoUc",
+      "sourceId": "geopop",
+      "source": "Geopop",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "Cosa succede dopo un click? Il viaggio del segnale Internet dentro la fibra ottica",
+      "url": "https://www.youtube.com/watch?v=rhPJmljMoUc",
+      "image": "https://i.ytimg.com/vi/rhPJmljMoUc/hqdefault.jpg",
+      "summary": "",
+      "videoId": "rhPJmljMoUc",
+      "date": "2026-12-09T17:30:31.0000000Z"
+    },
     {
       "id": "focus:88315c6f6c66",
       "sourceId": "focus",
@@ -396,18 +421,6 @@
       "date": "2026-12-02T17:30:18.0000000Z"
     },
     {
-      "id": "media-inaf:bb51a5d2028a",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Il curioso caso di Abell 35",
-      "url": "https://www.media.inaf.it/2026/12/02/apod-zanetti-abell-35/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Abell35-150x150.jpg",
-      "summary": "L’Astronomical Picture of the Day (Apod) della Nasa di oggi mostra questo oggetto, immortalato dall’astrofotografo modenese Aldo Zanetti, associato Inaf presso l’Università di Padova e referente della sezione dedicata...",
-      "date": "2026-12-02T15:09:43.0000000Z"
-    },
-    {
       "id": "geopop:s53LgIvqWH0",
       "sourceId": "geopop",
       "source": "Geopop",
@@ -445,19 +458,6 @@
       "summary": "",
       "videoId": "doZ5ug3NirU",
       "date": "2026-11-30T17:30:03.0000000Z"
-    },
-    {
-      "id": "geopop:_lforYG0Lr4",
-      "sourceId": "geopop",
-      "source": "Geopop",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "Questo è l'aspetto che dovrebbe avere un essere umano per resistere agli incidenti stradali.",
-      "url": "https://www.youtube.com/watch?v=_lforYG0Lr4",
-      "image": "https://i.ytimg.com/vi/_lforYG0Lr4/hqdefault.jpg",
-      "summary": "",
-      "videoId": "_lforYG0Lr4",
-      "date": "2026-11-30T06:00:10.0000000Z"
     },
     {
       "id": "curiuss:W6VI4sGOij4",

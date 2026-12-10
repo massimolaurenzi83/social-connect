@@ -1,7 +1,67 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-09T13:45:52.9229983Z",
+  "updated": "2026-12-10T04:42:21.8365393Z",
   "items": [
+    {
+      "id": "cybersecurity360:c94dc6fdff4a",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Certificati TLS, cosa cambia a marzo per chi usa Chrome ed Edge",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/certificati-tls-cosa-cambia-a-marzo-per-chi-usa-chrome-ed-edge/",
+      "image": null,
+      "summary": "Entro il 15 marzo 2027 Chrome ed Edge prevedono di rifiutare i certificati TLS che dipendono da una CA con chiave ECDSA P-256, anche se il certificato del sito non è scaduto. Windows anticipa il cambio per le radici a...",
+      "date": "2026-12-09T16:27:51.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:0c86e02232f1",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Space economy, il punto cieco della difesa europea è la cyber security",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/space-economy-il-punto-cieco-della-difesa-europea-e-la-cyber-security/",
+      "image": null,
+      "summary": "L'Europa investe nella difesa spaziale e nella sovranità delle comunicazioni satellitari, ma la cyber security fatica a conquistare un ruolo centrale nel dibattito strategico. Il rischio è costruire infrastrutture cri...",
+      "date": "2026-12-09T16:07:05.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:608cb794ff63",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "AI e Pubblica Amministrazione: cosa cambia e come proteggersi",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/ai-e-pubblica-amministrazione-cosa-cambia-e-come-proteggersi/",
+      "image": null,
+      "summary": "Come accompagnare la PA da una sicurezza guidata dalla compliance a un piano di cyber resilience efficace e continuo: la risposta per governare la complessità poggia su tecnologia, metodo e soprattutto formazione, per...",
+      "date": "2026-12-09T15:45:59.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:4a462cf2fb0f",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "NemesIIS, dalla divulgazione ai primi attacchi in meno di sei ore: è corsa alle patch",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/nemesiis-dalla-divulgazione-ai-primi-attacchi-in-meno-di-sei-ore-e-corsa-alle-patch/",
+      "image": null,
+      "summary": "Meno di sei ore dalla divulgazione ai primi tentativi di sfruttamento: NemesIIS, la vulnerabilità critica di Microsoft .NET Framework, riduce drasticamente i tempi di reazione dei difensori. L'ACN raccomanda aggiornam...",
+      "date": "2026-12-09T15:19:31.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:16b2aac37f5c",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Microsoft, Patch Tuesday da record: quattro zero-day e server aziendali a rischio",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/microsoft-patch-tuesday-da-record-quattro-zero-day-e-server-aziendali-a-rischio/",
+      "image": null,
+      "summary": "Il Patch Tuesday di dicembre 2026 corregge oltre 1.300 vulnerabilità secondo le prime stime, tra cui quattro zero-day. Sotto osservazione Azure, Exchange Server e la falla NemesIIS, scoperta con il contributo dell'AI....",
+      "date": "2026-12-09T13:53:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:9d5aea9fbfc6",
       "sourceId": "cybersecurity360",
@@ -61,66 +121,6 @@
       "image": null,
       "summary": "Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle responsabilità e sul rapporto tra con...",
       "date": "2026-12-07T14:57:14.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:bafa107eff02",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Antivirus aziendale per PMI Kaspersky Small Office Security: suite completa con VPN, gestore password, Security Awareness Training e buono Amazon",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/antivirus-aziendale-pmi-kaspersky-small-office-security-vpn/",
-      "image": null,
-      "summary": "Kaspersky Small Office Security Premium propone una suite di sicurezza informatica per cinque utenti, con antivirus, VPN, password manager e formazione. Il piano triennale costa 575 euro in promozione e include anche ...",
-      "date": "2026-12-07T10:13:43.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d33879e233aa",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Compliance aliena",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/compliance-aliena/",
-      "image": null,
-      "summary": "La percezione di una compliance digitale europea come \"aliena\" è un tema pari al noto elefante nella stanza, dal momento che gli obiettivi pur condivisibili delle norme spesso vengono accompagnati da oneri sproporzion...",
-      "date": "2026-12-07T09:30:38.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:1217ea47ceb8",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Crittografia post-quantum, l’appello ACN dopo le scoperte sull’AI",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/crittografia-post-quantum-lappello-acn-dopo-le-scoperte-sullai/",
-      "image": null,
-      "summary": "Anthropic e OpenAI confermano di aver individuato debolezze in una parte della crittografia oggi in uso. Gli algoritmi coinvolti restano riservati. L’ACN chiede a PA e imprese di accelerare la migrazione post-quantum ...",
-      "date": "2026-12-07T09:22:04.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:dbd808ac7c1b",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Edifici intelligenti, così la cyber security entra negli impianti di casa",
-      "url": "https://www.cybersecurity360.it/outlook/edifici-intelligenti-cybersecurity/",
-      "image": null,
-      "summary": "Climatizzazione, illuminazione, accessi e consumi energetici dipendono sempre più da sistemi connessi. L’istituto statunitense di riferimento per gli standard tecnologici mette nero su bianco cosa fare per proteggerli...",
-      "date": "2026-12-07T09:06:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:60f542fb4730",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Crittografia post-quantistica: quali app e servizi la usano già",
-      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantistica-quali-app-e-servizi-la-usano-gia/",
-      "image": null,
-      "summary": "OpenAI e Anthropic anticipano la migrazione al primo semestre del 2027. La crittografia post-quantistica è già disponibile su browser, Signal e iMessage, ma non tutte le connessioni e le firme sono protette. Il punto ...",
-      "date": "2026-12-07T06:37:00.0000000Z"
     }
   ]
 }

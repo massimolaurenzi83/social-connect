@@ -1,7 +1,55 @@
 {
   "category": "ai",
-  "updated": "2026-12-09T13:45:52.9365355Z",
+  "updated": "2026-12-10T04:42:21.8646518Z",
   "items": [
+    {
+      "id": "ai4business:e00aa1c5e8f1",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Gemini Agent arriva nelle aziende: minis, dati e controlli",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/gemini-agent-arriva-nelle-aziende-minis-dati-e-controlli/",
+      "image": null,
+      "summary": "Google avvia il rilascio graduale di Agent per le imprese: arrivano minis specializzati, connessioni ai dati e scelta tra modelli. Alcune funzioni sono in anteprima e i costi dipendono da piano, consumi e servizi abil...",
+      "date": "2026-12-09T16:59:23.0000000Z"
+    },
+    {
+      "id": "ai4business:69ba488f64f7",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "AI e supply chain: saper creare le condizioni per generare valore concreto",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/supply-chain/ai-e-supply-chain-saper-creare-le-condizioni-per-generare-valore-concreto/",
+      "image": null,
+      "summary": "Nelle catene di fornitura aziendali, il maggiore freno allo sviluppo dell’intelligenza artificiale non è la disponibilità della tecnologia, ma la capacità delle imprese di creare le condizioni necessarie per generare ...",
+      "date": "2026-12-09T16:34:48.0000000Z"
+    },
+    {
+      "id": "ai4business:74d61d5a67dd",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "L’AI fa guadagnare tempo: ecco chi riesce davvero a trasformarlo in valore",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/lai-fa-guadagnare-tempo-ecco-chi-riesce-davvero-a-trasformarlo-in-valore/",
+      "image": null,
+      "summary": "L'Italia è tra i Paesi europei più avanzati nell'adozione degli agenti AI da parte dei professionisti tech. Ma la capacità di integrare queste tecnologie nei processi di lavoro non coincide necessariamente con quella ...",
+      "date": "2026-12-09T16:23:35.0000000Z"
+    },
+    {
+      "id": "ai4business:c02e97e60b97",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Agenti AI e cybersecurity: quando l’autonomia espone ai rischi",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/agenti-ai-e-cybersecurity-quando-lautonomia-espone-ai-rischi/",
+      "image": null,
+      "summary": "ArtexPot ha compromesso l’ambiente di esecuzione di agenti AI offensivi in 33 esperimenti su 36, sfruttando vulnerabilità software tradizionali. Il caso apre nuove possibilità per la cyber deception, ma richiama anche...",
+      "date": "2026-12-09T15:47:59.0000000Z"
+    },
     {
       "id": "ai4business:95a8026ff1df",
       "sourceId": "ai4business",
@@ -73,54 +121,6 @@
       "image": null,
       "summary": "AIOps combina dati operativi, machine learning e automazione per individuare anomalie, correlare eventi e prevenire guasti. Il suo valore non si limita all’efficienza tecnica: una gestione predittiva dell’IT può prote...",
       "date": "2026-12-07T17:07:56.0000000Z"
-    },
-    {
-      "id": "ai4business:fc65dc11a171",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "AI e lavoro, la strategia italiana 2027-2029: un quadro per le aziende per pianificare formazione e revisione dei processi",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-e-lavoro-la-strategia-italiana-2027-2029-formazione-e-tutele/",
-      "image": null,
-      "summary": "Il piano operativo è previsto entro il primo semestre 2027; risorse aggiuntive e traguardi quantitativi restano da definire. Quattro le direttrici di sviluppo: anticipare, accompagnare, formare e tutelare. Approvato a...",
-      "date": "2026-12-07T16:29:33.0000000Z"
-    },
-    {
-      "id": "ai4business:745129397277",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Meta Muse arriva in Italia: come gli agenti AI cambiano gli acquisti",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/agenti-ai/meta-muse-arriva-in-italia-come-gli-agenti-ai-cambiano-gli-acquisti/",
-      "image": null,
-      "summary": "Meta lancia in Italia e nell'UE Muse, l'agente personale già sperimentato negli Stati Uniti per acquistare regali, trovare biglietti, prenotare viaggi e recuperare denaro. I casi reali, i limiti dei pagamenti automati...",
-      "date": "2026-12-07T16:23:06.0000000Z"
-    },
-    {
-      "id": "ai4business:df764c078de4",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "OpenEuroLLM: al Cineca il primo modello AI aperto del progetto europeo",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/openeurollm-al-cineca-il-primo-modello-ai-aperto-del-progetto-europeo/",
-      "image": null,
-      "summary": "Il consorzio OpenEuroLLM presenta Prelude 9B, addestrato con 1.024 GPU sul supercomputer Leonardo del Cineca. Il modello apre pesi, codice e informazioni sui dati, eguaglia Qwen3.5 9B nei test multilingue del progetto...",
-      "date": "2026-12-07T15:26:58.0000000Z"
-    },
-    {
-      "id": "ai4business:b64f34c4774b",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "AI risk management: cosa deve sapere il Cda nel 2027",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-risk-management-cosa-deve-sapere-il-cda-nel-2027/",
-      "image": null,
-      "summary": "Come strutturare un framework di AI risk management per il consiglio di amministrazione: rischi legali e reputazionali, AI Act con le nuove scadenze, NIST AI RMF e ISO 42001, comitati, propensione al rischio, metriche...",
-      "date": "2026-12-07T11:12:32.0000000Z"
     },
     {
       "id": "guerredirete:9ede4d02a7b9",
