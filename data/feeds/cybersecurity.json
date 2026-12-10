@@ -1,7 +1,103 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-10T04:42:21.8365393Z",
+  "updated": "2026-12-10T20:18:19.4857538Z",
   "items": [
+    {
+      "id": "cybersecurity360:d731a84bc08c",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Meta e pubblicità comportamentale, il Tribunale UE conferma il divieto dell’EDPB",
+      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/meta-e-pubblicita-comportamentale-il-tribunale-ue-conferma-il-divieto-delledpb/",
+      "image": null,
+      "summary": "Il Tribunale dell'Unione europea ha respinto il ricorso di Meta contro la decisione vincolante d'urgenza 01/2023 del Comitato europeo per la protezione dei dati. I giudici confermano che l'EDPB poteva ordinare un divi...",
+      "date": "2026-12-10T16:38:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:4f7238242c68",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "LawfulRAT, oltre il furto di credenziali: il malware che prende il controllo invisibile dei Mac",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/lawfulrat-oltre-il-furto-di-credenziali-il-malware-che-prende-il-controllo-invisibile-dei-mac/",
+      "image": null,
+      "summary": "Un desktop invisibile attraverso cui controllare i Mac senza destare sospetti: è la caratteristica più insidiosa di LawfulRAT, il malware per macOS scoperto da Jamf Threat Labs. Tra furto di credenziali, dati finanzia...",
+      "date": "2026-12-10T16:03:30.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:8d738dd24659",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Social battery, il fattore umano che i CISO dimenticano quando progettano la sicurezza",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/social-battery-il-fattore-umano-che-i-ciso-dimenticano-quando-progettano-la-sicurezza/",
+      "image": null,
+      "summary": "L'affaticamento relazionale può ridurre l'efficacia dei controlli di sicurezza e favorire le frodi finanziarie. Dal concetto di social battery emerge una sfida per i CISO: riprogettare le verifiche fuori banda, ridurr...",
+      "date": "2026-12-10T15:47:19.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:8321f8b4cbce",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Data governance e AI: come gestire le autorizzazioni e la sicurezza aziendale",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/data-governance-e-ai-come-gestire-le-autorizzazioni-e-la-sicurezza-aziendale/",
+      "image": null,
+      "summary": "L'adozione dell'intelligenza artificiale generativa fa emergere vulnerabilità e permessi errati accumulati negli anni, la data governance diventa quindi la priorità fondamentale per garantire la sicurezza informatica ...",
+      "date": "2026-12-10T11:39:07.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:fc1b2313d009",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Android, corrette 21 vulnerabilità: tre sono critiche, attenzione ai dispositivi associati",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/android-corrette-21-vulnerabilita-tre-sono-critiche-attenzione-ai-dispositivi-associati/",
+      "image": null,
+      "summary": "Google corregge 21 vulnerabilità Android, tre delle quali critiche, con rischi di escalation dei privilegi anche attraverso dispositivi associati. Intanto, Android 17 QPR2 introduce ulteriori correzioni e nuove protez...",
+      "date": "2026-12-10T10:51:15.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:9378d5ae2ccc",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Crittografia P-256, le Big Tech cambiano rotta: cosa sappiamo e cosa devono fare le aziende",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/crittografia-p-256-le-big-tech-cambiano-rotta-cosa-sappiamo-e-cosa-devono-fare-le-aziende/",
+      "image": null,
+      "summary": "Da Google a Mozilla, i principali operatori tecnologici si allontanano dalla curva crittografica P-256, senza che siano state rese pubbliche le prove di un suo indebolimento. Dai certificati TLS alle chiavi SSH, ecco ...",
+      "date": "2026-12-10T09:48:13.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:e73dfacc596e",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Grave attacco all’Asl di Savona: i rischi per i pazienti",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/",
+      "image": null,
+      "summary": "Rhysida rivendica un attacco informatico all'Asl di Savona e il possesso di 193mila esami dal 2004 al 2026, con immagini diagnostiche e referti. L'ente non ha ancora confermato i dati: se autentici, possono favorire t...",
+      "date": "2026-12-10T08:27:51.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:d11de8ac693a",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "VPN sicura per navigare con privacy totale: promo Proton VPN scontata del 70% con copertura in oltre 140 Paesi e rimborso entro 30 giorni",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/vpn-sicura-navigare-anonimi-proton-vpn-sconto-70-per-cento/",
+      "image": null,
+      "summary": "Proton VPN propone un abbonamento biennale a 2,99 euro al mese, con uno sconto del 70%. Il servizio offre oltre 20.000 server in 140 Paesi, protezione per dieci dispositivi e garanzia di rimborso entro 30 giorni. L'ar...",
+      "date": "2026-12-10T07:09:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:c94dc6fdff4a",
       "sourceId": "cybersecurity360",
@@ -25,102 +121,6 @@
       "image": null,
       "summary": "L'Europa investe nella difesa spaziale e nella sovranità delle comunicazioni satellitari, ma la cyber security fatica a conquistare un ruolo centrale nel dibattito strategico. Il rischio è costruire infrastrutture cri...",
       "date": "2026-12-09T16:07:05.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:608cb794ff63",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "AI e Pubblica Amministrazione: cosa cambia e come proteggersi",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/ai-e-pubblica-amministrazione-cosa-cambia-e-come-proteggersi/",
-      "image": null,
-      "summary": "Come accompagnare la PA da una sicurezza guidata dalla compliance a un piano di cyber resilience efficace e continuo: la risposta per governare la complessità poggia su tecnologia, metodo e soprattutto formazione, per...",
-      "date": "2026-12-09T15:45:59.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:4a462cf2fb0f",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "NemesIIS, dalla divulgazione ai primi attacchi in meno di sei ore: è corsa alle patch",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/nemesiis-dalla-divulgazione-ai-primi-attacchi-in-meno-di-sei-ore-e-corsa-alle-patch/",
-      "image": null,
-      "summary": "Meno di sei ore dalla divulgazione ai primi tentativi di sfruttamento: NemesIIS, la vulnerabilità critica di Microsoft .NET Framework, riduce drasticamente i tempi di reazione dei difensori. L'ACN raccomanda aggiornam...",
-      "date": "2026-12-09T15:19:31.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:16b2aac37f5c",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Microsoft, Patch Tuesday da record: quattro zero-day e server aziendali a rischio",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/microsoft-patch-tuesday-da-record-quattro-zero-day-e-server-aziendali-a-rischio/",
-      "image": null,
-      "summary": "Il Patch Tuesday di dicembre 2026 corregge oltre 1.300 vulnerabilità secondo le prime stime, tra cui quattro zero-day. Sotto osservazione Azure, Exchange Server e la falla NemesIIS, scoperta con il contributo dell'AI....",
-      "date": "2026-12-09T13:53:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:9d5aea9fbfc6",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Crittografia post-quantistica, il piano di 90 giorni per le piccole imprese",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/crittografia-post-quantistica-il-piano-di-90-giorni-per-le-piccole-imprese/",
-      "image": null,
-      "summary": "Il vademecum di Unimpresa traduce le indicazioni dell'ACN sulla crittografia post-quantistica in un piano di 90 giorni per micro e piccole imprese: censire i servizi, stabilire le priorità, chiedere garanzie ai fornit...",
-      "date": "2026-12-09T11:38:26.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:aa52fcf10876",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "L’auto in pool sa dove va ciascuno. Il datore di lavoro lo vede, a certe condizioni",
-      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/lauto-in-pool-sa-dove-va-ciascuno-il-datore-di-lavoro-lo-vede-a-certe-condizioni/",
-      "image": null,
-      "summary": "Le auto aziendali condivise non hanno un assegnatario a cui lasciare l'applicazione del costruttore: l'accesso ai dati di posizione resta in azienda. Qui il controllo a distanza è possibile e va governato con l'accord...",
-      "date": "2026-12-09T08:20:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:cd8c5cd5bd48",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Rimozione illimitata dei dati personali online fino a 5 membri: il piano Incogni Family Unlimited a 11,69 euro al mese contro phishing e truffe",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/rimozione-dati-personali-online-famiglia-incogni-unlimited/",
-      "image": null,
-      "summary": "Incogni propone Family Unlimited a 11,69 euro al mese con uno sconto del 71% sul prezzo di listino. Il piano annuale copre fino a cinque persone e include rimozioni automatiche e personalizzate, scanner di esposizione...",
-      "date": "2026-12-09T06:58:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:a08654186a9a",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "L’auto aziendale sa sempre dove si trova. Il datore di lavoro, meglio di no",
-      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/lauto-aziendale-sa-sempre-dove-si-trova-il-datore-di-lavoro-meglio-di-no/",
-      "image": null,
-      "summary": "Le auto aziendali di ultima generazione escono dalla fabbrica con la geolocalizzazione a bordo e l'accesso ai dati arriva per primo all'azienda. Quando il veicolo è assegnato a un solo dipendente, magari anche per uso...",
-      "date": "2026-12-07T15:31:08.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:6c53ddf0a740",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Crittografia e AI: distinguere l’urgenza dall’emergenza",
-      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-e-ai-distinguere-lurgenza-dallemergenza/",
-      "image": null,
-      "summary": "Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle responsabilità e sul rapporto tra con...",
-      "date": "2026-12-07T14:57:14.0000000Z"
     }
   ]
 }

@@ -1,7 +1,67 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-10T04:42:21.8016959Z",
+  "updated": "2026-12-10T20:18:19.4243794Z",
   "items": [
+    {
+      "id": "ferrovie:5198e46a9b62",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "ETR 300, una marcatura per tre treni?",
+      "url": "https://www.ferrovie.info/treni-reali/etr-300-una-marcatura-per-tre-treni.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10421/SFIT04_033.jpg",
+      "summary": "Una sigla che ha fatto la storia delle Ferrovie dello Stato potrebbe tornare protagonista nel panorama ferroviario italiano, a distanza di decenni dalla sua prima, celebre utilizzazione. Si tratta di ETR 300 , una mar...",
+      "date": "2026-12-10T14:59:24.0000000Z"
+    },
+    {
+      "id": "ferrovie:e67d78d5e56a",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Frecciargento Roma-Ravenna, l’Umbria contesta il nuovo orario dal 13 dicembre",
+      "url": "https://www.ferrovie.info/treni-reali/frecciargento-roma-ravenna-lumbria-contesta-il-nuovo-orario-dal-13-dicembre.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10635/ETR_485_n41.jpg",
+      "summary": "Dal prossimo 13 dicembre il collegamento Frecciargento 8852 tra Roma e Ravenna cambierà orario, con una partenza anticipata di oltre un’ora e tempi di percorrenza più lunghi. La rimodulazione prevista con l’entrata in...",
+      "date": "2026-12-10T14:40:50.0000000Z"
+    },
+    {
+      "id": "ferrovie:76d5b4d992d1",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Micronews ferroviarie del 10 dicembre 2026, le notizie in aggiornamento",
+      "url": "https://www.ferrovie.info/treni-reali/micronews-ferroviarie-del-10-dicembre-2026-le-notizie-in-aggiornamento.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/11219/normal_Trenitalia_Regionale_ETR_108_Alstom_coradia.jpeg",
+      "summary": "Le notizie brevi dal mondo ferroviario, in Italia e all'estero, con aggiornamenti nel corso della giornata. Una raccolta in costante evoluzione per seguire le novità su treni, infrastrutture, stazioni, trasporti e azi...",
+      "date": "2026-12-10T10:49:53.0000000Z"
+    },
+    {
+      "id": "ferrovie:82ff5e9dbba2",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Sicilia Express, oltre 1,2 milioni per cinque edizioni, i pendolari chiedono più Intercity",
+      "url": "https://www.ferrovie.info/treni-reali/sicilia-express-oltre-1-2-milioni-per-cinque-edizioni-i-pendolari-chiedono-piu-intercity.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10529/normal_Treno_European_Sleeper_Arenaways_Milano_2006.jpg",
+      "summary": "Oltre 1,2 milioni di euro per cinque edizioni del Sicilia Express , tra Natale e Pasqua, con una disponibilità di posti limitata a poche migliaia per ciascun appuntamento. È il bilancio presentato dal Comitato Pendola...",
+      "date": "2026-12-10T10:46:00.0000000Z"
+    },
+    {
+      "id": "ferrovie:1117a814f246",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "ALn 776, completato il trasferimento delle ultime cinque automotrici a Bologna",
+      "url": "https://www.ferrovie.info/treni-reali/aln-776-completato-il-trasferimento-delle-ultime-cinque-automotrici-a-bologna.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10001/normal_trasferimento_ALn_776_2.jpg",
+      "summary": "Si chiude un'importante operazione di recupero per una parte delle automotrici ALn 776 , protagoniste per anni del trasporto ferroviario regionale in Umbria. Si è completato nella giornata di oggi, 10 dicembre, il ter...",
+      "date": "2026-12-10T08:39:39.0000000Z"
+    },
     {
       "id": "ferrovie:c8840b6f85ce",
       "sourceId": "ferrovie",
@@ -85,66 +145,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10529/normal_Treno_European_Sleeper_Arenaways_Milano_2002.jpg",
       "summary": "Il treno speciale per raggiungere la Sicilia durante le festività natalizie si prepara a tornare sui binari con una nuova edizione e quattro collegamenti tra il Nord Italia e l’Isola. Il Sicilia Express sarà nuovament...",
       "date": "2026-12-08T17:55:01.0000000Z"
-    },
-    {
-      "id": "ferrovie:c141bdcaf898",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Trenitalia punta su intelligenza artificiale e robotica per la manutenzione dei treni: al via il progetto RAILS",
-      "url": "https://www.ferrovie.info/treni-reali/trenitalia-punta-su-intelligenza-artificiale-e-robotica-per-la-manutenzione-dei-treni-al-via-il-progetto-rails.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10476/9.JPG",
-      "summary": "Intelligenza artificiale, sensori intelligenti e robot autonomi per trasformare la manutenzione del materiale rotabile. È questa la direzione del progetto RAILS – Robotic AI Solutions for Intelligent Railway Maintenan...",
-      "date": "2026-12-07T15:49:39.0000000Z"
-    },
-    {
-      "id": "ferrovie:5c8aedd0eb9a",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Linea Adriatica interrotta, quattro coppie di Frecciarossa deviate via Roma e Foggia",
-      "url": "https://www.ferrovie.info/treni-reali/linea-adriatica-interrotta-quattro-coppie-di-frecciarossa-deviate-via-roma-e-foggia.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10002/frecciarossa_1000_adriatica_7471.jpg",
-      "summary": "Una deviazione insolita per alcuni collegamenti Alta Velocità tra il Nord Italia e la Puglia , con un itinerario che abbandonerà temporaneamente la direttrice Adriatica per attraversare il Paese passando da Roma. In o...",
-      "date": "2026-12-07T13:43:56.0000000Z"
-    },
-    {
-      "id": "ferrovie:9c2e9d728284",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Friuli Venezia Giulia, anche l’ETR 563 n.006 riceve la livrea Rebel Revolution",
-      "url": "https://www.ferrovie.info/treni-reali/friuli-venezia-giulia-anche-letr-563-n-006-riceve-la-livrea-rebel-revolution.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10523/normal_ETR_563_CAF_Civity_Trieste.jpeg",
-      "summary": "La nuova livrea del Regionale di Trenitalia continua a raggiungere anche i convogli più particolari della flotta italiana. Questa volta è il turno degli ETR 563 CAF Civity della Regione Friuli Venezia Giulia, con un n...",
-      "date": "2026-12-07T11:30:42.0000000Z"
-    },
-    {
-      "id": "ferrovie:69275749d4f6",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Addio alle ALn 668 serie 130 e 140 sulla Brescia-Iseo-Edolo",
-      "url": "https://www.ferrovie.info/treni-reali/addio-alle-aln-668-serie-130-e-140-sulla-brescia-iseo-edolo.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10536/trenord_aln_668.jpg",
-      "summary": "Si chiude una lunga stagione della trazione diesel sulla linea della Valle Camonica. Con il cambio orario del 13 dicembre, le ALn 668 serie 130 e 140 lasceranno il servizio regolare sulla Brescia-Iseo-Edolo .",
-      "date": "2026-12-07T10:50:57.0000000Z"
-    },
-    {
-      "id": "ferrovie:b9ef623a2053",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Micronews ferroviarie del 7 dicembre 2026, le notizie in aggiornamento",
-      "url": "https://www.ferrovie.info/treni-reali/micronews-ferroviarie-del-7-dicembre-2026-le-notizie-in-aggiornamento.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10702/FS_ETR500_02_Mairago.jpg",
-      "summary": "Le notizie brevi dal mondo ferroviario, in Italia e all'estero, con aggiornamenti nel corso della giornata. Una raccolta in costante evoluzione per seguire le novità su treni, infrastrutture, stazioni, trasporti e azi...",
-      "date": "2026-12-07T08:46:21.0000000Z"
     }
   ]
 }

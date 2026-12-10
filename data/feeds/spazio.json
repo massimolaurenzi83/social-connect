@@ -1,7 +1,19 @@
 {
   "category": "spazio",
-  "updated": "2026-12-10T04:42:21.8378509Z",
+  "updated": "2026-12-10T20:18:19.4842959Z",
   "items": [
+    {
+      "id": "astronautinews:37006ea518c0",
+      "sourceId": "astronautinews",
+      "source": "AstronautiNEWS",
+      "platform": "rss",
+      "category": "spazio",
+      "title": "QUILL, la storia segreta di un satellite spia che vedeva attraverso le nuvole",
+      "url": "https://www.astronautinews.it/2026/12/quill-la-storia-segreta-di-un-satellite-spia-che-vedeva-attraverso-le-nuvole/",
+      "image": "https://www.astronautinews.it/wp-content/uploads/2026/12/QUILL_Agena_ricostruzione_senza_capsula-2.png",
+      "summary": "Pochi minuti prima che si aprisse la finestra di lancio, il 21 dicembre 1964, gli addetti alla sicurezza di Vandenberg segnalarono un treno passeggeri che stava per attraversare la zona interdetta della base. Il respo...",
+      "date": "2026-12-10T17:00:00.0000000Z"
+    },
     {
       "id": "astronautinews:69897bc7415d",
       "sourceId": "astronautinews",
@@ -133,18 +145,6 @@
       "image": "https://www.astronautinews.it/wp-content/uploads/2026/10/CRISTAL_pillars.jpg",
       "summary": "Il satellite dell'Agenzia spaziale europea (ESA) per il monitoraggio dei ghiacci CRISTAL-A (Copernicus Polar Ice and Snow Topography Altimeter), verrà prossimamente sottoposto a un'impegnativa fase di test. Il collaud...",
       "date": "2026-11-01T17:00:00.0000000Z"
-    },
-    {
-      "id": "astronautinews:877d247fecfd",
-      "sourceId": "astronautinews",
-      "source": "AstronautiNEWS",
-      "platform": "rss",
-      "category": "spazio",
-      "title": "Artemis III sarà una missione complessa e impegnativa",
-      "url": "https://www.astronautinews.it/2026/10/artemis-iii-sara-una-missione-complessa-e-impegnativa/",
-      "image": "https://www.astronautinews.it/wp-content/uploads/2026/10/Artemis20III20Core20Stage20Lift20To20Verticalorig.jpg",
-      "summary": "Il 23 ottobre 2026 scorso la NASA ha condiviso una ricca serie di aggiornamenti riguardanti il programma Artemis. Le novità interessano sia la missione Artemis III , attualmente prevista per il luglio 2027, a cui part...",
-      "date": "2026-10-28T17:00:00.0000000Z"
     }
   ]
 }
