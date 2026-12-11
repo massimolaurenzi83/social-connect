@@ -1,7 +1,43 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-10T20:18:19.4857538Z",
+  "updated": "2026-12-11T10:25:21.3588340Z",
   "items": [
+    {
+      "id": "cybersecurity360:0f3898dbdfd1",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "GDPR, la forza dell’enforcement non si misura in sanzioni: il valore della prevenzione",
+      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/gdpr-la-forza-dellenforcement-non-si-misura-in-sanzioni-il-valore-della-prevenzione/",
+      "image": null,
+      "summary": "Un anno senza sanzioni non sarebbe necessariamente un fallimento dell'enforcement del GDPR. Soprattutto quando a esercitare il potere attraverso i dati è lo Stato, la tutela dei diritti passa dalle valutazioni d'impat...",
+      "date": "2026-12-11T09:44:13.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:611e84f5d664",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Dalla gestione delle emergenze alla guida strategica: perché i CISO sono sotto pressione",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/dalla-gestione-delle-emergenze-alla-guida-strategica-perche-i-ciso-sono-sotto-pressione/",
+      "image": null,
+      "summary": "Le aziende devono smettere di misurare il successo di un CISO esclusivamente sull’assenza di incidenti e iniziare a valutarne le competenze in base alla qualità della preparazione, alla riduzione del rischio e all’abi...",
+      "date": "2026-12-11T08:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:67b28f633484",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Proteggere la privacy online e ridurre i rischi di phishing, spam e furto d’identità: analisi delle soluzioni Incogni e garanzia 30 giorni",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/proteggere-privacy-online-truffe-furto-identita-incogni-piani/",
+      "image": null,
+      "summary": "Incogni propone un servizio per rimuovere i dati personali dai siti di data broker e ridurre l'esposizione online. Quattro piani, tariffe mensili e annuali e una garanzia di rimborso entro 30 giorni L'articolo Protegg...",
+      "date": "2026-12-11T07:05:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:d731a84bc08c",
       "sourceId": "cybersecurity360",
@@ -85,42 +121,6 @@
       "image": null,
       "summary": "Rhysida rivendica un attacco informatico all'Asl di Savona e il possesso di 193mila esami dal 2004 al 2026, con immagini diagnostiche e referti. L'ente non ha ancora confermato i dati: se autentici, possono favorire t...",
       "date": "2026-12-10T08:27:51.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d11de8ac693a",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "VPN sicura per navigare con privacy totale: promo Proton VPN scontata del 70% con copertura in oltre 140 Paesi e rimborso entro 30 giorni",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/vpn-sicura-navigare-anonimi-proton-vpn-sconto-70-per-cento/",
-      "image": null,
-      "summary": "Proton VPN propone un abbonamento biennale a 2,99 euro al mese, con uno sconto del 70%. Il servizio offre oltre 20.000 server in 140 Paesi, protezione per dieci dispositivi e garanzia di rimborso entro 30 giorni. L'ar...",
-      "date": "2026-12-10T07:09:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:c94dc6fdff4a",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Certificati TLS, cosa cambia a marzo per chi usa Chrome ed Edge",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/certificati-tls-cosa-cambia-a-marzo-per-chi-usa-chrome-ed-edge/",
-      "image": null,
-      "summary": "Entro il 15 marzo 2027 Chrome ed Edge prevedono di rifiutare i certificati TLS che dipendono da una CA con chiave ECDSA P-256, anche se il certificato del sito non è scaduto. Windows anticipa il cambio per le radici a...",
-      "date": "2026-12-09T16:27:51.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:0c86e02232f1",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Space economy, il punto cieco della difesa europea è la cyber security",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/space-economy-il-punto-cieco-della-difesa-europea-e-la-cyber-security/",
-      "image": null,
-      "summary": "L'Europa investe nella difesa spaziale e nella sovranità delle comunicazioni satellitari, ma la cyber security fatica a conquistare un ruolo centrale nel dibattito strategico. Il rischio è costruire infrastrutture cri...",
-      "date": "2026-12-09T16:07:05.0000000Z"
     }
   ]
 }
