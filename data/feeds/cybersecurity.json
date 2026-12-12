@@ -1,7 +1,91 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-11T10:25:21.3588340Z",
+  "updated": "2026-12-12T03:37:21.6706610Z",
   "items": [
+    {
+      "id": "cybersecurity360:c22bb744e646",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "US Cyber Command sotto attacco: quando anche chi difende il cyberspazio diventa un bersaglio",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/us-cyber-command-sotto-attacco-quando-anche-chi-difende-il-cyberspazio-diventa-un-bersaglio/",
+      "image": null,
+      "summary": "Hacker stranieri avrebbero violato due reti interne di US Cyber Command, mentre il Pentagono affronta criticità nella propria software supply chain. Due episodi distinti che evidenziano la crescente pressione sulle in...",
+      "date": "2026-12-11T16:25:21.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:61d6da679d45",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "AI e cyber sicurezza, il Canada apre la partita della governance globale: quale ruolo per l’Italia",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/ai-e-cyber-sicurezza-il-canada-apre-la-partita-della-governance-globale-quale-ruolo-per-litalia/",
+      "image": null,
+      "summary": "Nell'era dell'AI, la capacità tecnologica rischia di diventare una leva di potere al pari di quella economica e militare. La proposta canadese di un consiglio internazionale per la cyber sicurezza pone una domanda str...",
+      "date": "2026-12-11T16:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:7987108ac28a",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Rischi AI-powered",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/rischi-ai-powered/",
+      "image": null,
+      "summary": "Optare per soluzioni AI-powered non rende immuni dal passare per i processi di procurement, ma anzi dovrebbe prevedere dei controlli dedicati, dal momento che costituisce una decisione strategica della quale l'organiz...",
+      "date": "2026-12-11T15:30:15.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:8a8ab5a60e3d",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Crittografia post-quantistica, l’Italia deve accelerare: cinque priorità per imprese e PA",
+      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantistica-litalia-deve-accelerare-cinque-priorita-per-imprese-e-pa/",
+      "image": null,
+      "summary": "La transizione verso la crittografia post-quantistica non può attendere l'arrivo dei computer quantistici capaci di violare gli algoritmi attuali. Le cinque proposte di Anitec-Assinform delineano le priorità per l'Ita...",
+      "date": "2026-12-11T15:22:36.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:7af5c4d7b677",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Truffa BancoPosta via PEC: quando la posta certificata diventa un’arma di phishing",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/truffa-bancoposta-via-pec-quando-la-posta-certificata-diventa-unarma-di-phishing/",
+      "image": null,
+      "summary": "Una comunicazione certificata non è necessariamente una comunicazione sicura. La campagna di phishing a tema BancoPosta individuata dal CERT-AgID sfrutta caselle PEC compromesse e falsi bonifici per sottrarre credenzi...",
+      "date": "2026-12-11T15:11:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:dc783fdd3baa",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "AI e cyber security nelle Pmi: 60 milioni per innovare in sicurezza",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/ai-e-cybersecurity-nelle-pmi-60-milioni-per-innovare-in-sicurezza/",
+      "image": null,
+      "summary": "Un emendamento del Governo alla manovra 2027 propone 60 milioni di euro per sostenere l'adozione di AI e cyber security nelle Pmi. I contributi annunciati sono a fondo perduto, ma il bando non è ancora operativo. La s...",
+      "date": "2026-12-11T14:01:11.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:7ff09f0eb898",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Pubblicità online e agenti AI: come cambia l’AdTech tra GDPR, DSA e AI Act",
+      "url": "https://www.cybersecurity360.it/legal/pubblicita-online-e-agenti-ai-come-cambia-ladtech-tra-gdpr-dsa-e-ai-act/",
+      "image": null,
+      "summary": "La pubblicità online entra nell'era degli agenti AI, ma i problemi di privacy non scompaiono: cambiano forma e diventano più difficili da governare. Dal rapporto dell'ICO sull'AdTech 3.0 emergono nuove sfide per conse...",
+      "date": "2026-12-11T10:56:20.0000000Z"
+    },
     {
       "id": "cybersecurity360:0f3898dbdfd1",
       "sourceId": "cybersecurity360",
@@ -37,90 +121,6 @@
       "image": null,
       "summary": "Incogni propone un servizio per rimuovere i dati personali dai siti di data broker e ridurre l'esposizione online. Quattro piani, tariffe mensili e annuali e una garanzia di rimborso entro 30 giorni L'articolo Protegg...",
       "date": "2026-12-11T07:05:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:d731a84bc08c",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Meta e pubblicità comportamentale, il Tribunale UE conferma il divieto dell’EDPB",
-      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/meta-e-pubblicita-comportamentale-il-tribunale-ue-conferma-il-divieto-delledpb/",
-      "image": null,
-      "summary": "Il Tribunale dell'Unione europea ha respinto il ricorso di Meta contro la decisione vincolante d'urgenza 01/2023 del Comitato europeo per la protezione dei dati. I giudici confermano che l'EDPB poteva ordinare un divi...",
-      "date": "2026-12-10T16:38:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:4f7238242c68",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "LawfulRAT, oltre il furto di credenziali: il malware che prende il controllo invisibile dei Mac",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/lawfulrat-oltre-il-furto-di-credenziali-il-malware-che-prende-il-controllo-invisibile-dei-mac/",
-      "image": null,
-      "summary": "Un desktop invisibile attraverso cui controllare i Mac senza destare sospetti: è la caratteristica più insidiosa di LawfulRAT, il malware per macOS scoperto da Jamf Threat Labs. Tra furto di credenziali, dati finanzia...",
-      "date": "2026-12-10T16:03:30.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:8d738dd24659",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Social battery, il fattore umano che i CISO dimenticano quando progettano la sicurezza",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/social-battery-il-fattore-umano-che-i-ciso-dimenticano-quando-progettano-la-sicurezza/",
-      "image": null,
-      "summary": "L'affaticamento relazionale può ridurre l'efficacia dei controlli di sicurezza e favorire le frodi finanziarie. Dal concetto di social battery emerge una sfida per i CISO: riprogettare le verifiche fuori banda, ridurr...",
-      "date": "2026-12-10T15:47:19.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:8321f8b4cbce",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Data governance e AI: come gestire le autorizzazioni e la sicurezza aziendale",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/data-governance-e-ai-come-gestire-le-autorizzazioni-e-la-sicurezza-aziendale/",
-      "image": null,
-      "summary": "L'adozione dell'intelligenza artificiale generativa fa emergere vulnerabilità e permessi errati accumulati negli anni, la data governance diventa quindi la priorità fondamentale per garantire la sicurezza informatica ...",
-      "date": "2026-12-10T11:39:07.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:fc1b2313d009",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Android, corrette 21 vulnerabilità: tre sono critiche, attenzione ai dispositivi associati",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/android-corrette-21-vulnerabilita-tre-sono-critiche-attenzione-ai-dispositivi-associati/",
-      "image": null,
-      "summary": "Google corregge 21 vulnerabilità Android, tre delle quali critiche, con rischi di escalation dei privilegi anche attraverso dispositivi associati. Intanto, Android 17 QPR2 introduce ulteriori correzioni e nuove protez...",
-      "date": "2026-12-10T10:51:15.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:9378d5ae2ccc",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Crittografia P-256, le Big Tech cambiano rotta: cosa sappiamo e cosa devono fare le aziende",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/crittografia-p-256-le-big-tech-cambiano-rotta-cosa-sappiamo-e-cosa-devono-fare-le-aziende/",
-      "image": null,
-      "summary": "Da Google a Mozilla, i principali operatori tecnologici si allontanano dalla curva crittografica P-256, senza che siano state rese pubbliche le prove di un suo indebolimento. Dai certificati TLS alle chiavi SSH, ecco ...",
-      "date": "2026-12-10T09:48:13.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:e73dfacc596e",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Grave attacco all’Asl di Savona: i rischi per i pazienti",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/",
-      "image": null,
-      "summary": "Rhysida rivendica un attacco informatico all'Asl di Savona e il possesso di 193mila esami dal 2004 al 2026, con immagini diagnostiche e referti. L'ente non ha ancora confermato i dati: se autentici, possono favorire t...",
-      "date": "2026-12-10T08:27:51.0000000Z"
     }
   ]
 }
