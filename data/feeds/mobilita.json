@@ -1,7 +1,19 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-12T03:37:21.7073707Z",
+  "updated": "2026-12-12T18:55:36.8922518Z",
   "items": [
+    {
+      "id": "ferrovie:3000b4c23c30",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Brescia, oltre 400 milioni dalla Regione per le infrastrutture e la ferrovia",
+      "url": "https://www.ferrovie.info/treni-reali/brescia-oltre-400-milioni-dalla-regione-per-le-infrastrutture-e-la-ferrovia.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/11405/normal_hmu_214_004_rovato_fnm_trenord.jpeg",
+      "summary": "Oltre 400 milioni di euro investiti da Regione Lombardia per le infrastrutture della provincia di Brescia , con interventi che interessano anche la rete ferroviaria e il trasporto pubblico. Il quadro degli investiment...",
+      "date": "2026-12-12T15:32:51.0000000Z"
+    },
     {
       "id": "ferrovie:f2dd50b1f33e",
       "sourceId": "ferrovie",
@@ -51,6 +63,18 @@
       "date": "2026-12-11T09:02:37.0000000Z"
     },
     {
+      "id": "ferrovie:14999d7e5b1c",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Micronews ferroviarie del 12 dicembre 2026, le notizie in aggiornamento",
+      "url": "https://www.ferrovie.info/treni-reali/micronews-ferroviarie-del-12-dicembre-2026-le-notizie-in-aggiornamento.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10001/normal_ETR108_006_Trenitalia.jpeg",
+      "summary": "Le notizie brevi dal mondo ferroviario, in Italia e all'estero, con aggiornamenti nel corso della giornata. Una raccolta in costante evoluzione per seguire le novità su treni, infrastrutture, stazioni, trasporti e azi...",
+      "date": "2026-12-11T08:49:53.0000000Z"
+    },
+    {
       "id": "ferrovie:3f7251916842",
       "sourceId": "ferrovie",
       "source": "Ferrovie.info",
@@ -87,18 +111,6 @@
       "date": "2026-12-10T14:59:24.0000000Z"
     },
     {
-      "id": "ferrovie:e67d78d5e56a",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Frecciargento Roma-Ravenna, l’Umbria contesta il nuovo orario dal 13 dicembre",
-      "url": "https://www.ferrovie.info/treni-reali/frecciargento-roma-ravenna-lumbria-contesta-il-nuovo-orario-dal-13-dicembre.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10635/ETR_485_n41.jpg",
-      "summary": "Dal prossimo 13 dicembre il collegamento Frecciargento 8852 tra Roma e Ravenna cambierà orario, con una partenza anticipata di oltre un’ora e tempi di percorrenza più lunghi. La rimodulazione prevista con l’entrata in...",
-      "date": "2026-12-10T14:40:50.0000000Z"
-    },
-    {
       "id": "ferrovie:76d5b4d992d1",
       "sourceId": "ferrovie",
       "source": "Ferrovie.info",
@@ -133,18 +145,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10001/normal_trasferimento_ALn_776_2.jpg",
       "summary": "Si chiude un'importante operazione di recupero per una parte delle automotrici ALn 776 , protagoniste per anni del trasporto ferroviario regionale in Umbria. Si è completato nella giornata di oggi, 10 dicembre, il ter...",
       "date": "2026-12-10T08:39:39.0000000Z"
-    },
-    {
-      "id": "ferrovie:c8840b6f85ce",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "FFS Cargo ordina a Stadler fino a 55 locomotive ibride per la manovra",
-      "url": "https://www.ferrovie.info/treni-reali/ffs-cargo-ordina-a-stadler-fino-a-55-locomotive-ibride-per-la-manovra.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10001/normal_euroC-CAB_stadler_1.jpg",
-      "summary": "Una nuova generazione di locomotive ibride si prepara a rivoluzionare le operazioni di manovra del traffico merci svizzero. FFS Cargo Svizzera ha ordinato a Stadler fino a 55 nuove locomotive di manovra a doppia alime...",
-      "date": "2026-12-09T14:32:25.0000000Z"
     }
   ]
 }

@@ -1,7 +1,55 @@
 {
   "category": "scienza",
-  "updated": "2026-12-12T03:37:21.6928077Z",
+  "updated": "2026-12-12T18:55:36.8568958Z",
   "items": [
+    {
+      "id": "focus:001097071c58",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Le cinque personalità dei cani",
+      "url": "https://www.focus.it/ambiente/animali/cinque-personalita-cane-non-dipendono-razza",
+      "image": "https://www.focus.it/images/2026/12/11/cane_w630.jpg?imbypass=true",
+      "summary": "Non basta la razza per definire la personalità dei cani: un nuovo studio individua le cinque personalità dei nostri migliori amici.",
+      "date": "2026-12-12T10:00:00.0000000Z"
+    },
+    {
+      "id": "focus:cc15e9c09a4a",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Vaccini più efficaci negli anziani",
+      "url": "https://www.focus.it/scienza/salute/gli-anziani-rispondono-meno-efficacemente-ai-vaccini-un-nuovo-approccio-puo-aiutarli",
+      "image": "https://www.focus.it/images/2026/12/09/vaccino-anziana_w630.jpg?imbypass=true",
+      "summary": "Dalle cellule immunitarie giovani è possibile trarre una \"spinta\" temporanea per migliorare la risposta delle cellule immunitarie anziane ai vaccini.",
+      "date": "2026-12-12T09:00:00.0000000Z"
+    },
+    {
+      "id": "focus:9b1917aa4e16",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Un augurio d’oro riemerge da una tomba romana",
+      "url": "https://www.focus.it/cultura/storia/un-augurio-d-oro-riemerge-da-una-tomba-romana-insieme-a-un-dettaglio-blu-mai-visto-su-un-vetro-antico",
+      "image": "https://www.focus.it/images/2026/12/11/vaso-romano_w630.jpg?imbypass=true",
+      "summary": "In Portogallo riaffiora una ciotola romana con l'iscrizione in foglia d'oro Homobone (\"uomo buono\"). Le analisi svelano l'uso del blu egiziano, il più antico pigmento sintetico al mondo, mai visto prima su un vaso in ...",
+      "date": "2026-12-12T07:00:00.0000000Z"
+    },
+    {
+      "id": "focus:77ee5092780a",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Dodici scienziati alla deriva nell'Artico",
+      "url": "https://www.focus.it/ambiente/ecologia/bloccati-tra-i-ghiacci-a-40-c-con-un-cane-da-guardia-la-vita-estrema-a-bordo-della-nave-laboratorio-tara-polar-station",
+      "image": "https://www.focus.it/images/2026/12/11/tara-polar-station-artico_w630.jpg?imbypass=true",
+      "summary": "A bordo della Tara Polar Station si lavora al buio e a 40 gradi sotto zero: il racconto della missione scientifica che sta monitorando mare, ghiaccio e atmosfera in una regione che si scalda fino a quattro volte più d...",
+      "date": "2026-12-12T03:00:00.0000000Z"
+    },
     {
       "id": "geopop:CDfJBJ6-Zls",
       "sourceId": "geopop",
@@ -209,30 +257,6 @@
       "date": "2026-12-10T08:00:00.0000000Z"
     },
     {
-      "id": "focus:b3d053bc81ef",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Jago | L’intelligenza delle mani",
-      "url": "https://www.focus.it/talks/l-intelligenza-delle-mani",
-      "image": "https://www.focus.it/images/2026/12/09/cover-intelligenza-delle-mani_w630.jpg?imbypass=true",
-      "summary": "A Focus Live 2026 lo scultore Jago ha raccontato la scultura come un modo di pensare per sottrazione: riconoscere e liberare la forma già nascosta dentro un blocco di marmo, colpo dopo colpo.",
-      "date": "2026-12-10T06:00:00.0000000Z"
-    },
-    {
-      "id": "focus:2beecd089478",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "I cambiamenti climatici fanno ingrassare",
-      "url": "https://www.focus.it/scienza/salute/i-cambiamenti-climatici-fanno-ingrassare",
-      "image": "https://www.focus.it/images/2026/12/07/donna-sudata-sovrappeso-palestra_w630.jpg?imbypass=true",
-      "summary": "I cambiamenti climatici potrebbero contribuire all'aumento dell'obesità: con le temperature estive negli Stati Uniti cresce anche il numero di persone obese.",
-      "date": "2026-12-10T05:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:52fdb95d9d6e",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -258,18 +282,6 @@
       "date": "2026-12-09T17:30:31.0000000Z"
     },
     {
-      "id": "focus:88315c6f6c66",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Un \"forno\" radioattivo nelle viscere della luna",
-      "url": "https://www.focus.it/scienza/spazio/c-e-un-enorme-forno-radioattivo-nascosto-sotto-la-faccia-visibile-della-luna",
-      "image": "https://www.focus.it/images/2026/12/01/luna-torio_w630.jpg?imbypass=true",
-      "summary": "Le analisi del lander Blue Ghost confermano un flusso termico anomalo anche lontano dalle aree vulcaniche della Luna, la \"regione calda\" potrebbe essere solo la punta di un iceberg.",
-      "date": "2026-12-09T12:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:3b28df46879e",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -280,18 +292,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Loru-cut-150x150.jpg",
       "summary": "Un team guidato da ricercatrici e ricercatori dell’Istituto nazionale di astrofisica ha usato i dati radio di Askap e Mwa – entrambi precursori del radiotelescopio Ska – per ridefinire la forma di un resto di supernov...",
       "date": "2026-12-09T10:09:19.0000000Z"
-    },
-    {
-      "id": "focus:4275d216c187",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Arabia: così si viveva nel deserto 125.000 anni fa",
-      "url": "https://www.focus.it/cultura/storia/arabia-cosi-si-viveva-nel-deserto-125-000-anni-fa",
-      "image": "https://www.focus.it/images/2026/11/16/deserto-costruzione_w630.jpg?imbypass=true",
-      "summary": "Prima di The Line, in Arabia Saudita c'era un lago che dava vita: così 125.000 anni fa le popolazioni prosperavano, utilizzando punte di pietra avvelenate per cacciare.",
-      "date": "2026-12-09T10:00:00.0000000Z"
     },
     {
       "id": "geopop:QI9qYPwZ7Gk",
