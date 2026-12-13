@@ -1,18 +1,198 @@
 {
   "category": "motori",
-  "updated": "2026-12-13T07:53:43.9810249Z",
+  "updated": "2026-12-13T23:27:35.6083901Z",
   "items": [
     {
-      "id": "insideevs:a79f05102cdb",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
+      "id": "motor1:5761af113286",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
       "platform": "rss",
       "category": "motori",
-      "title": "XPeng, non solo auto: il futuro passa dalla Physical AI",
-      "url": "https://insideevs.it/news/818507/xpeng-physical-ai-robot-auto-elettriche/",
-      "image": "https://cdn.motor1.com/images/mgl/BX1n3M/s3/xpeng-iron.jpg",
-      "summary": "Auto elettriche, robot umanoidi e velivoli a decollo verticale condividono tecnologie e competenze. Il 2027 sarà l’anno della svolta",
-      "date": "2026-12-13T06:00:00.0000000Z"
+      "title": "Il ritorno del motore V8 sulle Maserati: cosa sappiamo del nuovo Nettuno",
+      "url": "https://it.motor1.com/news/818520/maserati-v8-ritorno-potenza-nettuno/",
+      "image": "https://cdn.motor1.com/images/mgl/nA8K11/s3/il-ritorno-del-motore-v8-sulle-maserati.jpg",
+      "summary": "L'inedito motore V8 Nettuno debutterà sulla Tridente nel 2028, ma poi sarà anche su Levante, Quattroporte, GranTurismo e GranCabrio",
+      "date": "2026-12-13T17:00:00.0000000Z"
+    },
+    {
+      "id": "vaielettrico:1ab5d8dd175b",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Cresce il mercato dei droni: 609 milioni nel 2026",
+      "url": "https://www.vaielettrico.it/cresce-il-mercato-dei-droni-609-milioni-nel-2026/",
+      "image": null,
+      "summary": "Continua a crescere il mercato italiano dei droni e della mobilità aerea avanzata. Nel 2026 il valore è… L'articolo Cresce il mercato dei droni: 609 milioni nel 2026 proviene da Vaielettrico .",
+      "date": "2026-12-13T16:25:48.0000000Z"
+    },
+    {
+      "id": "motor1:33377ff34217",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Toyota Yaris, tutti i prezzi e gli allestimenti",
+      "url": "https://it.motor1.com/news/816344/toyota-yaris-prezzi-allestimenti/",
+      "image": "https://cdn.motor1.com/images/mgl/9mprPl/s3/toyota-yaris-2026.jpg",
+      "summary": "Quattro versioni ibride e una sportiva che fa storia a sé: scopriamo dotazioni e prezzi di Yaris (e GR Yaris)",
+      "date": "2026-12-13T16:00:00.0000000Z"
+    },
+    {
+      "id": "vaielettrico:a15980c3b495",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "I problemi di Stellantis? Stanno a monte…",
+      "url": "https://www.vaielettrico.it/i-problemi-di-stellantis-stanno-a-monte/",
+      "image": null,
+      "summary": "I problemi di Stellantis? Stanno a monte…Un lettore chiama in causa il presidente e maggior azionista (anche della… L'articolo I problemi di Stellantis? Stanno a monte… proviene da Vaielettrico .",
+      "date": "2026-12-13T15:18:01.0000000Z"
+    },
+    {
+      "id": "hdmotori:54a3dccf3d38",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Subaru Safe10: nel Regno Unito garanzia di 10 anni per le auto elettriche",
+      "url": "https://www.hdmotori.it/subaru-regno-unito-garanzia-10-anni-elettriche/",
+      "image": null,
+      "summary": "Il programma debutta con la nuova E-Outback da 75 kWh e lega la copertura decennale alla manutenzione presso la rete ufficiale. The post Subaru Safe10: nel Regno Unito garanzia di 10 anni per le auto elettriche appear...",
+      "date": "2026-12-13T15:00:52.0000000Z"
+    },
+    {
+      "id": "hdmotori:3c00231bc04d",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Con l’Audi colleziona 1.156 multe: i genitori pagano un conto da 66mila euro",
+      "url": "https://www.hdmotori.it/1156-multe-genitori-pagano-66000-euro/",
+      "image": null,
+      "summary": "Tre anni di infrazioni al volante per Eli Mbazbaz, 32enne di Brooklyn, che con la sua Audi A6 ha accumulato sanzioni per circa 71 mila dollari. A saldare il debito ci hanno pensato i genitori, mentre la madre lo giust...",
+      "date": "2026-12-13T14:00:52.0000000Z"
+    },
+    {
+      "id": "hdmotori:de612c40a24f",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Tesla e Airstream insieme per produrre una roulotte autonoma?",
+      "url": "https://www.hdmotori.it/tesla-airstream-roulotte-autonoma/",
+      "image": null,
+      "summary": "Dopo le parole di Elon Musk sul Robovan all'assemblea degli azionisti, Airstream si fa avanti su X e il capo del design apre ad una possibile collaborazione. The post Tesla e Airstream insieme per produrre una roulott...",
+      "date": "2026-12-13T13:00:57.0000000Z"
+    },
+    {
+      "id": "hdmotori:37715f29ea3a",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La modalità aereo obbligatoria anche sulle auto: nuove regole sulla sicurezza in UE",
+      "url": "https://www.hdmotori.it/modalita-aereo-obbligatoria-auto-sicurezza/",
+      "image": null,
+      "summary": "Bruxelles studia nuove regole per proteggere i dati raccolti dalle auto connesse, con limitazioni automatiche nelle zone considerate sensibili The post La modalità aereo obbligatoria anche sulle auto: nuove regole sul...",
+      "date": "2026-12-13T12:00:20.0000000Z"
+    },
+    {
+      "id": "motor1:f92b76fd0b36",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Maserati, il capo del design: \"Non dobbiamo piacere a tutti\"",
+      "url": "https://it.motor1.com/news/818145/maserati-klaus-busse-intervista/",
+      "image": "https://cdn.motor1.com/images/mgl/Znl4rZ/s3/maserati-intervista-a-klaus-busse.jpg",
+      "summary": "Dalla Tridente alla nuova Levante, Klaus Busse racconta il nuovo design Maserati ideato per affrontare il futuro",
+      "date": "2026-12-13T12:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:a00880d4d983",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Quanto varranno le auto cinesi tra 5 anni: l’ex AD del Gruppo Volkswagen si pronuncia",
+      "url": "https://www.hdmotori.it/valore-auto-cinesi-5-anni/",
+      "image": null,
+      "summary": "Secondo l’ex numero uno di Volkswagen, alcuni marchi cinesi potrebbero scomparire, facendo crollare il valore delle loro auto elettriche The post Quanto varranno le auto cinesi tra 5 anni: l’ex AD del Gruppo Volkswage...",
+      "date": "2026-12-13T11:00:38.0000000Z"
+    },
+    {
+      "id": "motor1:a8ad26403d7a",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Smart 2027, tutte le novità in arrivo",
+      "url": "https://it.motor1.com/news/818476/smart-2027-novita-modelli/",
+      "image": "https://cdn.motor1.com/images/mgl/KbZ4YM/s3/novita-smart-2027.jpg",
+      "summary": "Una sola novità ma importante: arriva la smart #2, la piccola elettrica 2 posti da meno di 20.000 euro",
+      "date": "2026-12-13T11:00:00.0000000Z"
+    },
+    {
+      "id": "vaielettrico:7894ca5f3d4f",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Nelle gallerie segrete di Predappio i test sulle barche, anche elettriche",
+      "url": "https://www.vaielettrico.it/nelle-gallerie-segrete-di-predappio-i-test-sulle-barche-anche-elettriche/",
+      "image": null,
+      "summary": "A Predappio, all’interno del Monte Mirabello, negli anni Trenta furono scavati alcuni tunnel per mettere al sicuro gli… L'articolo Nelle gallerie segrete di Predappio i test sulle barche, anche elettriche proviene da ...",
+      "date": "2026-12-13T10:21:25.0000000Z"
+    },
+    {
+      "id": "hdmotori:cbe31dc4f8fa",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Giovani e sicurezza stradale, un ragazzo su tre non resiste alle notifiche del cellulare",
+      "url": "https://www.hdmotori.it/giovani-sicurezza-stradale-rischi/",
+      "image": null,
+      "summary": "Un sondaggio di Aixam sui ragazzi italiani tra i 14 e i 17 anni indaga il rapporto con la guida, le regole, lo smartphone e la pressione degli amici The post Giovani e sicurezza stradale, un ragazzo su tre non resiste...",
+      "date": "2026-12-13T10:00:21.0000000Z"
+    },
+    {
+      "id": "hdmotori:ea02205fb771",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Carburanti, Natale più caro per gli automobilisti: stangata da 340 milioni",
+      "url": "https://www.hdmotori.it/carburanti-natale-piu-caro-per-gli-automobilisti-stangata-da-340-milioni/",
+      "image": null,
+      "summary": "Secondo le stime Adusbef con il gasolio a quota +32,8% di costo carburante rispetto alle festività dello scorso anno e dal 1° gennaio possibile una nuova impennata dei prezzi con la fine del price cap e degli sconti T...",
+      "date": "2026-12-13T09:00:00.0000000Z"
+    },
+    {
+      "id": "vaielettrico:06e5da5bb83f",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Batterie 12 Volt dal piombo agli ioni di sodio, Emerald pronta al cambio",
+      "url": "https://www.vaielettrico.it/batterie-12-volt-dal-piombo-agli-ioni-di-sodio-emerald-pronta-al-cambio/",
+      "image": null,
+      "summary": "Arrivaranno l’anno prossimo le nuove batterie ausiliari a 12 Volt con tecnologia agli ioni di sodio. Le metterà… L'articolo Batterie 12 Volt dal piombo agli ioni di sodio, Emerald pronta al cambio proviene da Vaielett...",
+      "date": "2026-12-13T08:14:44.0000000Z"
+    },
+    {
+      "id": "hdmotori:89f6f3aee8f8",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Parcheggiatori abusivi, quando scatta il reato? La Cassazione chiarisce le nuove regole",
+      "url": "https://www.hdmotori.it/parcheggiatori-abusivi-quando-scatta-il-reato-la-cassazione-chiarisce-le-nuove-regole/",
+      "image": null,
+      "summary": "La sentenza n. 42905/2026 chiarisce gli effetti della modifica dell’articolo 7 del Codice della strada The post Parcheggiatori abusivi, quando scatta il reato? La Cassazione chiarisce le nuove regole appeared first on...",
+      "date": "2026-12-13T08:00:13.0000000Z"
     },
     {
       "id": "motor1:ae052824fb53",
@@ -24,6 +204,18 @@
       "url": "https://it.motor1.com/news/818288/anniversario-auto-modelli-storici-2027/",
       "image": "https://cdn.motor1.com/images/mgl/KbZXmM/s3/die-wichtigsten-auto-geburtstage-2027.jpg",
       "summary": "Dalla Fiat 500 alla Porsche 928, passando per Golf e Qashqai. Ecco i modelli che nel 2027 celebrano anniversari importanti",
+      "date": "2026-12-13T06:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:a79f05102cdb",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "XPeng, non solo auto: il futuro passa dalla Physical AI",
+      "url": "https://insideevs.it/news/818507/xpeng-physical-ai-robot-auto-elettriche/",
+      "image": "https://cdn.motor1.com/images/mgl/BX1n3M/s3/xpeng-iron.jpg",
+      "summary": "Auto elettriche, robot umanoidi e velivoli a decollo verticale condividono tecnologie e competenze. Il 2027 sarà l’anno della svolta",
       "date": "2026-12-13T06:00:00.0000000Z"
     },
     {
@@ -75,76 +267,16 @@
       "date": "2026-12-12T10:14:15.0000000Z"
     },
     {
-      "id": "hdmotori:70950eb65993",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Incidente nella notte a Milano: Bisseck perde il controllo della Lamborghini Urus",
-      "url": "https://www.hdmotori.it/incidente-nella-notte-a-milano-bisseck-perde-il-controllo-della-lamborghini-urus/",
-      "image": null,
-      "summary": "Il difensore dell'Inter è finito contro un palo della luce in piazza Coriolano, nei pressi del Cimitero Monumentale. Trasportato in ospedale per accertamenti, ha riportato soltanto alcune contusioni The post Incidente...",
-      "date": "2026-12-12T09:30:37.0000000Z"
-    },
-    {
-      "id": "hdmotori:3bfc371097d3",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Made in Europe, il paradosso dell’auto europea: Giappone e Corea del Sud dentro, Turchia e Marocco fuori",
-      "url": "https://www.hdmotori.it/made-in-europe-turchia-e-marocco-fuori/",
-      "image": null,
-      "summary": "L'accordo raggiunto al Parlamento europeo fissa al 75% la quota di componenti di origine europea per accedere agli incentivi pubblici destinati alle auto elettriche, ma il perimetro comprende anche Giappone, Corea del...",
-      "date": "2026-12-12T09:00:19.0000000Z"
-    },
-    {
       "id": "motor1:6750e16b4a9d",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
       "platform": "rss",
       "category": "motori",
-      "title": "Maserati, ecco come sarà il nuovo motore range extender che arriva dalla Cina",
+      "title": "Maserati, come sarà il sistema elettrico a benzina che arriva dalla Cina",
       "url": "https://it.motor1.com/news/818406/maserati-motore-range-extender-cina-anticipazioni/",
-      "image": "https://cdn.motor1.com/images/mgl/E6XoKo/s3/maserati-quattroporte-2030-i-teaser.jpg",
-      "summary": "Maserati prepara nuovi modelli con range extender insieme a JAC e Huawei. Il propulsore non sarà il 1.5 l cinese e allora?",
+      "image": "https://cdn.motor1.com/images/mgl/Vzb4yy/s3/il-range-extender-di-maserati.jpg",
+      "summary": "Maserati prepara un powertrain ibrido range extender insieme a JAC e Huawei. Il propulsore non sarà un 1.5 cinese, e allora?",
       "date": "2026-12-12T09:00:00.0000000Z"
-    },
-    {
-      "id": "hdmotori:cf580a2140a5",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Ha quasi 400.000 km e non la molla: la sua Fiat Punto dura da 19 anni",
-      "url": "https://www.hdmotori.it/fiat-punto-classic-400000-km-storia-19-anni/",
-      "image": null,
-      "summary": "Patricia Drijver guida dal 2007 la stessa Fiat Punto Classic con motore 1.2: punta ai 400.000 km ma avverte che, quando la cambierà, non sceglierà un'altra Fiat The post Ha quasi 400.000 km e non la molla: la sua Fiat...",
-      "date": "2026-12-12T08:30:56.0000000Z"
-    },
-    {
-      "id": "hdmotori:043a3c2b325f",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Un aereo di linea parcheggiato in giardino: il vecchio Caravelle ha una nuova proprietaria",
-      "url": "https://www.hdmotori.it/aereo-parcheggiato-in-giardino-nuova-proprietaria/",
-      "image": null,
-      "summary": "Trasferito nel 1986 a Fontanafredda avrebbe dovuto diventare una gelateria: un progetto mai \"decollato\" che oggi potrebbe lasciare spazio a una nuova storia di recupero e valorizzazione The post Un aereo di linea parc...",
-      "date": "2026-12-12T08:00:09.0000000Z"
-    },
-    {
-      "id": "motor1:a1fcc6cecf69",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Audi, nel 2006 immaginava già il futuro. E c'era anche la macchina del caffè",
-      "url": "https://it.motor1.com/news/817852/audi-roadjet-concept-2006/",
-      "image": "https://cdn.motor1.com/images/mgl/g42rVm/s3/audi-roadjet-concept-2006.jpg",
-      "summary": "La Roadjet Concept anticipava tecnologie, soluzioni per il comfort e sistemi di connettività che avrebbero cambiato il mondo dell'auto",
-      "date": "2026-12-12T06:00:00.0000000Z"
     },
     {
       "id": "insideevs:5a5a0ad2c5c6",
@@ -156,6 +288,18 @@
       "url": "https://insideevs.it/news/818561/tesla-airstream-camper-elettrico-idea/",
       "image": "https://cdn.motor1.com/images/mgl/P3JVYL/s3/tesla-robovan.jpg",
       "summary": "Elon Musk trova interessante l'idea di un Airstream autonomo. E il responsabile del design Tesla apre al dialogo",
+      "date": "2026-12-12T06:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:a1fcc6cecf69",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Audi, nel 2006 immaginava già il futuro. E c'era anche la macchina del caffè",
+      "url": "https://it.motor1.com/news/817852/audi-roadjet-concept-2006/",
+      "image": "https://cdn.motor1.com/images/mgl/g42rVm/s3/audi-roadjet-concept-2006.jpg",
+      "summary": "La Roadjet Concept anticipava tecnologie, soluzioni per il comfort e sistemi di connettività che avrebbero cambiato il mondo dell'auto",
       "date": "2026-12-12T06:00:00.0000000Z"
     },
     {
@@ -171,30 +315,6 @@
       "date": "2026-12-12T00:00:00.0000000Z"
     },
     {
-      "id": "hdmotori:babd13cfe4f0",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Esenzione bollo 2027: attento all’addebito sul conto se non lo revochi",
-      "url": "https://www.hdmotori.it/esenzione-bollo-auto-moto-80-kw-2027-domiciliazione-bancaria/",
-      "image": null,
-      "summary": "Dal 2027 diventa strutturale l'esenzione del bollo per auto e moto fino a 80 kW. Chi ha attivato la domiciliazione bancaria però rischia l'addebito. The post Esenzione bollo 2027: attento all’addebito sul conto se non...",
-      "date": "2026-12-11T18:00:54.0000000Z"
-    },
-    {
-      "id": "hdmotori:fe93994fe1fd",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Ex volto di Top Gear prova un SUV cinese e boccia l’Europa: «Siamo indietro di 5 anni»",
-      "url": "https://www.hdmotori.it/chris-harris-top-gear-boccia-europa-cinesi/",
-      "image": null,
-      "summary": "L'ex conduttore di Top Gear Chris Harris ha guidato il maxi SUV cinese ad autonomia estesa per quasi 1.200 km senza soste, promuovendo la qualità costruttiva e avvertendo l'Europa The post Ex volto di Top Gear prova u...",
-      "date": "2026-12-11T17:30:23.0000000Z"
-    },
-    {
       "id": "motor1:1e24452a826e",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -205,18 +325,6 @@
       "image": "https://cdn.motor1.com/images/mgl/NG64K9/s3/renault-kangoo-2023-copyright-missana-ugo-cs-production.jpg",
       "summary": "Per ora c'è solo l'annuncio, mentre mancano foto e dettagli ufficiali. Cambiano soprattutto frontale e interni",
       "date": "2026-12-11T17:30:00.0000000Z"
-    },
-    {
-      "id": "hdmotori:03c1519c1c63",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "BYD Ti 7, il SUV che ricalca la Defender è bloccato nell’UE ma debutta nel Regno Unito",
-      "url": "https://www.hdmotori.it/byd-ti-7-aggira-divieto-ue-regno-unito-prezzo/",
-      "image": null,
-      "summary": "Nonostante il blocco in Unione Europea chiesto da Jaguar Land Rover, il SUV plug-in cinese a sette posti apre gli ordini nel Regno Unito con 402 CV e prezzi da 55.000 euro. The post BYD Ti 7, il SUV che ricalca la Def...",
-      "date": "2026-12-11T17:00:46.0000000Z"
     },
     {
       "id": "motor1:25f5f1488fba",
@@ -241,18 +349,6 @@
       "image": null,
       "summary": "600 supermercati 2.500 ricariche: la Spagna ancora una volta detta la via, con un accordo che dovrebbe fare… L'articolo 600 supermercati 2.500 ricariche nei Lidl, ma spagnoli proviene da Vaielettrico .",
       "date": "2026-12-11T16:57:39.0000000Z"
-    },
-    {
-      "id": "hdmotori:1a3c88844507",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "F1, dal 2030 tornano i motori V8: la FIA ha deciso, ma non saranno aspirati",
-      "url": "https://www.hdmotori.it/f1-2030-motori-v8/",
-      "image": null,
-      "summary": "Il Consiglio Mondiale della FIA ha approvato il ritorno dei motori V8 in Formula 1 dal 2030. Saranno turbo da 2,1 litri, ibridi e alimentati con e-fuel The post F1, dal 2030 tornano i motori V8: la FIA ha deciso, ma n...",
-      "date": "2026-12-11T16:30:03.0000000Z"
     },
     {
       "id": "motor1:0aec3cd92a31",
@@ -303,30 +399,6 @@
       "date": "2026-12-11T16:00:00.0000000Z"
     },
     {
-      "id": "motor1:b0a5f15d741d",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Auto ferme senza assicurazione, arrivano i controlli ogni tre mesi",
-      "url": "https://it.motor1.com/news/818543/rc-auto-controlli-veicoli-fermi/",
-      "image": "https://cdn.motor1.com/images/mgl/Vzb4L9/s3/auto-abbandonata-garage-assicurazione.jpg",
-      "summary": "La Legge di Bilancio 2027 rafforza i controlli incrociati su RC auto, sospensioni formali e sanzioni per i veicoli fermi",
-      "date": "2026-12-11T15:30:00.0000000Z"
-    },
-    {
-      "id": "motor1:f54434b52dda",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Michelin Pilot Sport compie 30 anni: nel 2027 arriva la S 6",
-      "url": "https://it.motor1.com/news/818516/michelin-pilot-sport-30-anni/",
-      "image": "https://cdn.motor1.com/images/mgl/lE40OJ/s3/michelin-pilot-sport-compie-30-anni-e-arriva-la-serie-s-6.jpg",
-      "summary": "Dal 1997 la gamma Pilot Sport segue l'evoluzione delle sportive. Nel 2027 il traguardo dei 30 anni e il debutto della nuova S 6",
-      "date": "2026-12-11T15:03:27.0000000Z"
-    },
-    {
       "id": "insideevs:0f8e255edb27",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -351,18 +423,6 @@
       "date": "2026-12-11T13:49:03.0000000Z"
     },
     {
-      "id": "motor1:642f373f4690",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La smart più piccola torna protagonista, Roma la accoglie così",
-      "url": "https://it.motor1.com/news/818508/smart-2-debutto-roma-dati/",
-      "image": "https://cdn.motor1.com/images/mgl/YAb4O0/s3/la-smart-2-debutta-a-roma.jpg",
-      "summary": "La nuova #2 ha attirato oltre 800 visitatori nello showroom Autotorino. Lunga 2,75 metri, promette fino a 290 km di autonomia",
-      "date": "2026-12-11T12:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:146bdf878ddd",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -384,18 +444,6 @@
       "url": "https://insideevs.it/news/816330/volkswagen-id-tiguan-motori-batterie/",
       "image": "https://cdn.motor1.com/images/mgl/bgOl1j/s3/volkswagen-id.-tiguan-2027.jpg",
       "summary": "Due batterie e potenze da 190 a 299 CV per la ID. Tiguan elettrica, disponibile anche con trazione integrale",
-      "date": "2026-12-11T11:00:00.0000000Z"
-    },
-    {
-      "id": "motor1:afb7c08217da",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Maserati, parla Ficili: \"Lavoriamo al V8, ci alleiamo coi cinesi ma la produzione resta italiana\"",
-      "url": "https://it.motor1.com/news/817891/maserati-ficili-intervista-tridente-levante/",
-      "image": "https://cdn.motor1.com/images/mgl/QeG4KZ/s3/maserati-parla-ficili.jpg",
-      "summary": "L'attuale CEO svela strategia, modelli e scelte alla base del nuovo rilancio di Maserati",
       "date": "2026-12-11T11:00:00.0000000Z"
     },
     {
@@ -423,18 +471,6 @@
       "date": "2026-12-11T09:30:00.0000000Z"
     },
     {
-      "id": "vaielettrico:078441ff5b4e",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Ricarica, go-e amplia la gamma PRO CABLE: wallbox da 22 kW, contatore MID e gestione delle flotte",
-      "url": "https://www.vaielettrico.it/ricarica-go-e-amplia-la-gamma-pro-cable-wallbox-da-22-kw-contatore-mid-e-gestione-delle-flotte/",
-      "image": null,
-      "summary": "go-e allarga la famiglia di wallbox PRO CABLE con una nuova versione capace di erogare fino a 22… L'articolo Ricarica, go-e amplia la gamma PRO CABLE: wallbox da 22 kW, contatore MID e gestione delle flotte proviene d...",
-      "date": "2026-12-11T09:11:52.0000000Z"
-    },
-    {
       "id": "insideevs:997b53452682",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -447,30 +483,6 @@
       "date": "2026-12-11T08:00:00.0000000Z"
     },
     {
-      "id": "vaielettrico:1023da5adf29",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Diess sulle auto cinesi: “Fra 5 anni alcune non varranno più nulla”",
-      "url": "https://www.vaielettrico.it/diess-sulle-auto-cinesi-fra-5-anni-alcune-non-varranno-piu-nulla/",
-      "image": null,
-      "summary": "Le auto elettriche cinesi rischiano di perdere gran parte del loro valore nei prossimi cinque anni, fino a… L'articolo Diess sulle auto cinesi: “Fra 5 anni alcune non varranno più nulla” proviene da Vaielettrico .",
-      "date": "2026-12-11T07:41:52.0000000Z"
-    },
-    {
-      "id": "vaielettrico:97c10886315a",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Il 14 dicembre terzo forum di Legambiente Sardegna",
-      "url": "https://www.vaielettrico.it/il-14-dicembre-terzo-forum-di-legambiente-sardegna/",
-      "image": null,
-      "summary": "Legambiente Sardegna organizza il III Forum Energia, “Energie per il clima e il territorio. Dalle rinnovabili alle filiere… L'articolo Il 14 dicembre terzo forum di Legambiente Sardegna proviene da Vaielettrico .",
-      "date": "2026-12-11T07:15:52.0000000Z"
-    },
-    {
       "id": "insideevs:d63bf8397000",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -481,18 +493,6 @@
       "image": "https://cdn.motor1.com/images/mgl/g42Xm4/s3/symbolfoto-von-greenncap-zum-thema-winterreichweite.jpg",
       "summary": "21 auto elettriche testate da Green-NCAP a -7 °C: il pre-riscaldamento migliora l'autonomia invernale. La Mercedes CLA è la migliore",
       "date": "2026-12-11T06:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:b6d5b3e187fb",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "UniAbita con Tohmo: la ricarica per auto elettriche in tutti i condomini",
-      "url": "https://www.vaielettrico.it/uniabita-con-tohmo-la-ricarica-per-auto-elettriche-in-tutti-i-condomini/",
-      "image": null,
-      "summary": "UniAbita, la più grande cooperativa di abitanti in Italia, ha siglato un accordo con Tohmo (ex Charge Guru)… L'articolo UniAbita con Tohmo: la ricarica per auto elettriche in tutti i condomini proviene da Vaielettrico .",
-      "date": "2026-12-11T05:58:02.0000000Z"
     },
     {
       "id": "insideevs:bae82ebaf7cc",

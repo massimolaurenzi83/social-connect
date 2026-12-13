@@ -1,7 +1,19 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-13T07:53:44.0101034Z",
+  "updated": "2026-12-13T23:27:35.5965252Z",
   "items": [
+    {
+      "id": "ferrovie:e8823dfc49e7",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Ferrovie, nuovi treni, servizi e grandi progetti, le notizie della settimana",
+      "url": "https://www.ferrovie.info/treni-reali/ferrovie-nuovi-treni-servizi-e-grandi-progetti-le-notizie-della-settimana.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10523/normal_ETR_563_CAF_Civity_Trieste.jpeg",
+      "summary": "Il panorama ferroviario italiano continua a essere caratterizzato da cambiamenti nel materiale rotabile, novità nei collegamenti e importanti sviluppi sul fronte delle infrastrutture. Tra gli aggiornamenti della setti...",
+      "date": "2026-12-13T14:52:29.0000000Z"
+    },
     {
       "id": "ferrovie:3000b4c23c30",
       "sourceId": "ferrovie",
@@ -121,18 +133,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/11219/normal_Trenitalia_Regionale_ETR_108_Alstom_coradia.jpeg",
       "summary": "Le notizie brevi dal mondo ferroviario, in Italia e all'estero, con aggiornamenti nel corso della giornata. Una raccolta in costante evoluzione per seguire le novità su treni, infrastrutture, stazioni, trasporti e azi...",
       "date": "2026-12-10T10:49:53.0000000Z"
-    },
-    {
-      "id": "ferrovie:82ff5e9dbba2",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Sicilia Express, oltre 1,2 milioni per cinque edizioni, i pendolari chiedono più Intercity",
-      "url": "https://www.ferrovie.info/treni-reali/sicilia-express-oltre-1-2-milioni-per-cinque-edizioni-i-pendolari-chiedono-piu-intercity.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10529/normal_Treno_European_Sleeper_Arenaways_Milano_2006.jpg",
-      "summary": "Oltre 1,2 milioni di euro per cinque edizioni del Sicilia Express , tra Natale e Pasqua, con una disponibilità di posti limitata a poche migliaia per ciascun appuntamento. È il bilancio presentato dal Comitato Pendola...",
-      "date": "2026-12-10T10:46:00.0000000Z"
     },
     {
       "id": "ferrovie:1117a814f246",
