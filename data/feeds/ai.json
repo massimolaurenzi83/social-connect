@@ -1,7 +1,67 @@
 {
   "category": "ai",
-  "updated": "2026-12-14T10:57:38.5015184Z",
+  "updated": "2026-12-15T08:27:35.3814606Z",
   "items": [
+    {
+      "id": "ai4business:34d2ba385e89",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "AI in cantieri e costruzioni: ecco i sistemi più innovativi",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-nei-cantieri-e-per-le-costruzioni-i-sistemi-piu-innovativi/",
+      "image": null,
+      "summary": "Dalle tecnologie che riconoscono persone e pericoli, a quelle che vedono sottoterra. L'AI sta cambiando il rapporto tra uomo e macchina, anche nel mondo delle costruzioni, edilizia e infrastrutture. Un settore oggi pr...",
+      "date": "2026-12-15T08:00:00.0000000Z"
+    },
+    {
+      "id": "ai4business:633d219c9e90",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Ricerca industriale e AI: l’Europa perde terreno nel mondo",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ricerca-industriale-e-ai-leuropa-perde-terreno-nel-mondo/",
+      "image": null,
+      "summary": "La ricerca industriale europea cresce: le imprese aumentano la spesa in ricerca dell’1,1% nel 2025, ma arretrano in termini reali. Lo Scoreboard della Commissione mostra il peso dell’auto, la crescita del software e l...",
+      "date": "2026-12-14T17:51:35.0000000Z"
+    },
+    {
+      "id": "ai4business:5f7639f7bd1a",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Accelerazione dell’intelligenza artificiale: gli scenari al 2028",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/accelerazione-dellintelligenza-artificiale-gli-scenari-al-2028/",
+      "image": null,
+      "summary": "Una ricerca pubblicata da Anthropic esplora come l’automazione della ricerca possa accelerare l’intelligenza artificiale entro il 2028: i risultati dei 219 scenari, i limiti dei benchmark e le conseguenze per imprese ...",
+      "date": "2026-12-14T17:26:34.0000000Z"
+    },
+    {
+      "id": "ai4business:9c3d19d3f9c1",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Claude dice addio a Dispatch: il lavoro da remoto continua con Remote Control",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/claude-dice-addio-a-dispatch-il-lavoro-da-remoto-continua-con-remote-control/",
+      "image": null,
+      "summary": "Dall'11 dicembre, Dispatch in Claude Cowork è stato ritirato per tutti. Cowork può essere eseguito ora nel cloud, quindi si possono avviare e monitorare le attività dal web, da desktop o da dispositivi mobili senza Di...",
+      "date": "2026-12-14T17:03:44.0000000Z"
+    },
+    {
+      "id": "ai4business:3599826b600d",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "AI Olympics: le strategie e i casi di successo dell’AI agentica in azienda",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-olympics-le-strategie-e-i-casi-di-successo-dellai-agentica-in-azienda/",
+      "image": null,
+      "summary": "Dalle 140mila fatture registrate automaticamente da Gattinoni Group all’80% di tempo risparmiato dagli operatori dell’area finance di PLC. All’evento organizzato da Alterna e Microsoft, aziende e docenti del PoliMi si...",
+      "date": "2026-12-14T15:15:37.0000000Z"
+    },
     {
       "id": "ai4business:40c94ea21aa6",
       "sourceId": "ai4business",
@@ -35,7 +95,7 @@
       "title": "Lavoro e risorse umane: tra opportunità e paradossi, così l’AI cambia le regole",
       "url": "https://www.ai4business.it/intelligenza-artificiale/ai-hr/lavoro-e-risorse-umane-tra-opportunita-e-paradossi-cosi-lai-cambia-le-regole/",
       "image": null,
-      "summary": "La sfida principale per imprese e manager non riguarda la tecnologia in sé, ma il modo in cui viene ri-organizzato e svolto il lavoro. Chiara Valdata, people director di SD Worx Italia, indica quattro tendenze HR che ...",
+      "summary": "Per imprese e manager la sfida principale non riguarda la tecnologia in sé, ma il modo in cui viene ri-organizzato e svolto il lavoro. Chiara Valdata, people director di SD Worx Italia, indica quattro tendenze HR che ...",
       "date": "2026-12-14T07:30:00.0000000Z"
     },
     {
@@ -61,66 +121,6 @@
       "image": null,
       "summary": "Paesi Bassi e Unione europea contestano gli effetti extraterritoriali della legge Usa, mentre restano da definire testo finale, licenze e impatto sulle attività in Cina. La legge potrebbe coinvolgere anche ASML, il gr...",
       "date": "2026-12-11T17:03:31.0000000Z"
-    },
-    {
-      "id": "ai4business:a05f397bc9bd",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Agenti AI e lavoro creativo: il caso Runway tra ads, App Studio e visione umana",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/agenti-ai/agenti-ai-e-lavoro-creativo-il-caso-runway-tra-ads-app-studio-e-visione-umana/",
-      "image": null,
-      "summary": "Come gli agenti AI stanno trasformando la produzione pubblicitaria e i flussi creativi in Runway, liberando i team dalle attività ripetitive e valorizzando gusto, strategia e sperimentazione diretta dei professionisti...",
-      "date": "2026-12-11T16:01:15.0000000Z"
-    },
-    {
-      "id": "ai4business:a3af2dc6ae0d",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Manovra 2027, la proposta: 60 mln per AI e cybersecurity nelle PMI",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/manovra-2027-la-proposta-60-mln-per-ai-e-cybersecurity-nelle-pmi/",
-      "image": null,
-      "summary": "Il MIMIT annuncia 60 milioni di euro nel 2027 per contributi a fondo perduto destinati alle PMI che acquistano soluzioni di AI e cybersecurity. La misura è contenuta in un emendamento: servono l’approvazione parlament...",
-      "date": "2026-12-11T15:33:58.0000000Z"
-    },
-    {
-      "id": "ai4business:8c97a0caf5a3",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Banca Generali: il Private banking al test dell’intelligenza artificiale",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/finance/banca-generali-il-private-banking-al-test-dellintelligenza-artificiale/",
-      "image": null,
-      "summary": "Dopo la fase pilota, Grace – l’assistente AI sviluppato dalla Private bank del Leone –, ora è stato esteso all’intera rete di consulenti finanziari. Riccardo Renna, Chief Operating officer and Innovation: “Vogliamo da...",
-      "date": "2026-12-11T14:45:23.0000000Z"
-    },
-    {
-      "id": "ai4business:4462c0bbbdab",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Quality Jobs Act, la UE punta sul controllo umano dell’AI",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/quality-jobs-act-la-ue-punta-sul-controllo-umano-dellai/",
-      "image": null,
-      "summary": "Tra le ipotesi della Commissione europea, decisioni umane sui licenziamenti e garanzie sull’uso degli algoritmi sul lavoro. Il testo è ancora in discussione, mentre i sindacati chiedono maggiori tutele. Roxana Mînzatu...",
-      "date": "2026-12-11T12:22:03.0000000Z"
-    },
-    {
-      "id": "ai4business:b4ad17840f25",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "Vera Rubin, Nvidia cambia la distribuzione ai cloud regionali",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/vera-rubin-nvidia-cambia-la-distribuzione-ai-cloud-regionali/",
-      "image": null,
-      "summary": "Nvidia prevede di mantenere la proprietà dei sistemi Vera Rubin affidati ai cloud regionali, con ispezioni e identificazione degli utenti finali. La misura punta a contrastare le deviazioni verso la Cina, ma prezzi, c...",
-      "date": "2026-12-11T11:15:14.0000000Z"
     },
     {
       "id": "guerredirete:9ede4d02a7b9",
