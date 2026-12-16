@@ -1,7 +1,19 @@
 {
   "category": "spazio",
-  "updated": "2026-12-16T15:01:24.4614130Z",
+  "updated": "2026-12-16T22:36:11.7049794Z",
   "items": [
+    {
+      "id": "astronautinews:b19d59cf914f",
+      "sourceId": "astronautinews",
+      "source": "AstronautiNEWS",
+      "platform": "rss",
+      "category": "spazio",
+      "title": "ESA IMM26, il punto di svolta per la politica spaziale europea",
+      "url": "https://www.astronautinews.it/2026/12/esa-imm26-il-punto-di-svolta-per-la-politica-spaziale-europea/",
+      "image": "https://www.astronautinews.it/wp-content/uploads/2026/12/ESA-IMM26-1.webp",
+      "summary": "Si è svolta ieri, martedì 15 dicembre a Roma, la riunione ministeriale intermedia (IMM26) dell’Agenzia spaziale europea (ESA), presieduta dal Ministro delle Imprese e del Made in Italy, con delega alle politiche aeros...",
+      "date": "2026-12-16T16:30:00.0000000Z"
+    },
     {
       "id": "astronautinews:731f904e12a4",
       "sourceId": "astronautinews",
@@ -133,18 +145,6 @@
       "image": "https://www.astronautinews.it/wp-content/uploads/2026/11/vlcsnap-2026-11-03-14h41m27s985.35f688d2.webp",
       "summary": "Si è conclusa lo scorso 29 ottobre 2026 la campagna di collaudi del nuovo propulsore Prometheus che l'Agenzia spaziale europea ha tenuto presso il banco prova P5 di Lampoldshausen, Germania. Prometheus, la cui costruz...",
       "date": "2026-11-09T17:00:00.0000000Z"
-    },
-    {
-      "id": "astronautinews:71fb903a3e85",
-      "sourceId": "astronautinews",
-      "source": "AstronautiNEWS",
-      "platform": "rss",
-      "category": "spazio",
-      "title": "Il rover ETNA ha superato la Final Review",
-      "url": "https://www.astronautinews.it/2026/11/il-rover-etna-ha-superato-la-final-review/",
-      "image": "https://www.astronautinews.it/wp-content/uploads/2026/11/ASI-ETNA-rover-2026-02.jpeg",
-      "summary": "Lo scorso 30 ottobre l'Agenzia Spaziale Italiana (ASI) ha annunciato che il dimostratore di rover lunare ETNA (Exploration Technology for Navigation & Autonomy) ha superato con successo la final review . Si tratta di ...",
-      "date": "2026-11-06T11:30:00.0000000Z"
     }
   ]
 }

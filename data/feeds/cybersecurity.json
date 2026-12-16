@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-16T15:01:24.4445523Z",
+  "updated": "2026-12-16T22:36:11.7129682Z",
   "items": [
+    {
+      "id": "cybersecurity360:96478c4c7470",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber security e AI: perché la responsabilità resta il vero nodo aziendale",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/cyber-security-e-ai-perche-la-responsabilita-resta-il-vero-nodo-aziendale/",
+      "image": null,
+      "summary": "L’adozione rapida dell’intelligenza artificiale e la crescente complessità delle minacce informatiche espongono le aziende a un vuoto decisionale: senza definire chi risponde delle scelte operative, gli strumenti tecn...",
+      "date": "2026-12-16T15:30:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:45ec41c1189b",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "L’AI accelera i cyber attacchi, il debito tecnico non può più aspettare: il caso Allstate",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/lai-accelera-i-cyber-attacchi-il-debito-tecnico-non-puo-piu-aspettare-il-caso-allstate/",
+      "image": null,
+      "summary": "Per anni è stato possibile rinviare la modernizzazione dei sistemi informatici, contando sui limiti operativi degli attaccanti. L'AI mette in discussione questo equilibrio. Il caso Allstate apre una riflessione su chi...",
+      "date": "2026-12-16T15:10:35.0000000Z"
+    },
     {
       "id": "cybersecurity360:c09fe442472e",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "Non sempre chi aggira una procedura di sicurezza è un dipendente poco consapevole: a volte è la procedura stessa a favorire la scorciatoia. La Usable Security invita i CISO a ripensare i controlli, progettando ambient...",
       "date": "2026-12-15T16:15:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:40e3c8ad044e",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "AI di frontiera e cyber security: la difesa non tiene il passo degli attacchi",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/ai-di-frontiera-e-cyber-security-la-difesa-non-tiene-il-passo-degli-attacchi/",
-      "image": null,
-      "summary": "L’85% delle grandi organizzazioni teme di essere sopraffatto dalla gestione delle vulnerabilità e solo il 10% usa modelli di AI di frontiera in produzione. Il rapporto Capgemini evidenzia il divario tra scoperta e cor...",
-      "date": "2026-12-15T15:19:17.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:1a0b335a62ee",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Gucci, Prada e altri marchi nel mirino ransomware: rischio nascosto nei sistemi periferici",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/ransomware/ransomware-emperador-il-lusso-italiano-nel-mirino-il-rischio-nascosto-nei-sistemi-periferici/",
-      "image": null,
-      "summary": "Emperador rivendica il furto di dati di Gucci, Prada, Loro Piana e Brunello Cucinelli, chiedendo 1,55 milioni di dollari per meno di 18 MB di informazioni. In assenza di conferme ufficiali, emerge una questione di cyb...",
-      "date": "2026-12-15T15:00:41.0000000Z"
     }
   ]
 }

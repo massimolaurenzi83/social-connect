@@ -1,6 +1,6 @@
 {
   "category": "scienza",
-  "updated": "2026-12-16T15:01:24.4510904Z",
+  "updated": "2026-12-16T22:36:11.7449412Z",
   "items": [
     {
       "id": "media-inaf:df5b0563850d",
@@ -138,6 +138,18 @@
       "date": "2026-12-15T15:21:05.0000000Z"
     },
     {
+      "id": "focus:680bbbc18ef3",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Il computer fatto di atomi",
+      "url": "https://www.focus.it/native/il-computer-fatto-di-atomi-ENI",
+      "image": "https://www.focus.it/images/2026/11/27/eniquantic_w630.jpg?imbypass=true",
+      "summary": "Atomi di itterbio immobilizzati dalla luce e supercalcolatori da record: così Eni costruisce in Italia le macchine per progettare l'energia di domani.",
+      "date": "2026-12-15T14:00:00.0000000Z"
+    },
+    {
       "id": "focus:767f31b5a886",
       "sourceId": "focus",
       "source": "Focus",
@@ -201,18 +213,6 @@
       "date": "2026-12-14T17:30:27.0000000Z"
     },
     {
-      "id": "focus:4f430ff14b11",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Ferrari Hypersail: come vola una barca sull’oceano",
-      "url": "https://www.focus.it/tecnologia/innovazione/dentro-ferrari-hypersail-come-vola-sull-oceano-la-prima-barca-a-vela-di-maranello",
-      "image": "https://www.focus.it/images/2026/12/11/ferrari-hypersail-5_w630.jpg?imbypass=true",
-      "summary": "Ali sommerse, tecnologie derivate dalle supercar e sfida energetica. La sfida di Ferrari Hypersail per battere il record del giro del mondo oceanico senza scalo.",
-      "date": "2026-12-14T15:00:00.0000000Z"
-    },
-    {
       "id": "focus:e38f95bc6067",
       "sourceId": "focus",
       "source": "Focus",
@@ -222,6 +222,18 @@
       "url": "https://www.focus.it/comportamento/psicologia/telefonare-vivavoce-pubblico-imbarazzo",
       "image": "https://www.focus.it/images/2026/12/14/vivavoce-imbarazzo-treno_w630.jpg?imbypass=true",
       "summary": "Le telefonate in vivavoce ci costringono ad ascoltare i fatti privati degli sconosciuti. Ecco perché ci irritano e ci fanno vergognare al posto degli altri, secondo la psicologia.",
+      "date": "2026-12-14T15:00:00.0000000Z"
+    },
+    {
+      "id": "focus:4f430ff14b11",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Ferrari Hypersail: come vola una barca sull’oceano",
+      "url": "https://www.focus.it/tecnologia/innovazione/dentro-ferrari-hypersail-come-vola-sull-oceano-la-prima-barca-a-vela-di-maranello",
+      "image": "https://www.focus.it/images/2026/12/11/ferrari-hypersail-5_w630.jpg?imbypass=true",
+      "summary": "Ali sommerse, tecnologie derivate dalle supercar e sfida energetica. La sfida di Ferrari Hypersail per battere il record del giro del mondo oceanico senza scalo.",
       "date": "2026-12-14T15:00:00.0000000Z"
     },
     {
@@ -296,18 +308,6 @@
       "image": "https://www.focus.it/images/2026/11/18/coppia-compra-lavastoviglie_w630.jpg?imbypass=true",
       "summary": "Uno studio su 1,2 milioni di acquisti in 47 Paesi mostra che l’84% delle scelte d’acquisto ricade sui nostri marchi preferiti. Quali sono le implicazioni per chi fa marketing?",
       "date": "2026-12-14T08:00:00.0000000Z"
-    },
-    {
-      "id": "focus:b7d460ba7f94",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Paolo Oliva | Quando la medicina prende forma",
-      "url": "https://www.focus.it/talks/quando-la-medicina-prende-forma",
-      "image": "https://www.focus.it/images/2026/12/10/cover-quando-la-medicina-prende-forma_w630.jpg?imbypass=true",
-      "summary": "A Focus Live 2026 Paolo Oliva ha illustrato il viaggio dalla stampa 3D alla medicina personalizzata, tra dispositivi su misura, modelli anatomici per la chirurgia e bioprinting dei tessuti.",
-      "date": "2026-12-14T07:00:00.0000000Z"
     },
     {
       "id": "geopop:CDfJBJ6-Zls",
