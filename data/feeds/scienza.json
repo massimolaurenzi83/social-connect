@@ -1,7 +1,56 @@
 {
   "category": "scienza",
-  "updated": "2026-12-15T08:27:35.3914278Z",
+  "updated": "2026-12-16T03:53:36.4468469Z",
   "items": [
+    {
+      "id": "geopop:Lf5KHku7fQ8",
+      "sourceId": "geopop",
+      "source": "Geopop",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "La storia geologica della Sicilia (spoiler, è fatta di 3 pezzi diversi)",
+      "url": "https://www.youtube.com/watch?v=Lf5KHku7fQ8",
+      "image": "https://i.ytimg.com/vi/Lf5KHku7fQ8/hqdefault.jpg",
+      "summary": "",
+      "videoId": "Lf5KHku7fQ8",
+      "date": "2026-12-15T17:30:10.0000000Z"
+    },
+    {
+      "id": "media-inaf:656e39ceb385",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Su Didymos, l’ombra di Dimorphos",
+      "url": "https://www.media.inaf.it/2026/12/15/didymos-ombra-dimorphos/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/afc-par-sc-afc1-1-067753288-1.d9d33371-150x150.webp",
+      "summary": "Hera continua a seguire da vicino il sistema Didymos–Dimorphos dopo l’impatto di Dart, offrendo sia un confronto diretto tra le dimensioni dei due asteroidi sia la sequenza dell’ombra proiettata dal satellite sul corp...",
+      "date": "2026-12-15T15:35:43.0000000Z"
+    },
+    {
+      "id": "media-inaf:41bd3a3f49d4",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "All’origine di eruzioni quasi periodiche in banda X",
+      "url": "https://www.media.inaf.it/2026/12/15/burst-x-emri/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Star_Disk_Collision-150x150.png",
+      "summary": "Studiando eruzioni quasi periodiche di raggi X dal centro delle galassie, un team di ricercatori della University of Nevada, Las Vegas, ha simulato uno scenario in grado di spiegarne l’origine: una stella che spiraleg...",
+      "date": "2026-12-15T15:21:05.0000000Z"
+    },
+    {
+      "id": "focus:767f31b5a886",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "L'ansia cresce anche nel cuore?",
+      "url": "https://www.focus.it/scienza/salute/non-solo-cervello-l-ansia-potrebbe-essere-influenzata-dal-cuore",
+      "image": "https://www.focus.it/images/2026/12/11/ansia-nel-petto_w630.jpg?imbypass=true",
+      "summary": "Il modo in cui il cuore percepisce la propria attività e la comunica al sistema nervoso potrebbe avere un ruolo nelle sensazioni di ansia.",
+      "date": "2026-12-15T07:00:00.0000000Z"
+    },
     {
       "id": "geopop:BQjIBRt4EEs",
       "sourceId": "geopop",
@@ -187,18 +236,6 @@
       "date": "2026-12-14T04:00:00.0000000Z"
     },
     {
-      "id": "focus:9eb276569f5d",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Quiz scienziati",
-      "url": "https://www.focus.it//quiz-scienziati",
-      "image": "/style/images/image-default-card.png?imbypass=true",
-      "summary": "",
-      "date": "2026-12-13T19:00:00.0000000Z"
-    },
-    {
       "id": "focus:bd8fb19e6a7f",
       "sourceId": "focus",
       "source": "Focus",
@@ -211,13 +248,13 @@
       "date": "2026-12-13T19:00:00.0000000Z"
     },
     {
-      "id": "focus:249116612771",
+      "id": "focus:9eb276569f5d",
       "sourceId": "focus",
       "source": "Focus",
       "platform": "rss",
       "category": "scienza",
-      "title": "Quiz cinema",
-      "url": "https://www.focus.it//quiz-cinema",
+      "title": "Quiz scienziati",
+      "url": "https://www.focus.it//quiz-scienziati",
       "image": "/style/images/image-default-card.png?imbypass=true",
       "summary": "",
       "date": "2026-12-13T19:00:00.0000000Z"
@@ -358,18 +395,6 @@
       "date": "2026-12-09T17:30:31.0000000Z"
     },
     {
-      "id": "media-inaf:3b28df46879e",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Resti di supernova nascosti nel piano galattico",
-      "url": "https://www.media.inaf.it/2026/12/09/resti-supernova-piano-galattico/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Loru-cut-150x150.jpg",
-      "summary": "Un team guidato da ricercatrici e ricercatori dell’Istituto nazionale di astrofisica ha usato i dati radio di Askap e Mwa – entrambi precursori del radiotelescopio Ska – per ridefinire la forma di un resto di supernov...",
-      "date": "2026-12-09T10:09:19.0000000Z"
-    },
-    {
       "id": "geopop:QI9qYPwZ7Gk",
       "sourceId": "geopop",
       "source": "Geopop",
@@ -381,18 +406,6 @@
       "summary": "",
       "videoId": "QI9qYPwZ7Gk",
       "date": "2026-12-09T06:00:23.0000000Z"
-    },
-    {
-      "id": "media-inaf:5774848687a9",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Le sette meraviglie di Roman",
-      "url": "https://www.media.inaf.it/2026/12/08/prime-immagini-roman-telescope/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/roman-first-7-150x150.jpg",
-      "summary": "Le prime foto rese pubbliche dal telescopio spaziale Nancy Grace Roman della Nasa, presentate ieri a San Francisco, mettono in evidenza la rapidità con cui è in grado di acquisire immagini a grande campo e ad alta ris...",
-      "date": "2026-12-08T13:23:44.0000000Z"
     },
     {
       "id": "geopop:23lQQeNM_00",
@@ -458,19 +471,6 @@
       "summary": "",
       "videoId": "Bsw-4HPfWCk",
       "date": "2026-12-04T06:00:05.0000000Z"
-    },
-    {
-      "id": "geopop:ZJ9UWskX7U8",
-      "sourceId": "geopop",
-      "source": "Geopop",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "In Italia 1 giovane su 5 non trova lavoro, ma esistono opportunità che pochi conoscono.",
-      "url": "https://www.youtube.com/watch?v=ZJ9UWskX7U8",
-      "image": "https://i.ytimg.com/vi/ZJ9UWskX7U8/hqdefault.jpg",
-      "summary": "",
-      "videoId": "ZJ9UWskX7U8",
-      "date": "2026-12-03T12:00:14.0000000Z"
     },
     {
       "id": "curiuss:_WLy1_nVAds",

@@ -1,7 +1,19 @@
 {
   "category": "spazio",
-  "updated": "2026-12-15T08:27:35.4168158Z",
+  "updated": "2026-12-16T03:53:36.4483389Z",
   "items": [
+    {
+      "id": "astronautinews:731f904e12a4",
+      "sourceId": "astronautinews",
+      "source": "AstronautiNEWS",
+      "platform": "rss",
+      "category": "spazio",
+      "title": "Missione terminata per Mars Odyssey dopo un quarto di secolo",
+      "url": "https://www.astronautinews.it/2026/12/missione-terminata-per-mars-odyssey-dopo-un-quarto-di-secolo/",
+      "image": "https://www.astronautinews.it/wp-content/uploads/2026/12/NASA-Mars-Odyssey-01-scaled.jpg",
+      "summary": "In seguito alla perdita di ogni possibilità di controllo dell'assetto della sonda, lunedì 7 dicembre scorso gli ingegneri del NASA Jet Propulsion Laboratory (JPL) in California, hanno inviato verso la veterana delle s...",
+      "date": "2026-12-15T11:30:00.0000000Z"
+    },
     {
       "id": "astronautinews:37006ea518c0",
       "sourceId": "astronautinews",
@@ -133,18 +145,6 @@
       "image": "https://www.astronautinews.it/wp-content/uploads/2026/11/ASI-ETNA-rover-2026-02.jpeg",
       "summary": "Lo scorso 30 ottobre l'Agenzia Spaziale Italiana (ASI) ha annunciato che il dimostratore di rover lunare ETNA (Exploration Technology for Navigation & Autonomy) ha superato con successo la final review . Si tratta di ...",
       "date": "2026-11-06T11:30:00.0000000Z"
-    },
-    {
-      "id": "astronautinews:a0536597de09",
-      "sourceId": "astronautinews",
-      "source": "AstronautiNEWS",
-      "platform": "rss",
-      "category": "spazio",
-      "title": "CRISTAL dispiega le sue ali",
-      "url": "https://www.astronautinews.it/2026/11/cristal-dispiega-le-sue-ali/",
-      "image": "https://www.astronautinews.it/wp-content/uploads/2026/10/CRISTAL_pillars.jpg",
-      "summary": "Il satellite dell'Agenzia spaziale europea (ESA) per il monitoraggio dei ghiacci CRISTAL-A (Copernicus Polar Ice and Snow Topography Altimeter), verrà prossimamente sottoposto a un'impegnativa fase di test. Il collaud...",
-      "date": "2026-11-01T17:00:00.0000000Z"
     }
   ]
 }
