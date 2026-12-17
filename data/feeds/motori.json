@@ -1,6 +1,6 @@
 {
   "category": "motori",
-  "updated": "2026-12-16T22:36:11.6850044Z",
+  "updated": "2026-12-17T02:48:08.3995298Z",
   "items": [
     {
       "id": "vaielettrico:012f0b26dc04",
@@ -147,6 +147,18 @@
       "date": "2026-12-16T16:00:00.0000000Z"
     },
     {
+      "id": "insideevs:b05d8e375fa8",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Dopo gli iPhone le auto elettriche in Europa, Foxconn pronta per il grande salto",
+      "url": "https://insideevs.it/news/819077/electromobility-poland-foxconn-joint-venture-auto-elettriche-europa/",
+      "image": "https://cdn.motor1.com/images/mgl/JO3V24/s3/foxtron-model-c-auf-dem-hhtd22.jpg",
+      "summary": "Nuovo polo di produzione e sviluppo per la mobilità elettrica in Polonia, con investimenti condivisi tra ElectroMobility Poland e Foxconn",
+      "date": "2026-12-16T15:54:49.0000000Z"
+    },
+    {
       "id": "hdmotori:48d389487ebb",
       "sourceId": "hdmotori",
       "source": "HDmotori",
@@ -181,6 +193,18 @@
       "image": null,
       "summary": "Veicoli equipaggiati per il Livello 4 circolano già in diverse città cinesi grazie al modello G-ASD da 100 miliardi di parametri. The post Verso la guida autonoma L4: Geely avvia i test su strada pubblica in Cina appe...",
       "date": "2026-12-16T15:00:45.0000000Z"
+    },
+    {
+      "id": "insideevs:d2fc0039f689",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "I camion senza conducente iniziano a portare i mobili Ikea",
+      "url": "https://insideevs.it/news/819053/kodiak-ikea-camion-autonomi-texas/",
+      "image": "https://cdn.motor1.com/images/mgl/OoZxMB/s3/i-camion-senza-conducente-iniziano-a-portare-i-mobili-ikea.jpg",
+      "summary": "Negli USA il camion viaggia ogni notte senza conducente: a vigilare resta un centro di controllo da remoto",
+      "date": "2026-12-16T15:00:00.0000000Z"
     },
     {
       "id": "motor1:d8cff5d465e8",
@@ -243,6 +267,18 @@
       "date": "2026-12-16T14:00:42.0000000Z"
     },
     {
+      "id": "insideevs:9bbfdadf2c77",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "L'anti-Tata elettrica costa 6.500 euro e punta sui taxi",
+      "url": "https://insideevs.it/news/818954/eneg-mobility-suv-elettrico-taxi/",
+      "image": "https://cdn.motor1.com/images/mgl/9mWJ4p/s3/l-anti-tata-elettrica-costa-6.500-euro-e-punta-sui-taxi.jpg",
+      "summary": "eNeg Mobility vuole entrare nel mercato indiano con un SUV compatto e una fabbrica da 30.000 veicoli l'anno",
+      "date": "2026-12-16T14:00:00.0000000Z"
+    },
+    {
       "id": "motor1:0d332f3b293c",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -279,6 +315,18 @@
       "date": "2026-12-16T12:08:58.0000000Z"
     },
     {
+      "id": "insideevs:fcf980be5454",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "L'Europa è ancora succube dell'Asia: il 94% delle auto elettriche ha batterie fatte in Cina o Corea",
+      "url": "https://insideevs.it/news/819025/europa-dipendenza-asia-batterie-corea-cina/",
+      "image": "https://cdn.motor1.com/images/mgl/W8GAgq/s3/il-centro-bmw-dove-nascono-le-batterie-gen6.jpg",
+      "summary": "Uno studio del Fraunhofer ISI evidenzia la dipendenza UE dai produttori asiatici di batterie. E le nuove norme potrebbero incidere poco",
+      "date": "2026-12-16T12:00:00.0000000Z"
+    },
+    {
       "id": "motor1:89215e1bc8e7",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -313,6 +361,30 @@
       "image": "https://cdn.motor1.com/images/mgl/9mWJev/s3/gamma-pneumatici-invernali-dunlop-2026-2027.jpg",
       "summary": "Dunlop struttura la gamma 2026 tra linee Winter dedicate e All Season 2, con misure dalle utilitarie ai SUV e veicoli commerciali",
       "date": "2026-12-16T11:35:34.0000000Z"
+    },
+    {
+      "id": "insideevs:6e0aa100394b",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Emissioni auto, l’Europa frena sul 100% elettrico ma l’Italia resta fanalino di coda",
+      "url": "https://insideevs.it/news/819043/emissioni-auto-ue-elettrico-2035/",
+      "image": "https://cdn.motor1.com/images/mgl/XBbnq6/s3/emissioni-auto-l-europa-frena-sul-100-elettrico-ma-l-italia-resta-fanalino-di-coda.jpg",
+      "summary": "Per Motus-E il voto non cambia la direzione, ma l'Italia resta sotto l'8% di quote di mercato elettrico",
+      "date": "2026-12-16T11:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:2f621f2ecaa2",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Hyundai elettriche, oltre 20.000 nuove ricariche veloci grazie ai Tesla Supercharger",
+      "url": "https://insideevs.it/news/819035/hyundai-charge-myhyundai-tesla-supercharger/",
+      "image": "https://cdn.motor1.com/images/mgl/XBbn66/s3/ricarica-charge-myhyundai-nei-tesla-supercharger.jpg",
+      "summary": "Charge myHyundai integra oltre 20.000 Supercharger aperti a tutti i marchi in 26 Paesi, con più di 287.000 punti rapidi DC totali",
+      "date": "2026-12-16T10:30:00.0000000Z"
     },
     {
       "id": "motor1:746c17d21ec4",
@@ -375,6 +447,18 @@
       "date": "2026-12-16T07:04:08.0000000Z"
     },
     {
+      "id": "insideevs:bc35502accc5",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Peugeot e-208, tutti i prezzi e gli allestimenti",
+      "url": "https://insideevs.it/news/816313/peugeot-208-elettrica-prezzi-allestimenti/",
+      "image": "https://cdn.motor1.com/images/mgl/Oo20nX/s3/peugeot-e-208-gt-2024-in-agueda-gelb-das-exterieur.jpg",
+      "summary": "Dalla Style Plus alla GTi da 281 CV, la compatta elettrica francese cambia gamma e propone dotazioni sempre più ricche",
+      "date": "2026-12-16T06:00:00.0000000Z"
+    },
+    {
       "id": "insideevs:3ef471778e67",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -411,18 +495,6 @@
       "date": "2026-12-15T12:00:00.0000000Z"
     },
     {
-      "id": "insideevs:8aacbb08582b",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Un ingegnere Tesla rivela un nuovo modo per aumentare l'autonomia invernale",
-      "url": "https://insideevs.it/news/818833/tesla-precondizionamento-manuale-estende-autonomia/",
-      "image": "https://cdn.motor1.com/images/mgl/ko4BoP/s3/2025-tesla-model-3-performance-euro-spec.jpg",
-      "summary": "Durante i test in Alaska, uno degli ingegneri Tesla ha scoperto un beneficio inaspettato di una funzione introdotta poche settimane fa",
-      "date": "2026-12-15T10:00:00.0000000Z"
-    },
-    {
       "id": "motor1:fdcf7420d7e6",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -432,6 +504,18 @@
       "url": "https://it.motor1.com/reviews/818708/toyota-hilux-bev-2026-prova/",
       "image": "https://cdn.motor1.com/images/mgl/6ZO3AE/s3/toyota-hilux-bev.jpg",
       "summary": "Il pick-up giapponese su guida con un comfort mai visto a pezzo di pesanti compromessi su carico utile, autonomia e, soprauttto, prezzo",
+      "date": "2026-12-15T10:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:8aacbb08582b",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Un ingegnere Tesla rivela un nuovo modo per aumentare l'autonomia invernale",
+      "url": "https://insideevs.it/news/818833/tesla-precondizionamento-manuale-estende-autonomia/",
+      "image": "https://cdn.motor1.com/images/mgl/ko4BoP/s3/2025-tesla-model-3-performance-euro-spec.jpg",
+      "summary": "Durante i test in Alaska, uno degli ingegneri Tesla ha scoperto un beneficio inaspettato di una funzione introdotta poche settimane fa",
       "date": "2026-12-15T10:00:00.0000000Z"
     },
     {
@@ -445,90 +529,6 @@
       "image": "https://cdn.motor1.com/images/mgl/nA8Kxl/s3/inti-solar-car.jpg",
       "summary": "La Inti Neighborhood Solar Car è in vendita negli USA a poco meno di 20.000 dollari",
       "date": "2026-12-15T08:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:b4fc1ec9abb5",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Robotaxi, tre modi diversi di immaginare il taxi del futuro. Chi avrà ragione?",
-      "url": "https://insideevs.it/news/818712/come-dovrebbe-essere-un-robotaxi/",
-      "image": "https://cdn.motor1.com/images/mgl/JO6MQn/s3/rivian-s-r2-d2-autonomous-car-for-uber.jpg",
-      "summary": "Da Waymo a Tesla, passando per Rivian e Zoox, il settore sperimenta tre strade diverse per portare i taxi senza conducente su strada",
-      "date": "2026-12-15T06:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:7030cf5cdbe6",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Tesla FSD, il video europeo mostra come reagisce agli imprevisti",
-      "url": "https://insideevs.it/news/818725/tesla-fsd-evita-auto-video/",
-      "image": "https://cdn.motor1.com/images/mgl/pb8A3V/s3/tesla-fsd-fog.jpg",
-      "summary": "Il filmato pubblicato su X raccoglie diverse situazioni affrontate dal sistema, mentre si avvicina il voto sull'autorizzazione europea",
-      "date": "2026-12-14T16:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:aef08bc1b32e",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Batterie EV, perché gli algoritmi sbagliano le previsioni",
-      "url": "https://insideevs.it/news/818723/batterie-auto-elettriche-salute-previsioni/",
-      "image": "https://cdn.motor1.com/images/mgl/8A0KK2/s3/batterie-ev-perche-gli-algoritmi-sbagliano-le-previsioni.jpg",
-      "summary": "I dati di laboratorio non bastano per stimare la salute degli accumulatori su strada. Ecco le nuove tecniche allo studio",
-      "date": "2026-12-14T15:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:c4ba7fc845f3",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Uber punta su Rivian, in arrivo un robotaxi da 1,25 miliardi",
-      "url": "https://insideevs.it/news/818711/rivian-point-to-point-d2/",
-      "image": "https://cdn.motor1.com/images/mgl/3WBkeR/s3/uber-punta-su-rivian-in-arrivo-un-robotaxi-da-1-25-miliardi.jpg",
-      "summary": "L'accordo può portare nelle casse della Casa americana fino a 1,25 miliardi di dollari entro il 2031. Il debutto è previsto nel 2028",
-      "date": "2026-12-14T13:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:1b82f5b598f7",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Un gatto è riuscito a bloccare un Tesla Cybercab. Video",
-      "url": "https://insideevs.it/news/818716/tesla-cybercab-gatto-miami/",
-      "image": "https://cdn.motor1.com/images/mgl/xqOJJk/s3/un-gatto-e-riuscito-a-bloccare-un-tesla-cybercab.-video.jpg",
-      "summary": "Un curioso video girato a Miami mostra i limiti dell'auto senza conducente. Musk risponde e promette miglioramenti ai robotaxi",
-      "date": "2026-12-14T11:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:b726dc42fc9e",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Camion elettrico Windrose E700, 332.749 km in 272 giorni su una sola rotta",
-      "url": "https://insideevs.it/news/818678/windrose-e700-record-percorrenza/",
-      "image": "https://cdn.motor1.com/images/mgl/g42BjP/s3/camion-elettrico-windrose-e700-332-749-km-in-272-giorni-su-una-sola-rotta.jpg",
-      "summary": "Il mezzo di Kerry Logistics percorre 1.223 km a viaggio, taglia i consumi di gasolio e riduce sensibilmente le emissioni",
-      "date": "2026-12-14T10:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:fe212d4d562d",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Auto elettriche in Cina, il sorpasso su benzina, diesel e ibride dura ormai da un anno",
-      "url": "https://insideevs.it/news/818670/cina-auto-elettriche-mercato-2026/",
-      "image": "https://cdn.motor1.com/images/mgl/NG64E2/s3/li-i6.jpg",
-      "summary": "In dodici mesi le BEV toccano il 41% del mercato cinese, con vendite stabili nonostante il dimezzamento della tassa d’acquisto",
-      "date": "2026-12-14T08:00:00.0000000Z"
     }
   ]
 }
