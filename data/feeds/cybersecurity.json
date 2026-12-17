@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-17T15:43:10.0384953Z",
+  "updated": "2026-12-17T20:01:39.6228562Z",
   "items": [
+    {
+      "id": "cybersecurity360:78c3d89ed5c3",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Gemini Titanium e la corsa all’IA per la cyber security: le big tech a confronto",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/gemini-titanium-e-la-corsa-allia-per-la-cyber-security-le-big-tech-a-confronto/",
+      "image": null,
+      "summary": "Prestazioni, costi e strategie dei nuovi modelli specializzati nella sicurezza: il debutto della società di Mountain View accelera la sfida tra Google, Microsoft, OpenAI e Anthropic e ridisegna l’economia dei servizi ...",
+      "date": "2026-12-17T16:48:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6747df3cf628",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "GhostBroker e DarkSwordBroker: la truffa crypto prende di mira gli smartphone",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/ghostbroker-e-darkswordbroker-la-truffa-crypto-prende-di-mira-gli-smartphone/",
+      "image": null,
+      "summary": "Eset scopre GhostBroker e DarkSwordBroker, due malware diffusi da una falsa piattaforma di trading. Il primo sfrutta due falle Android con 133 profili di exploit; il secondo mira ai dati di oltre 150 app per wallet su...",
+      "date": "2026-12-17T15:57:50.0000000Z"
+    },
     {
       "id": "cybersecurity360:b8e5c6aee5c1",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "BCG stima che la migrazione alla crittografia post-quantum possa costare il 2,5–5% di un anno di spesa IT, da distribuire su più esercizi. Le scoperte assistite dall’AI aumentano la pressione sui tempi. Ecco da quali ...",
       "date": "2026-12-16T14:32:05.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:4b7a6c19b17e",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "LLM in locale: come installare, personalizzare e mettere in sicurezza i modelli AI",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/llm-in-locale-come-installare-personalizzare-e-mettere-in-sicurezza-i-modelli-ai/",
-      "image": null,
-      "summary": "Eseguire un LLM in locale consente di ridurre l'esposizione dei dati aziendali e la dipendenza dai servizi cloud. Una guida pratica all'implementazione dell'AI on-premise: dalla scelta dell'hardware al deployment con ...",
-      "date": "2026-12-16T13:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:0f302eef2d3b",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Sovranità digitale, come rafforzare il controllo su dati e infrastrutture",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/sovranita-digitale-come-rafforzare-il-controllo-su-dati-e-infrastrutture/",
-      "image": null,
-      "summary": "Cosa significa concretamente essere digitalmente sovrani? È sufficiente conservare i dati all'interno dei confini nazionali o europei, oppure occorre ripensare anche le architetture IT, i modelli di governance e le st...",
-      "date": "2026-12-16T11:37:55.0000000Z"
     }
   ]
 }
