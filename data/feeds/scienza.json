@@ -1,7 +1,56 @@
 {
   "category": "scienza",
-  "updated": "2026-12-17T08:57:36.5810643Z",
+  "updated": "2026-12-17T15:43:10.0157031Z",
   "items": [
+    {
+      "id": "geopop:lYPL-wT7yhc",
+      "sourceId": "geopop",
+      "source": "Geopop",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "Abbiamo fatto un po' di domande a.. Luca Parmitano!",
+      "url": "https://www.youtube.com/watch?v=lYPL-wT7yhc",
+      "image": "https://i.ytimg.com/vi/lYPL-wT7yhc/hqdefault.jpg",
+      "summary": "",
+      "videoId": "lYPL-wT7yhc",
+      "date": "2026-12-17T11:01:19.0000000Z"
+    },
+    {
+      "id": "focus:276e472cdc3a",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "AI toys: che cosa c'è da sapere",
+      "url": "https://www.focus.it/comportamento/psicologia/giocattoli-con-ia-per-bambini-che-cosa-e-meglio-sapere-prima-di-metterli-sotto-l-albero",
+      "image": "https://www.focus.it/images/2026/12/17/ai-toys_w630.jpg?imbypass=true",
+      "summary": "A Natale è boom degli AI toys, i giocattoli che dialogano e imparano dai bambini. Ma gli esperti avvertono: senza supervisione comportano dei rischi.",
+      "date": "2026-12-17T11:00:00.0000000Z"
+    },
+    {
+      "id": "focus:d38004e4b5e1",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "I piccioni seguono lo sguardo dei compagni",
+      "url": "https://www.focus.it/ambiente/animali/perche-i-piccioni-seguono-lo-sguardo-dei-compagni",
+      "image": "https://www.focus.it/images/2026/12/11/piccioni_w630.jpg?imbypass=true",
+      "summary": "Quando devono individuare un predatore, i piccioni guardano dove stanno guardando i loro compagni.",
+      "date": "2026-12-17T11:00:00.0000000Z"
+    },
+    {
+      "id": "focus:bb5ca5f5c2ef",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Mestruazioni: non sapevamo una cosa importante",
+      "url": "https://www.focus.it/scienza/salute/una-cosa-che-eravamo-certi-di-sapere-sulle-mestruazioni-e-sbagliata",
+      "image": "https://www.focus.it/images/2026/12/16/mestruazioni_w630.jpg?imbypass=true",
+      "summary": "L'utero inizia a rinnovare il suo rivestimento ancora prima di espellere tessuto con le mestruazioni. Il processo con cui lo fa era sconosciuto.",
+      "date": "2026-12-17T07:00:00.0000000Z"
+    },
     {
       "id": "media-inaf:56d68e7b1e32",
       "sourceId": "media-inaf",
@@ -261,18 +310,6 @@
       "date": "2026-12-14T14:46:13.0000000Z"
     },
     {
-      "id": "focus:678992330a49",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Quando sono nate le moderne razze di cani?",
-      "url": "https://www.focus.it/ambiente/animali/quando-sono-nate-le-moderne-razze-di-cani",
-      "image": "https://www.focus.it/images/2026/12/10/galgo_w630.jpg?imbypass=true",
-      "summary": "Un nuovo studio genetico dimostra che la diversificazione dei cani moderni cominciò già nel Medioevo.",
-      "date": "2026-12-14T14:00:00.0000000Z"
-    },
-    {
       "id": "barbascura:CTCn4B-1Leg",
       "sourceId": "barbascura",
       "source": "Barbascura X",
@@ -296,30 +333,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/img-150x150.jpg",
       "summary": "Uno studio guidato dall’Inaf risolve l’enigma della scarsità di azoto sulla Terra. Grazie ai dati di Alma e a un metodo osservativo inedito, il team ha misurato questo elusivo gas attorno a una giovane protostella sim...",
       "date": "2026-12-14T09:00:16.0000000Z"
-    },
-    {
-      "id": "focus:f1ef025df857",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Ultraprocessati? Ok, purché si mangi sano",
-      "url": "https://www.focus.it/scienza/salute/una-dieta-sana-e-base-vegetale-protegge-il-cuore-anche-se-include-cibi-ultraprocessati",
-      "image": "https://www.focus.it/images/2026/12/11/pane-integrale_w630.jpg?imbypass=true",
-      "summary": "Per prevenire malattie cardiache e diabete, la qualità complessiva della dieta conta di più rispetto alla presenza di cibi ultraprocessati.",
-      "date": "2026-12-14T09:00:00.0000000Z"
-    },
-    {
-      "id": "focus:2deaafab890b",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Marketing: quanto ci influenza?",
-      "url": "https://www.focus.it/comportamento/economia/marketing-quanto-ci-influenza",
-      "image": "https://www.focus.it/images/2026/11/18/coppia-compra-lavastoviglie_w630.jpg?imbypass=true",
-      "summary": "Uno studio su 1,2 milioni di acquisti in 47 Paesi mostra che l’84% delle scelte d’acquisto ricade sui nostri marchi preferiti. Quali sono le implicazioni per chi fa marketing?",
-      "date": "2026-12-14T08:00:00.0000000Z"
     },
     {
       "id": "geopop:CDfJBJ6-Zls",
@@ -458,19 +471,6 @@
       "summary": "",
       "videoId": "dwnXdtdZluI",
       "date": "2026-12-07T06:00:39.0000000Z"
-    },
-    {
-      "id": "geopop:UYoY0KrOtno",
-      "sourceId": "geopop",
-      "source": "Geopop",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "Secondo gli studenti dell’Univ. di Sheffield c’è una formula matematica per l’albero “perfetto”",
-      "url": "https://www.youtube.com/watch?v=UYoY0KrOtno",
-      "image": "https://i.ytimg.com/vi/UYoY0KrOtno/hqdefault.jpg",
-      "summary": "",
-      "videoId": "UYoY0KrOtno",
-      "date": "2026-12-05T06:00:03.0000000Z"
     },
     {
       "id": "curiuss:_WLy1_nVAds",
