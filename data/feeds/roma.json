@@ -1,6 +1,6 @@
 {
   "category": "roma",
-  "updated": "2026-12-17T02:48:08.3508607Z",
+  "updated": "2026-12-17T08:57:36.6176452Z",
   "items": [
     {
       "id": "romatoday:b3ef3f5a6159",
@@ -27,6 +27,18 @@
       "date": "2026-12-17T09:00:00.0000000Z"
     },
     {
+      "id": "romatoday:887cbe900d30",
+      "sourceId": "romatoday",
+      "source": "RomaToday",
+      "platform": "rss",
+      "category": "roma",
+      "title": "Festa dell'Architetto 2026: de Gioia è Architetto dell'anno, Schirò vince il Giovane Talento",
+      "url": "https://www.romatoday.it/attualita/festa-architetto-2026-de-gioia-schiro-premiati.html",
+      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/10397363961542/premio-architetto-italiano-2026.jpeg",
+      "summary": "La cerimonia si è svolta al Palazzo Lateranense. Menzioni a Elisa Gozzi per \"Casa-vivaio\" e a Matteo Scagnol per \"Cloverleaf\"",
+      "date": "2026-12-17T08:20:07.0000000Z"
+    },
+    {
       "id": "romatoday:1a9970929a8a",
       "sourceId": "romatoday",
       "source": "RomaToday",
@@ -37,6 +49,78 @@
       "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/55932462168035/copertina-bando-atac.jpg",
       "summary": "Selezione nuovi autisti aperta a chi ha patente B e un'età compresa tra i 23 e i 55 anni",
       "date": "2026-12-17T07:30:00.0000000Z"
+    },
+    {
+      "id": "romatoday:4256c487d9a8",
+      "sourceId": "romatoday",
+      "source": "RomaToday",
+      "platform": "rss",
+      "category": "roma",
+      "title": "Roma, due ragazzi sono morti in un incidente stradale a San Paolo",
+      "url": "https://www.romatoday.it/cronaca/incidente-stradale/morti-viale-ferdinando-bandelli.html",
+      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/1595145448000/incidente-viale-baldelli.jpg",
+      "summary": "La tragedia in viale Ferdinando Baldelli. Nel sinistro coinvolti un'auto e un furgone. Due i feriti. Sul posto vigili del fuoco, Ares 118 e polizia di Roma Capitale",
+      "date": "2026-12-17T07:00:02.0000000Z"
+    },
+    {
+      "id": "romatoday:7605e343eaa3",
+      "sourceId": "romatoday",
+      "source": "RomaToday",
+      "platform": "rss",
+      "category": "roma",
+      "title": "Alessandro Giannetti scomparso, la lettera dei genitori: \"Non smetteremo mai di cercare nostro figlio\"",
+      "url": "https://www.romatoday.it/cronaca/alessandro-giannetti-scomparso-lettera-genitori.html",
+      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/29927013574595/alessandro-giannetti-scomparso.jpg",
+      "summary": "Del 31enne non si hanno notizie dallo scorso 8 febbraio. La sua auto ritrovata nel fiume Aniene, ma del ragazzo nessuna traccia",
+      "date": "2026-12-17T06:23:36.0000000Z"
+    },
+    {
+      "id": "romatoday:7f52841b07e2",
+      "sourceId": "romatoday",
+      "source": "RomaToday",
+      "platform": "rss",
+      "category": "roma",
+      "title": "Riccardo Rocchi: chi era l'imprenditore morto in un incidente sulla via Salaria",
+      "url": "https://www.romatoday.it/cronaca/incidente-stradale/riccardo-rocchi-morto.html",
+      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/26347498801256/ok-riccardo-rocchi-foto-profilo-instagram.jpg",
+      "summary": "Il 27enne era titolare di una delle sedi della storica Enoteca Rocchi",
+      "date": "2026-12-17T05:33:11.0000000Z"
+    },
+    {
+      "id": "romatoday:3c793dbdb995",
+      "sourceId": "romatoday",
+      "source": "RomaToday",
+      "platform": "rss",
+      "category": "roma",
+      "title": "Al Quartiere Africano la cocaina da spacciare nascosta in una key box",
+      "url": "https://www.romatoday.it/cronaca/cocaina-key-box-quartiere-africano.html",
+      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/23184251338557/key-box-foto-ebay-2.jpg",
+      "summary": "La droga rinvenuta dai carabinieri impegnati in un servizio di controllo nell'area del II municipio",
+      "date": "2026-12-17T05:01:00.0000000Z"
+    },
+    {
+      "id": "romatoday:8a68ed30dc7b",
+      "sourceId": "romatoday",
+      "source": "RomaToday",
+      "platform": "rss",
+      "category": "roma",
+      "title": "Influenza, Rhinovirus e solitudine: perché i pronto soccorso di Roma rischiano di andare in tilt (e come si può evitarlo)",
+      "url": "https://www.romatoday.it/dossier/sanita/influenza-rhinovirus-roma-dati-pronto-soccorso.html",
+      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/21043753722783/pronto-soccorso-aumento-accessi-influenza-2.jpeg",
+      "summary": "La Regione ha varato un piano per ridurre la pressione su queste strutture, che rischia di farsi sentire soprattutto nel post-Natale. Ma per i medici resta l'emergenza personale. Intanto le infezioni respiratorie guad...",
+      "date": "2026-12-17T05:00:00.0000000Z"
+    },
+    {
+      "id": "romatoday:2e545a5d2b0c",
+      "sourceId": "romatoday",
+      "source": "RomaToday",
+      "platform": "rss",
+      "category": "roma",
+      "title": "Metro C, nuove tramvie, piazze. Chi sono gli ingegneri e gli architetti dietro le grandi opere di Roma",
+      "url": "https://www.romatoday.it/dossier/potere/studi-ingegneri-opere-lavori-roma.html",
+      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/64321321630785/studiarchitettura.jpg",
+      "summary": "Dal vallo ferroviario alle nuove fermate della metropolitana. Dalla riqualificazione con i fondi Pnrr al Rome Technopole. Ecco chi ha immaginato e sta realizzando la Capitale del futuro",
+      "date": "2026-12-17T04:14:00.0000000Z"
     },
     {
       "id": "romatoday:6fe8dc52df64",
@@ -61,90 +145,6 @@
       "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/23561898453808/un-negozio-di-souvenir-senza-insegna.jpg",
       "summary": "Il regolamento attuale non frena il proliferare delle attività a esclusivo uso e consumo turistico. L'amministrazione è tornata ad affrontare la questione, proponendo delle soluzioni",
       "date": "2026-12-16T20:47:00.0000000Z"
-    },
-    {
-      "id": "romatoday:bc1331e576a5",
-      "sourceId": "romatoday",
-      "source": "RomaToday",
-      "platform": "rss",
-      "category": "roma",
-      "title": "Umberto Eco, Primo Brown e Giuseppe Maras: nuove intitolazioni di strade e giardini a Roma. Tutti i nomi",
-      "url": "https://www.romatoday.it/politica/nuove-intitolazioni-strade-roma-a-chi.html",
-      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/1656203139797/un-viale-per-il-partigiano-giuseppe-maras.jpeg",
-      "summary": "Le proposte sono state approvate in commissione Toponomastica, l'assessore Smeriglio: \"Roma continua nell’opera di dedicare spazi alle persone che hanno lasciato una traccia nel nostro Paese, con scelte coraggiose e p...",
-      "date": "2026-12-16T20:45:00.0000000Z"
-    },
-    {
-      "id": "romatoday:36b5cfdb7b7f",
-      "sourceId": "romatoday",
-      "source": "RomaToday",
-      "platform": "rss",
-      "category": "roma",
-      "title": "Polisportiva Borghesiana (ginnastica ritmica), sette successi e tanti altri podi alla “Christmas Cup”",
-      "url": "https://www.romatoday.it/sport/altro/polisportiva-borghesiana-ginnastica-ritmica-sette-successi-e-tanti-altri-podi-alla-christmas-cup.html",
-      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/59781509192695/polisportiva-borghesiana-ginnastica-ritmica-sette-successi-e-tanti-altri-podi-alla-christmas-cup.jpg",
-      "summary": "Buona la prima per il settore ginnastica ritmica della Polisportiva Borghesiana",
-      "date": "2026-12-16T18:42:32.0000000Z"
-    },
-    {
-      "id": "romatoday:377e5cdfcc92",
-      "sourceId": "romatoday",
-      "source": "RomaToday",
-      "platform": "rss",
-      "category": "roma",
-      "title": "Ssd Consalvo calcio, Lelli presenta due nuovi soci: “Rinforziamo la società per proseguire il progetto”",
-      "url": "https://www.romatoday.it/sport/calcio/ssd-consalvo-calcio-lelli-presenta-due-nuovi-soci.html",
-      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/1773986706353/ssd-consalvo-calcio-lelli-presenta-due-nuovi-soci-rinforziamo-la-societa-per-proseguire-il-progetto.jpg",
-      "summary": "\"La presenza delle istituzioni è stata un modo per riconoscere il coraggio e l’impegno che abbiamo messo in campo per salvare una realtà storica di questo quartiere di Roma\"",
-      "date": "2026-12-16T18:40:53.0000000Z"
-    },
-    {
-      "id": "romatoday:1bbd4fce1432",
-      "sourceId": "romatoday",
-      "source": "RomaToday",
-      "platform": "rss",
-      "category": "roma",
-      "title": "\"Christmas for you\", gite e spettacoli teatrali (gratuiti) per anziani e bimbi delle case famiglia",
-      "url": "https://www.romatoday.it/attualita/anziani-natale-spettacolo-solitudine-funari-video.html",
-      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/31094272304058/xmas.jpg",
-      "summary": "L'iniziativa coinvolgerà oltre 3.000 persone tra anziani, bambini ospiti delle case-famiglia, nuclei monoparentali e famiglie accolte nel Sistema di Accoglienza e Integrazione (SAI), con attività sociali, culturali e ...",
-      "date": "2026-12-16T18:32:29.0000000Z"
-    },
-    {
-      "id": "romatoday:7f7b2ec5e433",
-      "sourceId": "romatoday",
-      "source": "RomaToday",
-      "platform": "rss",
-      "category": "roma",
-      "title": "Fleming, l'area pedonale di piazza Monteleone di Spoleto scatena la bagarre in consiglio: intervengono i vigili urbani",
-      "url": "https://www.romatoday.it/zone/romanord/fleming/scontro-consiglio-straordinario-piazza-monteleone-di-spoleto.html",
-      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/24165999221600/bagarre-consiglio-xv-municipio.jpg",
-      "summary": "Toni accesi durante il consiglio straordinario sul progetto di pedonalizzazione della piazza dove c'erano 16 banchi del mercato",
-      "date": "2026-12-16T18:19:00.0000000Z"
-    },
-    {
-      "id": "romatoday:3983b11a02b7",
-      "sourceId": "romatoday",
-      "source": "RomaToday",
-      "platform": "rss",
-      "category": "roma",
-      "title": "Stop al caldo negli asili nido di Marconi, Portuense e Magliana: condizionatori in tutte le strutture entro il 2027",
-      "url": "https://www.romatoday.it/zone/arvalia/marconi/condizionatori-asili-nido-scuole-infanzia-municipio-xi.html",
-      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/50655689712551/installazione-del-climatizzatore.jpg",
-      "summary": "In municipio XI sono partiti gli interventi per installare climatizzatori negli asili nido che ancora non ne disponevano. Lanzi: \"Al nostro arrivo, cinque anni fa, uno solo ne era dotato\"",
-      "date": "2026-12-16T17:36:12.0000000Z"
-    },
-    {
-      "id": "romatoday:0388c3bf8b9c",
-      "sourceId": "romatoday",
-      "source": "RomaToday",
-      "platform": "rss",
-      "category": "roma",
-      "title": "Attico in fiamme ai Parioli: donna scappa sul balcone, è grave. Il video",
-      "url": "https://www.romatoday.it/zone/parioli/parioli/incendio-parioli-via-archimede.html",
-      "image": "https://citynews-romatoday.stgy.ovh/~media/original-hi/36302955309562/sfiammata.jpg",
-      "summary": "L'intervento dei mezzi di soccorso in via Archimede. La cinquantenne trasportata d'urgenza in ospedale",
-      "date": "2026-12-16T17:31:32.0000000Z"
     },
     {
       "id": "roma-repubblica:cfc7e14763b5",
