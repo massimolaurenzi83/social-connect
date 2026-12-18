@@ -1,7 +1,55 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-18T15:29:28.8774962Z",
+  "updated": "2026-12-18T19:59:51.5116602Z",
   "items": [
+    {
+      "id": "cybersecurity360:a00b7392b28c",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Da N-Day a N-hour, le zero-day alla velocità dell’AI: come cambia la difesa delle infrastrutture critiche",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/da-n-day-a-n-hour-le-zero-day-alla-velocita-dellai/",
+      "image": null,
+      "summary": "La scoperta delle vulnerabilità si muove ormai alla velocità del software, mentre la risposta continua a muoversi alla velocità delle organizzazioni. Una patch Windows impiega 7 giorni per raggiungere il 90% dei siste...",
+      "date": "2026-12-18T16:36:48.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:8ff2fe200fd8",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Surfshark in offerta: VPN da 2,09 euro al mese con 3 mesi extra, promozione fino al 4 gennaio 2027",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/vpn-in-offerta-surfshark/",
+      "image": null,
+      "summary": "La promozione invernale propone la VPN a 2,09 euro al mese con il piano Starter da 24 mesi, addebito anticipato e tre mesi aggiuntivi. Inclusi dispositivi illimitati, blocco di annunci e protezione antimalware L'artic...",
+      "date": "2026-12-18T16:07:25.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:57091694b8d0",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Booking.com, incidente di sicurezza: a rischio dati identità e come proteggersi",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/booking-com-incidente-di-sicurezza-a-rischio-dati-identita-e-come-proteggersi/",
+      "image": null,
+      "summary": "Secondo il sito di viaggi, soggetti terzi non autorizzati potrebbero aver ottenuto l'accesso a informazioni personali sensibili inviati dagli utenti a Booking.com in fase di verifica dell'identità. Ecco la portata com...",
+      "date": "2026-12-18T15:29:35.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:0fe4513b3585",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Ctrl + Alt + Entra",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/ctrl-alt-entra/",
+      "image": null,
+      "summary": "Uno degli aspetti rilevanti ma tremendamente sottovalutato della sicurezza cyber è quello della dimensione fisica e dei rischi e presidi specifici che, ove non considerati, aprono la porta (letteralmente) ad incidenti...",
+      "date": "2026-12-18T15:00:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:acbca3d57224",
       "sourceId": "cybersecurity360",
@@ -73,54 +121,6 @@
       "image": null,
       "summary": "Microsoft conferma lo sfruttamento di IIS2Bleed, la falla di Windows HTTP.sys che può esporre le chiavi ASP.NET e, in alcune configurazioni, consentire l'esecuzione di codice da remoto. Per le aziende non basta applic...",
       "date": "2026-12-17T14:49:48.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:4686168c314d",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Automazione con l’AI e un nuovo worm: NemesIIS non si ferma",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/automazione-con-lai-e-un-nuovo-worm-nemesiis-non-si-ferma/",
-      "image": null,
-      "summary": "Gli attacchi che sfruttano la vulnerabilità di Microsoft IIS e ASP.NET proseguono ininterrottamente e il loro impatto dimostra tutti i problemi a livello di security con l’intelligenza artificiale L'articolo Automazio...",
-      "date": "2026-12-17T11:51:25.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:ac15a8d1eec8",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Phishing, perché i filtri non vedono gli attacchi dai canali fidati",
-      "url": "https://www.cybersecurity360.it/outlook/phishing-perche-i-filtri-non-vedono-gli-attacchi-dai-canali-fidati/",
-      "image": null,
-      "summary": "Siti legittimi, fornitori noti, falsi colloqui di lavoro: il phishing più insidioso viaggia su canali che i controlli considerano sicuri, come mostra l’ultimo avviso dell’FBI. Per le aziende la difesa si sposta sull’i...",
-      "date": "2026-12-17T10:19:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:6bf06f29ddbe",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Infrastrutture critiche e sicurezza nazionale: quando una vulnerabilità fisica diventa vettore d’attacco",
-      "url": "https://www.cybersecurity360.it/cybersecurity-nazionale/infrastrutture-critiche-e-sicurezza-nazionale-quando-una-vulnerabilita-fisica-diventa-vettore-dattacco/",
-      "image": null,
-      "summary": "I data center per l'intelligenza artificiale corrono il rischio cyber-fisico e sono sul banco imputati per la sicurezza energetica di Stati e cittadini. Ecco cosa succede quando il cloud ha un cavo di alimentazione, c...",
-      "date": "2026-12-17T08:07:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:c6f1d2c2af2a",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "TotalVPN sconto 80%, abbonamento annuale a 19 euro con TotalAV e Total Adblock inclusi",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/totalvpn-sconto-80-offerta-19-euro/",
-      "image": null,
-      "summary": "TotalVPN propone una promozione con l'80% di sconto sul piano annuale: 19 euro per 12 mesi, pari a 1,59 euro al mese. Inclusi senza costi aggiuntivi anche TotalAV e Total Adblock. Il rinnovo automatico passa a 99 euro...",
-      "date": "2026-12-17T07:14:00.0000000Z"
     }
   ]
 }

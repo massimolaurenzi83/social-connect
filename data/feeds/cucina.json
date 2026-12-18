@@ -1,7 +1,19 @@
 {
   "category": "cucina",
-  "updated": "2026-12-18T15:29:28.8305421Z",
+  "updated": "2026-12-18T19:59:51.5201888Z",
   "items": [
+    {
+      "id": "giallozafferano:a1b9c8001c57",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Tartufi di Natale",
+      "url": "https://ricette.giallozafferano.it/Tartufi-di-Natale.html",
+      "image": "https://www.giallozafferano.it/images/369-36995/Tartufi-di-Natale_1200x800.jpg",
+      "summary": "I tartufi di Natale sono piccoli dolcetti colorati, da servire nel periodo delle feste, a fine pasto o per una merenda golosa. Sotto la copertura di ganache al cioccolato bianco si nasconde un morbido cuore di pan di ...",
+      "date": "2026-12-18T15:01:00.0000000Z"
+    },
     {
       "id": "dissapore:d0037a0497a6",
       "sourceId": "dissapore",
@@ -13,6 +25,18 @@
       "image": null,
       "summary": "La stagione 2027 sarà l'ultima che vedrà Chiara Pavan e Francesco Brutto alla guida gastronomica del Venissa, , ristorante una stella Michelin sull'isola di Mazzorbo L'articolo Chiara Pavan e Francesco Brutto annuncia...",
       "date": "2026-12-18T14:19:53.0000000Z"
+    },
+    {
+      "id": "giallozafferano:bf8fb8e468bd",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Orata al cartoccio con patate, olive e scorza di limone",
+      "url": "https://ricette.giallozafferano.it/Orata-al-cartoccio-con-patate-olive-e-scorza-di-limone.html",
+      "image": "https://www.giallozafferano.it/images/370-37003/Orata-al-cartoccio-con-patate-olive-e-scorza-di-limone_1200x800.jpg",
+      "summary": "L’ orata al cartoccio con patate, olive e scorza di limone è un secondo piatto di pesce che riunisce in un’unica preparazione il secondo e il contorno. La cottura al cartoccio permette di trattenere l’umidità e gli ar...",
+      "date": "2026-12-18T13:46:00.0000000Z"
     },
     {
       "id": "dissapore:17bddbd13429",
@@ -265,30 +289,6 @@
       "image": "https://www.giallozafferano.it/images/369-36975/Torta-rustica-di-Natale_1200x800.jpg",
       "summary": "La torta rustica di Natale è una torta salata di pasta sfoglia con ricotta e salmone affumicato, impreziosita da un bordo intrecciato e da un albero di Natale intagliato sulla superficie. Un antipasto di Natale facile...",
       "date": "2026-12-14T15:22:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:504ed86f474f",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Palline di formaggio e salmone affumicato",
-      "url": "https://ricette.giallozafferano.it/Palline-di-formaggio-e-salmone-affumicato.html",
-      "image": "https://www.giallozafferano.it/images/369-36977/Palline-di-formaggio-e-salmone-affumicato_1200x800.jpg",
-      "summary": "Piccole come un cioccolatino, ma con un cuore salato e tre diverse coperture croccanti: le palline di formaggio e salmone affumicato sono un antipasto senza cottura ideale per arricchire il menu di Natale o il buffet ...",
-      "date": "2026-12-14T14:46:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:5af7883789d3",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Stelline di pancarrè con mousse di prosciutto",
-      "url": "https://ricette.giallozafferano.it/Stelline-di-pancarre-con-mousse-di-prosciutto.html",
-      "image": "https://www.giallozafferano.it/images/369-36976/Stelline-di-pancarre-con-mousse-di-prosciutto_1200x800.jpg",
-      "summary": "Bastano poche fette di pane in cassetta per realizzare un antipasto di Natale elegante e facile da preparare: le stelline di pancarrè con mousse di prosciutto cotto. Piccole tartine dorate e croccanti, sormontate da u...",
-      "date": "2026-12-14T14:34:00.0000000Z"
     }
   ]
 }
