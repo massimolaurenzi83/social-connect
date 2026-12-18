@@ -1,7 +1,43 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-18T08:51:31.0352861Z",
+  "updated": "2026-12-18T15:29:28.8774962Z",
   "items": [
+    {
+      "id": "cybersecurity360:acbca3d57224",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber Resilience Act: gli orientamenti UE e la sicurezza verificabile dei prodotti",
+      "url": "https://www.cybersecurity360.it/legal/cyber-resilience-act-gli-orientamenti-ue-e-la-sicurezza-verificabile-dei-prodotti/",
+      "image": null,
+      "summary": "Gli orientamenti UE sul Cyber Resilience Act chiariscono perimetro, cloud, open source, modifiche sostanziali, assistenza e notifiche. Con i primi standard e le FAQ sulla conformità, le imprese devono preparare prove ...",
+      "date": "2026-12-18T14:38:25.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:12bda0b0c350",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "NIS2, il timoniere e il generale: che cosa significa governare la sicurezza",
+      "url": "https://www.cybersecurity360.it/legal/nis2-il-timoniere-e-il-generale-che-cosa-significa-governare-la-sicurezza/",
+      "image": null,
+      "summary": "Governance, metodo e responsabilità: dall’arte militare alle norme tecniche, dalla direttiva al consiglio di amministrazione. Ecco un percorso che, attraverso le parole, aiuta a mettere a fuoco ciò che oggi si richied...",
+      "date": "2026-12-18T09:17:26.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:7e6013690379",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Assunzioni nella sicurezza informatica: come valutare i CISO",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/assunzioni-nella-sicurezza-informatica-come-valutare-i-ciso/",
+      "image": null,
+      "summary": "I vecchi criteri di selezione e gestione delle risorse stanno esponendo le imprese a gravi incidenti cyber: dalla scelta della leadership alla razionalizzazione degli strumenti fino al controllo sull’intelligenza arti...",
+      "date": "2026-12-18T08:39:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:78c3d89ed5c3",
       "sourceId": "cybersecurity360",
@@ -85,42 +121,6 @@
       "image": null,
       "summary": "TotalVPN propone una promozione con l'80% di sconto sul piano annuale: 19 euro per 12 mesi, pari a 1,59 euro al mese. Inclusi senza costi aggiuntivi anche TotalAV e Total Adblock. Il rinnovo automatico passa a 99 euro...",
       "date": "2026-12-17T07:14:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:96478c4c7470",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber security e AI: perché la responsabilità resta il vero nodo aziendale",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/cyber-security-e-ai-perche-la-responsabilita-resta-il-vero-nodo-aziendale/",
-      "image": null,
-      "summary": "L’adozione rapida dell’intelligenza artificiale e la crescente complessità delle minacce informatiche espongono le aziende a un vuoto decisionale: senza definire chi risponde delle scelte operative, gli strumenti tecn...",
-      "date": "2026-12-16T15:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:45ec41c1189b",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "L’AI accelera i cyber attacchi, il debito tecnico non può più aspettare: il caso Allstate",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/lai-accelera-i-cyber-attacchi-il-debito-tecnico-non-puo-piu-aspettare-il-caso-allstate/",
-      "image": null,
-      "summary": "Per anni è stato possibile rinviare la modernizzazione dei sistemi informatici, contando sui limiti operativi degli attaccanti. L'AI mette in discussione questo equilibrio. Il caso Allstate apre una riflessione su chi...",
-      "date": "2026-12-16T15:10:35.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:c09fe442472e",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Crittografia post-quantum, l’AI anticipa le scelte di budget",
-      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantum-lai-anticipa-le-scelte-di-budget/",
-      "image": null,
-      "summary": "BCG stima che la migrazione alla crittografia post-quantum possa costare il 2,5–5% di un anno di spesa IT, da distribuire su più esercizi. Le scoperte assistite dall’AI aumentano la pressione sui tempi. Ecco da quali ...",
-      "date": "2026-12-16T14:32:05.0000000Z"
     }
   ]
 }

@@ -1,7 +1,43 @@
 {
   "category": "cucina",
-  "updated": "2026-12-18T08:51:31.1261875Z",
+  "updated": "2026-12-18T15:29:28.8305421Z",
   "items": [
+    {
+      "id": "dissapore:d0037a0497a6",
+      "sourceId": "dissapore",
+      "source": "Dissapore",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Chiara Pavan e Francesco Brutto annunciano l’addio a Venissa",
+      "url": "https://www.dissapore.com/notizie/chiara-pavan-e-francesco-brutto-annunciano-laddio-a-venissa/",
+      "image": null,
+      "summary": "La stagione 2027 sarà l'ultima che vedrà Chiara Pavan e Francesco Brutto alla guida gastronomica del Venissa, , ristorante una stella Michelin sull'isola di Mazzorbo L'articolo Chiara Pavan e Francesco Brutto annuncia...",
+      "date": "2026-12-18T14:19:53.0000000Z"
+    },
+    {
+      "id": "dissapore:17bddbd13429",
+      "sourceId": "dissapore",
+      "source": "Dissapore",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "I supermercati italiani sono ancora molto provinciali",
+      "url": "https://www.dissapore.com/spesa/i-supermercati-italiani-sono-ancora-molto-provinciali/",
+      "image": null,
+      "summary": "Trovare prodotti semplici - e molto comuni nel resto della GDO europea - può essere in Italia anche molto difficile: ci siamo chiesti come mai. L'articolo I supermercati italiani sono ancora molto provinciali proviene...",
+      "date": "2026-12-18T12:25:56.0000000Z"
+    },
+    {
+      "id": "giallozafferano:cd6cc4ed97cb",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Lasagna bianca con gamberi",
+      "url": "https://ricette.giallozafferano.it/Lasagna-bianca-con-gamberi.html",
+      "image": "https://www.giallozafferano.it/images/369-36978/Lasagna-bianca-con-gamberi_1200x800.jpg",
+      "summary": "Se cercate un'alternativa di mare alla classica lasagna al ragù, la lasagna bianca con gamberi è il primo piatto perfetto per sorprendere i vostri ospiti! Tra gli strati di sfoglia fresca all'uovo si alternano una mor...",
+      "date": "2026-12-18T09:34:00.0000000Z"
+    },
     {
       "id": "dissapore:c25bd93bdf9d",
       "sourceId": "dissapore",
@@ -219,18 +255,6 @@
       "date": "2026-12-15T09:52:28.0000000Z"
     },
     {
-      "id": "dissapore:681b3bab73cc",
-      "sourceId": "dissapore",
-      "source": "Dissapore",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Gli allevamenti intensivi cominciano a fare i conti con la politica",
-      "url": "https://www.dissapore.com/alimentazione/gli-allevamenti-intensivi-cominciano-a-fare-i-conti-con-la-politica/",
-      "image": null,
-      "summary": "Dalla Toscana agli Stati Uniti, passando per Milano, Genova e l'Unione Europea: in poche settimane si sono moltiplicate le iniziative politiche per arginare gli allevamenti intensivi e ripensare il modello zootecnico....",
-      "date": "2026-12-14T15:51:05.0000000Z"
-    },
-    {
       "id": "giallozafferano:317265b72db1",
       "sourceId": "giallozafferano",
       "source": "GialloZafferano",
@@ -265,30 +289,6 @@
       "image": "https://www.giallozafferano.it/images/369-36976/Stelline-di-pancarre-con-mousse-di-prosciutto_1200x800.jpg",
       "summary": "Bastano poche fette di pane in cassetta per realizzare un antipasto di Natale elegante e facile da preparare: le stelline di pancarrè con mousse di prosciutto cotto. Piccole tartine dorate e croccanti, sormontate da u...",
       "date": "2026-12-14T14:34:00.0000000Z"
-    },
-    {
-      "id": "dissapore:e87d0aa5011d",
-      "sourceId": "dissapore",
-      "source": "Dissapore",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Il Natale al ristorante racconta meglio di qualsiasi statistica la crisi del ceto medio",
-      "url": "https://www.dissapore.com/notizie/il-natale-al-ristorante-racconta-meglio-di-qualsiasi-statistica-la-crisi-del-ceto-medio/",
-      "image": null,
-      "summary": "I ristoranti di lusso hanno già il tutto esaurito per le feste, mentre i locali di fascia media aspettano telefonate che non arrivano. Più che una questione di gusti, è la fotografia di un'economia che sta abbandonand...",
-      "date": "2026-12-14T14:20:34.0000000Z"
-    },
-    {
-      "id": "giallozafferano:b90d3163d96b",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Crepes all'acqua",
-      "url": "https://ricette.giallozafferano.it/Crepes-all-acqua.html",
-      "image": "https://www.giallozafferano.it/images/369-36948/Crepes-all-acqua_1200x800.jpg",
-      "summary": "Le crepes all'acqua sono la soluzione perfetta per una colazione leggera e genuina, senza rinunciare al gusto. A differenza delle classiche crespelle , sono preparate senza uova, latte e burro , con l’utilizzo di fari...",
-      "date": "2026-12-14T09:31:00.0000000Z"
     }
   ]
 }

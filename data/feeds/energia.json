@@ -1,7 +1,55 @@
 {
   "category": "energia",
-  "updated": "2026-12-18T08:51:31.1005026Z",
+  "updated": "2026-12-18T15:29:28.8967618Z",
   "items": [
+    {
+      "id": "qualenergia:27e4cf3ae6dc",
+      "sourceId": "qualenergia",
+      "source": "QualEnergia",
+      "platform": "rss",
+      "category": "energia",
+      "title": "Mini Report di QualEnergia.it – Aree idonee e rinnovabili in Sardegna: la storia infinita",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/mini-report-qualenergia-it-aree-idonee-rinnovabili-sardegna-storia-infinita/",
+      "image": null,
+      "summary": "La nuova pubblicazione della collana dei “Mini Report di QualEnergia.it” è dedicata al difficile sviluppo delle rinnovabili in Sardegna. Un caso che racchiude in sé tutte le contraddizioni italiane della transizione e...",
+      "date": "2026-12-18T14:45:53.0000000Z"
+    },
+    {
+      "id": "qualenergia:d17efaf18d4c",
+      "sourceId": "qualenergia",
+      "source": "QualEnergia",
+      "platform": "rss",
+      "category": "energia",
+      "title": "Idroelettrico, ecco il correttivo alla Manovra: restano i CfD obbligatori",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/idroelettrico-ecco-correttivo-manovra-restano-cfd-obbligatori/",
+      "image": null,
+      "summary": "Scende dal 50-80% al 15-25% la quota di energia idroelettrica che i produttori con concessioni ancora in vigore dovranno contrattualizzare con il Gse. Per questi operatori la durata dei contratti per differenza (CfD) ...",
+      "date": "2026-12-18T11:15:59.0000000Z"
+    },
+    {
+      "id": "qualenergia:e04b13730c61",
+      "sourceId": "qualenergia",
+      "source": "QualEnergia",
+      "platform": "rss",
+      "category": "energia",
+      "title": "Mase: norme, mappe e banche dati per la geotermia",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/mase-norme-mappe-banche-dati-geotermia/",
+      "image": null,
+      "summary": "Il ministero dell’Ambiente e della Sicurezza energetica detta la linea in tema di geotermia. Intervenendo il 16 dicembre in X commissione della Camera, il sottosegretario Claudio Barbaro ha spiegato che il Mase intend...",
+      "date": "2026-12-18T11:00:21.0000000Z"
+    },
+    {
+      "id": "qualenergia:53e9e51f0b58",
+      "sourceId": "qualenergia",
+      "source": "QualEnergia",
+      "platform": "rss",
+      "category": "energia",
+      "title": "Efficienza energetica: chi cerca gli sprechi, li trova",
+      "url": "https://www.qualenergia.it/articoli/efficienza-energetica-chi-cerca-gli-sprechi-li-trova/",
+      "image": null,
+      "summary": "In uno stabilimento siderurgico un impianto di trattamento acque da 4.600 m³/h, a 9 bar, restava in funzione anche a impianto fermo. Lo ha scoperto l’energy manager delle Acciaierie Bertoli Safau spegnendo le utenze a...",
+      "date": "2026-12-18T10:30:49.0000000Z"
+    },
     {
       "id": "qualenergia:4177d7e5afee",
       "sourceId": "qualenergia",
@@ -12,139 +60,91 @@
       "url": "https://www.qualenergia.it/articoli/crisi-hormuz-spinge-consumi-mondiali-carbone-nuovo-record/",
       "image": null,
       "summary": "La crisi dello Stretto di Hormuz spinge i consumi mondiali di carbone a un nuovo record storico: 8,9 miliardi di tonnellate nel 2026 (+0,7% sul 2025), con circa 80 milioni di tonnellate di domanda aggiuntiva rispetto ...",
-      "date": "2026-12-18T07:25:15.0000000Z"
+      "date": "2026-12-18T09:30:15.0000000Z"
     },
     {
-      "id": "qualenergia:502ade800934",
+      "id": "qualenergia:33677a5bf260",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
       "platform": "rss",
       "category": "energia",
-      "title": "Coal 2026- Analysis and forecast to 2031",
-      "url": "https://www.qualenergia.it/pro/documenti/coal-2026-analysis-and-forecast-to-2031/",
+      "title": "Autoconsumo fotovoltaico in azienda: il contributo del sistema di accumulo EcoFlow",
+      "url": "https://www.qualenergia.it/articoli/autoconsumo-fotovoltaico-azienda-contributo-sistema-accumulo-ecoflow/",
       "image": null,
-      "summary": "I consumi mondiali di carbone raggiungono il record di 8,9 miliardi di tonnellate nel 2026 (+0,7% annuo), con 80 milioni di tonnellate di domanda aggiuntiva legate alla crisi di Hormuz. Nell’Ue la generazione elettric...",
-      "date": "2026-12-18T06:00:35.0000000Z"
+      "summary": "L’obiettivo era coprire una quota maggiore dei consumi elettrici aziendali con l’energia autoprodotta e ridurre i costi in bolletta. È con questa intenzione che EGP srl, installatore EcoFlow, ha realizzato un impianto...",
+      "date": "2026-12-18T09:15:03.0000000Z"
     },
     {
-      "id": "qualenergia:c806b8589e7b",
+      "id": "qualenergia:f115ea7ea7a2",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
       "platform": "rss",
       "category": "energia",
-      "title": "INFODATA ENERGIA",
-      "url": "https://www.qualenergia.it/pro/documenti/quota-rinnovabili-4-9-21-31-pun-5-9-21-e-mwh-11309-petrolio-wti-b-6929-co2-3-9-21-e-ton-6133/",
+      "title": "Appalti Ue, il fotovoltaico chiede tempi stretti, le reti contratti lunghi",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/appalti-ue-fotovoltaico-chiede-tempi-stretti-reti-contratti-lunghi/",
       "image": null,
-      "summary": "SOMMARIO Rinnovabili elettriche: dati giornalieri, settimanali, mensili Prezzo unico nazionale (PUN) ed esteri Prezzi petrolio e gas Prezzi CO2 e certificati bianchi Potenza rinnovabile elettrica Mercato fotovoltaico ...",
-      "date": "2026-12-18T05:15:00.0000000Z"
+      "summary": "Un anno al massimo per i produttori europei di fotovoltaico, almeno quattro per i gestori delle reti di trasmissione: sono i tempi che le rispettive associazioni di settore chiedono per il passaggio dall’entrata in vi...",
+      "date": "2026-12-18T09:00:37.0000000Z"
     },
     {
-      "id": "qualenergia:28c24aba79dc",
+      "id": "qualenergia:5fb06724e781",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
       "platform": "rss",
       "category": "energia",
-      "title": "BANDI E APPALTI",
-      "url": "https://www.qualenergia.it/pro/documenti/archivio-bandi/",
+      "title": "Rinnovabili, no ai divieti paesaggistici generalizzati",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/rinnovabili-no-divieti-paesaggistici-generalizzati/",
       "image": null,
-      "summary": "Sommario BANDI E APPALTI DEL GIORNO I nuovi bandi e finanziamenti locali, regionali e nazionali e gare d’appalto per fornitura di beni e servizi su energia, edilizia, rinnovabili, efficienza energetica, mobilità soste...",
-      "date": "2026-12-18T05:00:00.0000000Z"
+      "summary": "La tutela del paesaggio non può tradursi in un divieto preventivo e indistinto di realizzare impianti a fonti rinnovabili. L’amministrazione deve individuare con precisione i valori paesaggistici da proteggere e valut...",
+      "date": "2026-12-18T08:30:20.0000000Z"
     },
     {
-      "id": "qualenergia:f62408a60c6f",
+      "id": "qualenergia:f0e5068a02ac",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
       "platform": "rss",
       "category": "energia",
-      "title": "Il decimo atto di concessione della facility Cacer",
-      "url": "https://www.qualenergia.it/pro/articoli-pro/decimo-atto-concessione-facility-cacer/",
+      "title": "In Piemonte agevolazioni per l’efficienza energetica nelle imprese",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/piemonte-agevolazioni-efficienza-energetica-imprese/",
       "image": null,
-      "summary": "È arrivato oggi, 17 dicembre, il decimo atto di concessione per i contributi in conto capitale della “facility” Pnrr riguardante le comunità energetiche e l’autoconsumo (disponibile in basso). La pubblicazione era sta...",
-      "date": "2026-12-17T14:30:26.0000000Z"
+      "summary": "Apre oggi, 18 dicembre 2026, il bando della Regione Piemonte che sostiene il miglioramento dell’efficienza energetica delle imprese. Il bando (allegato in fondo) mette in dotazione 5.100.000 euro, finanziati dall’azio...",
+      "date": "2026-12-18T07:55:05.0000000Z"
     },
     {
-      "id": "qualenergia:67ada5c5e6f9",
+      "id": "qualenergia:50d40d648ab7",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
       "platform": "rss",
       "category": "energia",
-      "title": "Ets 2, definite le tariffe a carico degli operatori",
-      "url": "https://www.qualenergia.it/pro/articoli-pro/ets-2-definite-tariffe-carico-operatori/",
+      "title": "Bandi e appalti del giorno (3)",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/bandi-e-appalti-del-giorno/",
       "image": null,
-      "summary": "È stato pubblicato nella Gazzetta Ufficiale n. 292 del 16 dicembre il decreto del ministero dell’Ambiente e della sicurezza energetica del 21 ottobre 2026, adottato di concerto con il ministero dell’Economia e delle f...",
-      "date": "2026-12-17T13:45:17.0000000Z"
+      "summary": "Per gli abbonati a QualEnergia.it PRO ogni giorno bandi e finanziamenti locali, regionali, nazionali ed europei e gare d’appalto per la fornitura di beni e servizi su energia, rinnovabili, edilizia, efficienza energet...",
+      "date": "2026-12-18T07:30:17.0000000Z"
     },
     {
-      "id": "qualenergia:bbad3b400b0f",
+      "id": "qualenergia:ed359064492d",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
       "platform": "rss",
       "category": "energia",
-      "title": "Market design e Case Green, ancora contestazioni all’Italia",
-      "url": "https://www.qualenergia.it/articoli/market-design-case-green-ancora-contestazioni-italia/",
+      "title": "LA FORMAZIONE ENERGETICA IN ITALIA",
+      "url": "https://www.qualenergia.it/pro/documenti/formazione-energetica-in-italia/",
       "image": null,
-      "summary": "L’Italia non ha ancora completato il recepimento nell’ordinamento nazionale di due importanti direttive europee nel settore energetico: la 2024/1711 sul market design elettrico e la 2024/1275, cosiddetta “Case Green”....",
-      "date": "2026-12-17T13:00:13.0000000Z"
+      "summary": "Corsi universitari, master, ITS Academy, stage, seminari di formazione a vari livelli su tematiche energetiche, fonti rinnovabili, efficienza energetica e mobilità elettrica. Destinatari: studenti diplomati, universit...",
+      "date": "2026-12-18T06:15:30.0000000Z"
     },
     {
-      "id": "qualenergia:1faf371c343b",
+      "id": "qualenergia:c89522382949",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
       "platform": "rss",
       "category": "energia",
-      "title": "Lavorare nelle comunità energetiche: nuove competenze, figure professionali e formazione",
-      "url": "https://www.qualenergia.it/articoli/lavorare-comunita-energetiche-nuove-competenze-figure-professionali-formazione/",
+      "title": "Corsi di formazione sull’energia (scaduti)",
+      "url": "https://www.qualenergia.it/pro/documenti/corsi-formazione-energia-scaduti/",
       "image": null,
-      "summary": "Le Comunità Energetiche Rinnovabili (CER) richiedono varie competenze come la progettazione degli impianti, la gestione economica e giuridica, la capacità di coinvolgimento dei cittadini e il coordinamento dei diversi...",
-      "date": "2026-12-17T11:15:30.0000000Z"
-    },
-    {
-      "id": "qualenergia:08bb793159ae",
-      "sourceId": "qualenergia",
-      "source": "QualEnergia",
-      "platform": "rss",
-      "category": "energia",
-      "title": "Aumentano i buchi di tensione. Quali rischi per il fotovoltaico?",
-      "url": "https://www.qualenergia.it/pro/articoli-pro/aumentano-buchi-tensione-quali-rischi-fotovoltaico/",
-      "image": null,
-      "summary": "Sulle reti italiane di media tensione (MT) i buchi di tensione severi originati nella stessa rete MT sono aumentati in media del 43% per utente fra il 2022 e il 2025 I dati pubblicati il 15 dicembre da Arera evidenzia...",
-      "date": "2026-12-17T10:45:13.0000000Z"
-    },
-    {
-      "id": "qualenergia:f9620552bfff",
-      "sourceId": "qualenergia",
-      "source": "QualEnergia",
-      "platform": "rss",
-      "category": "energia",
-      "title": "Fotovoltaico e accumuli, dove e come investe Sonnedix in Italia",
-      "url": "https://www.qualenergia.it/articoli/fotovoltaico-accumuli-dove-come-investe-sonnedix-italia/",
-      "image": null,
-      "summary": "Sonnedix ha scelto di non partecipare alla seconda asta del Macse perché si aspettava rendimenti troppo bassi. Per la vendita dell’elettricità prodotta dai grandi impianti fotovoltaici, la società preferisce il FER X ...",
-      "date": "2026-12-17T10:00:08.0000000Z"
-    },
-    {
-      "id": "qualenergia:01b94131e747",
-      "sourceId": "qualenergia",
-      "source": "QualEnergia",
-      "platform": "rss",
-      "category": "energia",
-      "title": "Le energie rinnovabili nel Circular economy Act",
-      "url": "https://www.qualenergia.it/articoli/energie-rinnovabili-circular-economy-act/",
-      "image": null,
-      "summary": "La Commissione europea ha adottato il 15 dicembre un pacchetto di proposte ribattezzato “Circular economy Act” che coinvolge anche aspetti riguardanti eolico, fotovoltaico, biogas e biometano. L’insieme di tutti gli a...",
-      "date": "2026-12-17T09:45:33.0000000Z"
-    },
-    {
-      "id": "qualenergia:f5891a4a08d7",
-      "sourceId": "qualenergia",
-      "source": "QualEnergia",
-      "platform": "rss",
-      "category": "energia",
-      "title": "Dl Bollette bis: primo sì del Senato, ma per il tope si aspetta Bruxelles",
-      "url": "https://www.qualenergia.it/pro/articoli-pro/dl-bollette-bis-primo-si-senato-tope-aspetta-bruxelles/",
-      "image": null,
-      "summary": "Primo sì del Senato al DL Bollette bis, il decreto-legge 207/2026 che modifica le misure di febbraio sui prezzi dell’energia. L’Aula ha approvato senza modifiche il disegno di legge per la conversione del Dl uscito da...",
-      "date": "2026-12-17T09:15:31.0000000Z"
+      "summary": "Gli avvisi che abbiamo pubblicato hanno chiuso le iscrizioni: corsi universitari, master, ITS Academy, stage e seminari di formazione, a diversi livelli, dedicati a energia, fonti rinnovabili, efficienza energetica e ...",
+      "date": "2026-12-18T06:00:51.0000000Z"
     }
   ]
 }
