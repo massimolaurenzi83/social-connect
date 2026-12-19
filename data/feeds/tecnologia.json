@@ -1,7 +1,19 @@
 {
   "category": "tecnologia",
-  "updated": "2026-12-19T18:48:42.8846727Z",
+  "updated": "2026-12-19T21:46:32.4551918Z",
   "items": [
+    {
+      "id": "tomshw:532c2af3e325",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Portatile con schermo nero all'avvio? Ecco cosa controllare",
+      "url": "https://www.tomshw.it/hardware/schermo-portatile-nero-avvio-video-post",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129661/cover.png",
+      "summary": "Se all’accensione del portatile la ventola gira ma lo schermo resta nero e il logo del produttore non compare, prova ad avviare il notebook senza periferiche. Se il problema persiste, collegalo dirett...",
+      "date": "2026-12-19T19:00:00.0000000Z"
+    },
     {
       "id": "tomshw:0efec5bf5931",
       "sourceId": "tomshw",
@@ -99,18 +111,6 @@
       "date": "2026-12-19T15:17:00.0000000Z"
     },
     {
-      "id": "tomshw:7adcffd5f9f3",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Il robot Dreame aspira e lava i pavimenti: è scontato di 200€",
-      "url": "https://www.tomshw.it/offerte/il-robot-dreame-aspira-e-lava-i-pavimenti-e-scontato-di-200eur",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/129928/B0H1JC29D3.webp",
-      "summary": "Dreame Matrix10 Pro è un robot aspirapolvere e lavapavimenti che cambia automaticamente i panni tra una stanza e l'altra, per separare la pulizia di cucina, bagno e soggiorno. Su Amazon costa 799,00€...",
-      "date": "2026-12-19T15:00:00.0000000Z"
-    },
-    {
       "id": "tomshw:5dc30e3efdf8",
       "sourceId": "tomshw",
       "source": "Tom's Hardware",
@@ -120,6 +120,18 @@
       "url": "https://www.tomshw.it/hardware/giudice-usa-nega-lo-stop-alle-richieste-di-dati-sui-critici-dellice",
       "image": "https://cdn.tomshw.it/storage/media/2026/12/130733/giudice-usa-nega-lo-stop-alle-richieste-di-dati-sui-critici-dell-ice.png",
       "summary": "Il giudice federale James Boasberg ha negato il blocco d’urgenza delle richieste di dati inviate dal governo statunitense ai social nell’ambito di un’indagine su presunte minacce di violenza contro l’...",
+      "date": "2026-12-19T15:00:00.0000000Z"
+    },
+    {
+      "id": "tomshw:7adcffd5f9f3",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Il robot Dreame aspira e lava i pavimenti: è scontato di 200€",
+      "url": "https://www.tomshw.it/offerte/il-robot-dreame-aspira-e-lava-i-pavimenti-e-scontato-di-200eur",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/129928/B0H1JC29D3.webp",
+      "summary": "Dreame Matrix10 Pro è un robot aspirapolvere e lavapavimenti che cambia automaticamente i panni tra una stanza e l'altra, per separare la pulizia di cucina, bagno e soggiorno. Su Amazon costa 799,00€...",
       "date": "2026-12-19T15:00:00.0000000Z"
     },
     {
@@ -157,18 +169,6 @@
       "image": "https://cdn.tomshw.it/storage/media/2026/12/130618/approfondimenti-weekend-cover-2486117.png",
       "summary": "Il ribasso delle memorie server non basta a far scendere il prezzo della memoria RAM DDR5 per PC: riguarda prodotti, compratori e forniture diversi. Sul mercato spot gli operatori scambiano merce per...",
       "date": "2026-12-19T14:20:00.0000000Z"
-    },
-    {
-      "id": "tomshw:cbc7abca3a1f",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "eufy Cam C35 al -50%: 49,99€ per sorvegliare casa senza fili",
-      "url": "https://www.tomshw.it/altro/eufy-cam-c35-al-50-4999eur-per-sorvegliare-casa-senza-fili",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/130746/tomshw-offer-2488586.png",
-      "summary": "Al -50%, eufy Cam C35 costa 49,99€ su Amazon invece di 99,99€, con 50€ di risparmio per sorvegliare casa dentro e fuori. Montaggio magnetico, funzionamento senza fili e visione notturna a colori la re...",
-      "date": "2026-12-19T14:18:00.0000000Z"
     },
     {
       "id": "hdblog:78fd8405605f",
@@ -327,13 +327,13 @@
       "date": "2026-12-19T09:00:21.0000000Z"
     },
     {
-      "id": "dday:ae2db3775198",
+      "id": "dday:1e36b95c81b5",
       "sourceId": "dday",
       "source": "DDay.it",
       "platform": "rss",
       "category": "tecnologia",
-      "title": "Quanto ne sai sui TV Mini LED? Le sfide di TCL per sapere cosa stai comprando",
-      "url": "https://www.dday.it/redazione/59864/quanto-ne-sai-sui-tv-mini-led-le-sfide-di-tcl-per-sapere-cosa-stai-comprando",
+      "title": "Samsung Secrets: Music Studio arreda il salotto con audio immersivo e zero cavi in vista",
+      "url": "https://www.dday.it/redazione/59905/samsung-secrets-music-studio-arreda-il-salotto-con-audio-immersivo-e-zero-cavi-in-vista",
       "image": null,
       "summary": "",
       "date": "2026-12-19T01:03:06.0000000Z"
@@ -351,13 +351,13 @@
       "date": "2026-12-19T01:03:06.0000000Z"
     },
     {
-      "id": "dday:1e36b95c81b5",
+      "id": "dday:ae2db3775198",
       "sourceId": "dday",
       "source": "DDay.it",
       "platform": "rss",
       "category": "tecnologia",
-      "title": "Samsung Secrets: Music Studio arreda il salotto con audio immersivo e zero cavi in vista",
-      "url": "https://www.dday.it/redazione/59905/samsung-secrets-music-studio-arreda-il-salotto-con-audio-immersivo-e-zero-cavi-in-vista",
+      "title": "Quanto ne sai sui TV Mini LED? Le sfide di TCL per sapere cosa stai comprando",
+      "url": "https://www.dday.it/redazione/59864/quanto-ne-sai-sui-tv-mini-led-le-sfide-di-tcl-per-sapere-cosa-stai-comprando",
       "image": null,
       "summary": "",
       "date": "2026-12-19T01:03:06.0000000Z"
