@@ -1,7 +1,43 @@
 {
   "category": "motori",
-  "updated": "2026-12-21T01:49:30.7672838Z",
+  "updated": "2026-12-21T07:58:37.1044238Z",
   "items": [
+    {
+      "id": "motor1:0b0e20847fab",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Le Maserati speciali che celebrano la Birdcage",
+      "url": "https://it.motor1.com/news/819502/maserati-gt2-livrea-birdcage/",
+      "image": "https://cdn.motor1.com/images/mgl/bgOvyw/s3/maserati-gt2-and-gt2-stradale-with-birdcage-livery.jpg",
+      "summary": "Le livree speciali celebrano la Tipo 61 e completano una trilogia Maserati che segna il centenario del marchio.",
+      "date": "2026-12-21T07:17:25.0000000Z"
+    },
+    {
+      "id": "vaielettrico:65ddc890555c",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Porto di Ravenna, 2 milioni per la nuova imbarcazione elettrica",
+      "url": "https://www.vaielettrico.it/porto-di-ravenna-2-milioni-per-la-nuova-imbarcazione-elettrica/",
+      "image": null,
+      "summary": "A Ravenna, dopo Venezia, Trieste e Livorno, arriva una nuova barca elettrica: Ravenna Futura. Finanziata con la misura… L'articolo Porto di Ravenna, 2 milioni per la nuova imbarcazione elettrica proviene da Vaielettri...",
+      "date": "2026-12-21T06:44:55.0000000Z"
+    },
+    {
+      "id": "motor1:2b8fdde1de0f",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Jaecoo 7 vs Nissan Qashqai, due modi di essere SUV ibrido",
+      "url": "https://it.motor1.com/news/816359/jaecoo-7-vs-nissan-qashqai-2026/",
+      "image": "https://cdn.motor1.com/images/mgl/vx7vvQ/s3/jaecoo-7-vs-nissan-qashqai-2026.jpg",
+      "summary": "La Jaecoo è anche plug-in, la Nissan punta sull’e-POWER: mettiamo a confronto spazio, tecnologia e motori",
+      "date": "2026-12-21T06:00:00.0000000Z"
+    },
     {
       "id": "hdmotori:a88e27358436",
       "sourceId": "hdmotori",
@@ -327,18 +363,6 @@
       "date": "2026-12-18T16:30:00.0000000Z"
     },
     {
-      "id": "motor1:b09e486549ab",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Audi Q7, bagagliaio, spazio e interni: quanto ci sta davvero? [Video]",
-      "url": "https://it.motor1.com/features/819349/audi-q7-2027-dimensioni-bagagliaio-spazio/",
-      "image": "https://cdn.motor1.com/images/mgl/lE4vgl/s3/audi-q7-2027-bagagliaio-interni.jpg",
-      "summary": "Lunga 5,06 metri, la nuova Audi Q7 dichiara un bagagliaio da 670 litri. Ma cosa ci sta davvero dentro?",
-      "date": "2026-12-18T16:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:e261a8bdf892",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -351,28 +375,16 @@
       "date": "2026-12-18T16:00:00.0000000Z"
     },
     {
-      "id": "motor1:d1e3d867c77f",
+      "id": "motor1:b09e486549ab",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
       "platform": "rss",
       "category": "motori",
-      "title": "Bollo auto e passaggio di proprietà, chi paga davvero alla scadenza",
-      "url": "https://it.motor1.com/news/819391/bollo-auto-passaggio-proprieta/",
-      "image": "https://cdn.motor1.com/images/mgl/8A0y8B/s3/bollo-auto-e-passaggio-di-proprieta-chi-paga-davvero-alla-scadenza.jpg",
-      "summary": "Chi paga il bollo lo decide la data di trascrizione al PRA, non quella della firma",
-      "date": "2026-12-18T15:30:00.0000000Z"
-    },
-    {
-      "id": "motor1:61ec774d36bf",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Così Volvo e Geely salvano lo stabilimento di Ghent",
-      "url": "https://it.motor1.com/news/819409/volvo-cars-ghent-polo-multimarchio-modelli/",
-      "image": "https://cdn.motor1.com/images/mgl/pb8ZLJ/s3/volvo-ex30-fabbrica-ghent.jpg",
-      "summary": "La joint venture con Geely porterà nuovi modelli nello stabilimento di Ghent entro il 2027, con produzione Volvo in conto terzi",
-      "date": "2026-12-18T15:30:00.0000000Z"
+      "title": "Audi Q7, bagagliaio, spazio e interni: quanto ci sta davvero? [Video]",
+      "url": "https://it.motor1.com/features/819349/audi-q7-2027-dimensioni-bagagliaio-spazio/",
+      "image": "https://cdn.motor1.com/images/mgl/lE4vgl/s3/audi-q7-2027-bagagliaio-interni.jpg",
+      "summary": "Lunga 5,06 metri, la nuova Audi Q7 dichiara un bagagliaio da 670 litri. Ma cosa ci sta davvero dentro?",
+      "date": "2026-12-18T16:00:00.0000000Z"
     },
     {
       "id": "vaielettrico:daf2eeb77d63",
@@ -469,18 +481,6 @@
       "image": "https://cdn.motor1.com/images/mgl/E6X7nv/s3/auto-elettriche-ecco-i-materiali-che-proteggono-le-batterie.jpg",
       "summary": "Mica, aerogel e schiume isolanti: il settore punta su nuove soluzioni per contenere il calore e prevenire gli incendi",
       "date": "2026-12-18T06:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:6d4c83f16415",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Colonnine negli spazi pubblici? Agcom: “Vietato monopolio di un operatore”",
-      "url": "https://www.vaielettrico.it/colonnine-negli-spazi-pubblici-agcom-vietato-monopolio-di-un-operatore/",
-      "image": null,
-      "summary": "Vietato vietare a prescindere. Questa la sentenza dell’Autorità Garante della Concorrenza e del Mercato che ha invitato il… L'articolo Colonnine negli spazi pubblici? Agcom: “Vietato monopolio di un operatore” provien...",
-      "date": "2026-12-17T20:44:24.0000000Z"
     },
     {
       "id": "insideevs:6068577d6303",

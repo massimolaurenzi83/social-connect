@@ -1,7 +1,31 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-21T01:49:30.7755075Z",
+  "updated": "2026-12-21T07:58:37.1386680Z",
   "items": [
+    {
+      "id": "ferrovie:1c5787ab9c2e",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "TAF, aumentano gli accantonamenti a Roma Smistamento con almeno otto treni fermi",
+      "url": "https://www.ferrovie.info/treni-reali/taf-aumentano-gli-accantonamenti-a-roma-smistamento-con-almeno-otto-treni-fermi.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10002/normal_TAF_Trenitalia_accantonati_Roma_Smistamento_9580.jpg",
+      "summary": "Continua a crescere il numero dei TAF accantonati a Roma Smistamento , con una situazione che appare sempre più significativa. A sei mesi dalle osservazioni effettuate lo scorso giugno, il quadro è ulteriormente cambi...",
+      "date": "2026-12-21T07:29:52.0000000Z"
+    },
+    {
+      "id": "ferrovie:6d80d70b4c90",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Pendolaria 2026, Legambiente mischia la FL3 con la ferrovia Roma Nord?",
+      "url": "https://www.ferrovie.info/treni-reali/pendolaria-2026-legambiente-mischia-la-fl3-con-la-ferrovia-roma-nord.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10635/2di0.jpg",
+      "summary": "Il rapporto Pendolaria 2026 di Legambiente, presentato il 17 dicembre, inserisce la linea FL3 Roma-Capranica-Viterbo tra le dieci peggiori ferrovie italiane . Una fotografia che evidenzia le difficoltà quotidiane dei ...",
+      "date": "2026-12-21T06:44:12.0000000Z"
+    },
     {
       "id": "ferrovie:38e5d3ce059e",
       "sourceId": "ferrovie",
@@ -75,30 +99,6 @@
       "date": "2026-12-19T10:45:43.0000000Z"
     },
     {
-      "id": "ferrovie:18013c869626",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "TUA presenta 28 nuovi autobus Iveco a metano per il trasporto extraurbano in Abruzzo",
-      "url": "https://www.ferrovie.info/altri-mezzi/autobus/tua-presenta-28-nuovi-autobus-iveco-a-metano-per-il-trasporto-extraurbano-in-abruzzo.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10001/normal_autobus_TUA_Pescara_1.jpeg",
-      "summary": "Ventotto nuovi autobus a metano entrano nel programma di rinnovamento della flotta del trasporto pubblico abruzzese, con l'obiettivo di potenziare in particolare i collegamenti extraurbani. TUA , la società unica abru...",
-      "date": "2026-12-18T14:29:24.0000000Z"
-    },
-    {
-      "id": "ferrovie:c620925366e9",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Pendolaria 2026, crescono i passeggeri dei treni regionali e si rinnova la flotta",
-      "url": "https://www.ferrovie.info/treni-reali/pendolaria-2026-crescono-i-passeggeri-dei-treni-regionali-e-si-rinnova-la-flotta.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10002/normal_etr_104_trenitalia_regionale_chieuti.jpg",
-      "summary": "Il trasporto ferroviario regionale italiano continua a registrare una crescita dei viaggiatori, accompagnata da un progressivo rinnovamento del materiale rotabile. Nel 2025 i passeggeri dei treni regionali hanno raggi...",
-      "date": "2026-12-18T14:14:35.0000000Z"
-    },
-    {
       "id": "ferrovie:2b2e5a59b167",
       "sourceId": "ferrovie",
       "source": "Ferrovie.info",
@@ -111,18 +111,6 @@
       "date": "2026-12-18T13:34:54.0000000Z"
     },
     {
-      "id": "ferrovie:cbae4f9ac540",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Trenord lancia i Treni della Neve 2026/2027, cinque località raggiungibili in treno",
-      "url": "https://www.ferrovie.info/treni-reali/trenord-lancia-i-treni-della-neve-2026-2027-cinque-localita-raggiungibili-in-treno.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10490/DSC_04041280.jpg",
-      "summary": "Raggiungere le località sciistiche lombarde senza utilizzare l’auto, combinando il viaggio in treno con navette, skipass e servizi dedicati alla montagna. È questa la proposta dei Treni della Neve 2026/2027 , l’inizia...",
-      "date": "2026-12-18T12:03:01.0000000Z"
-    },
-    {
       "id": "ferrovie:b635cd8760e8",
       "sourceId": "ferrovie",
       "source": "Ferrovie.info",
@@ -133,6 +121,18 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10834/normal_ALn_663_Regionale_Trenitalia_Demolizione_2.jpeg",
       "summary": "Un nuovo trasferimento interessa alcune delle automotrici diesel più anziane del parco storico delle Ferrovie dello Stato e successivamente di Trenitalia, con cinque unità del Gruppo ALn 663 partite dalla Campania per...",
       "date": "2026-12-18T08:33:54.0000000Z"
+    },
+    {
+      "id": "ferrovie:0ed37ddf19f4",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Micronews ferroviarie del 21 dicembre 2026, le notizie in aggiornamento",
+      "url": "https://www.ferrovie.info/treni-reali/micronews-ferroviarie-del-21-dicembre-2026-le-notizie-in-aggiornamento.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/10001/normal_srhe_113_Stadler_Rail_ARST_treno_idrogeno_1.jpg",
+      "summary": "Le notizie brevi dal mondo ferroviario, in Italia e all'estero, con aggiornamenti nel corso della giornata. Una raccolta in costante evoluzione per seguire le novità su treni, infrastrutture, stazioni, trasporti e azi...",
+      "date": "2026-12-15T08:49:53.0000000Z"
     },
     {
       "id": "ferrovie:dc8746eabf60",
