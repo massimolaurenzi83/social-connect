@@ -1,7 +1,103 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-21T07:58:37.0935246Z",
+  "updated": "2026-12-21T17:49:00.2314849Z",
   "items": [
+    {
+      "id": "cybersecurity360:5b31812e42f4",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Perché il SOC agentico ha ancora bisogno di esperti umani e domande critiche",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/perche-il-soc-agentico-ha-ancora-bisogno-di-esperti-umani-e-domande-critiche/",
+      "image": null,
+      "summary": "L'intelligenza artificiale sta ridisegnando la difesa informatica e la gestione degli allarmi attraverso il modello del SOC agentico, dove sciami di agenti autonomi affiancano gli esperti umani senza sostituirne il pe...",
+      "date": "2026-12-21T15:30:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:b5921f8293b4",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Manovra 2027, incentivi alla cybersecurity ma tagli ai fondi strategici",
+      "url": "https://www.cybersecurity360.it/cybersecurity-nazionale/manovra-2027-incentivi-alla-cybersecurity-ma-tagli-ai-fondi-strategici/",
+      "image": null,
+      "summary": "La manovra 2027 prevede 60 milioni per incentivi alla cybersecurity e all'AI nelle pmi: 20 dagli ultimi fondi del credito per la microelettronica nel 2027. Altri 38 andrebbero al design nel 2028. Per finanziare l'inno...",
+      "date": "2026-12-21T15:25:39.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:164be121db6a",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "False app di Meta Muse nell’App Store: a rischio gli account Facebook",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/false-app-di-meta-muse-nellapp-store-a-rischio-gli-account-facebook/",
+      "image": null,
+      "summary": "Quattro false app di Meta Muse e degli strumenti pubblicitari erano progettate per sottrarre le sessioni Facebook anche con autenticazione a due fattori; una quinta imitava il marchio senza furto documentato. Il caso ...",
+      "date": "2026-12-21T15:01:42.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:880a1593daaa",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/sistemi-iot-e-ot-infrastrutture-critiche-europee-sempre-piu-esposte-a-cyber-attacchi/",
+      "image": null,
+      "summary": "Secondo una nuova ricercam, i sistemi IoT e OT risultano esposti alle minacce informatiche. Intanto l'intelligenza artificiale accelera le capacità offensive. Ecco una panoramica dello scenario delle infrastrutture cr...",
+      "date": "2026-12-21T10:55:03.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:7df746642695",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa",
+      "url": "https://www.cybersecurity360.it/legal/cyber-solidarity-act-la-risposta-agli-attacchi-informatici-diventa-una-responsabilita-condivisa/",
+      "image": null,
+      "summary": "Lo schema di decreto italiano sul Cyber Solidarity Act rafforza il ruolo di ACN, prevede una rete nazionale dei CSIRT regionali e disciplina l'accesso alla Riserva europea. Non nuovi obblighi di compliance per le impr...",
+      "date": "2026-12-21T10:28:51.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:a54d39256562",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "iPhone a rischio su siti Lavazza e altri violati: la minaccia",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/iphone-a-rischio-su-siti-lavazza-e-altri-violati-la-minaccia/",
+      "image": null,
+      "summary": "Trenta domini nazionali di Lavazza hanno distribuito uno script malevolo capace di compromettere iPhone e iPad non aggiornati. La bonifica non ha fermato la campagna: la nuova indagine di Ask Haris riconduce lo stesso...",
+      "date": "2026-12-21T09:52:23.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:8eb42254d933",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Crittografia post quantica, perché le banche non possono più aspettare",
+      "url": "https://www.cybersecurity360.it/outlook/crittografia-post-quantica-perche-le-banche-non-possono-piu-aspettare/",
+      "image": null,
+      "summary": "La NSA statunitense rilancia un rischio noto: l’AI potrebbe indebolire la crittografia attuale anche prima dell’avvento dei computer quantistici. Le banche devono mappare i sistemi, adottare gli standard post quantici...",
+      "date": "2026-12-21T09:08:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:69481a8ba6b0",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Penetration testing con AI: automatizzare le operazioni, non il giudizio strategico",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/penetration-testing-con-ai-automatizzare-le-operazioni-non-il-giudizio-strategico/",
+      "image": null,
+      "summary": "Completare con successo singole attività non significa saper condurre un penetration test. I benchmark sui sistemi basati su LLM mettono in discussione le promesse della piena autonomia e suggeriscono un cambio di pro...",
+      "date": "2026-12-21T08:00:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:a00b7392b28c",
       "sourceId": "cybersecurity360",
@@ -25,102 +121,6 @@
       "image": null,
       "summary": "La promozione invernale propone la VPN a 2,09 euro al mese con il piano Starter da 24 mesi, addebito anticipato e tre mesi aggiuntivi. Inclusi dispositivi illimitati, blocco di annunci e protezione antimalware L'artic...",
       "date": "2026-12-18T16:07:25.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:57091694b8d0",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Booking.com, incidente di sicurezza: a rischio dati identità e come proteggersi",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/booking-com-incidente-di-sicurezza-a-rischio-dati-identita-e-come-proteggersi/",
-      "image": null,
-      "summary": "Secondo il sito di viaggi, soggetti terzi non autorizzati potrebbero aver ottenuto l'accesso a informazioni personali sensibili inviati dagli utenti a Booking.com in fase di verifica dell'identità. Ecco la portata com...",
-      "date": "2026-12-18T15:29:35.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:0fe4513b3585",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Ctrl + Alt + Entra",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/ctrl-alt-entra/",
-      "image": null,
-      "summary": "Uno degli aspetti rilevanti ma tremendamente sottovalutato della sicurezza cyber è quello della dimensione fisica e dei rischi e presidi specifici che, ove non considerati, aprono la porta (letteralmente) ad incidenti...",
-      "date": "2026-12-18T15:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:acbca3d57224",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber Resilience Act: gli orientamenti UE e la sicurezza verificabile dei prodotti",
-      "url": "https://www.cybersecurity360.it/legal/cyber-resilience-act-gli-orientamenti-ue-e-la-sicurezza-verificabile-dei-prodotti/",
-      "image": null,
-      "summary": "Gli orientamenti UE sul Cyber Resilience Act chiariscono perimetro, cloud, open source, modifiche sostanziali, assistenza e notifiche. Con i primi standard e le FAQ sulla conformità, le imprese devono preparare prove ...",
-      "date": "2026-12-18T14:38:25.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:12bda0b0c350",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "NIS2, il timoniere e il generale: che cosa significa governare la sicurezza",
-      "url": "https://www.cybersecurity360.it/legal/nis2-il-timoniere-e-il-generale-che-cosa-significa-governare-la-sicurezza/",
-      "image": null,
-      "summary": "Governance, metodo e responsabilità: dall’arte militare alle norme tecniche, dalla direttiva al consiglio di amministrazione. Ecco un percorso che, attraverso le parole, aiuta a mettere a fuoco ciò che oggi si richied...",
-      "date": "2026-12-18T09:17:26.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:7e6013690379",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Assunzioni nella sicurezza informatica: come valutare i CISO",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/assunzioni-nella-sicurezza-informatica-come-valutare-i-ciso/",
-      "image": null,
-      "summary": "I vecchi criteri di selezione e gestione delle risorse stanno esponendo le imprese a gravi incidenti cyber: dalla scelta della leadership alla razionalizzazione degli strumenti fino al controllo sull’intelligenza arti...",
-      "date": "2026-12-18T08:39:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:78c3d89ed5c3",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Gemini Titanium e la corsa all’IA per la cyber security: le big tech a confronto",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/gemini-titanium-e-la-corsa-allia-per-la-cyber-security-le-big-tech-a-confronto/",
-      "image": null,
-      "summary": "Prestazioni, costi e strategie dei nuovi modelli specializzati nella sicurezza: il debutto della società di Mountain View accelera la sfida tra Google, Microsoft, OpenAI e Anthropic e ridisegna l’economia dei servizi ...",
-      "date": "2026-12-17T16:48:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:6747df3cf628",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "GhostBroker e DarkSwordBroker: la truffa crypto prende di mira gli smartphone",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/ghostbroker-e-darkswordbroker-la-truffa-crypto-prende-di-mira-gli-smartphone/",
-      "image": null,
-      "summary": "Eset scopre GhostBroker e DarkSwordBroker, due malware diffusi da una falsa piattaforma di trading. Il primo sfrutta due falle Android con 133 profili di exploit; il secondo mira ai dati di oltre 150 app per wallet su...",
-      "date": "2026-12-17T15:57:50.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:b8e5c6aee5c1",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Vulnerabilità IIS2Bleed sotto attacco: a rischio le chiavi dei server Windows",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/vulnerabilita-iis2bleed-sotto-attacco-a-rischio-le-chiavi-dei-server-windows/",
-      "image": null,
-      "summary": "Microsoft conferma lo sfruttamento di IIS2Bleed, la falla di Windows HTTP.sys che può esporre le chiavi ASP.NET e, in alcune configurazioni, consentire l'esecuzione di codice da remoto. Per le aziende non basta applic...",
-      "date": "2026-12-17T14:49:48.0000000Z"
     }
   ]
 }
