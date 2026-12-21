@@ -1,7 +1,19 @@
 {
   "category": "cucina",
-  "updated": "2026-12-21T17:49:00.1988646Z",
+  "updated": "2026-12-21T23:51:28.0621203Z",
   "items": [
+    {
+      "id": "giallozafferano:50f6853e807c",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Torta rustica della befana",
+      "url": "https://ricette.giallozafferano.it/Torta-rustica-della-befana.html",
+      "image": "https://www.giallozafferano.it/images/370-37009/Torta-rustica-della-befana_1200x800.jpg",
+      "summary": "La torta rustica della befana è un a torta rustica sfiziosa e scenografica pensata per festeggiare l'Epifania con un pizzico di fantasia. Due strati di pasta sfoglia racchiudono un morbido ripieno di ricotta e salame ...",
+      "date": "2026-12-21T17:01:00.0000000Z"
+    },
     {
       "id": "giallozafferano:4c5d992f370a",
       "sourceId": "giallozafferano",
@@ -277,18 +289,6 @@
       "image": "https://www.giallozafferano.it/images/369-36961/Sfogliatelle-pugliesi_1200x800.jpg",
       "summary": "Le sfogliatelle pugliesi sono dolci della tradizione natalizia caratterizzati da una sfoglia sottile e fragrante, arrotolata a forma di girella, che racchiude un ricco ripieno di mandorle, cioccolato e confettura di m...",
       "date": "2026-12-16T13:45:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:a248405de28b",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Torta di Natale all’arancia e mascarpone",
-      "url": "https://ricette.giallozafferano.it/Torta-di-Natale-all-arancia-e-mascarpone.html",
-      "image": "https://www.giallozafferano.it/images/369-36984/Torta-di-Natale-all-arancia-e-mascarpone_1200x800.jpg",
-      "summary": "La torta di Natale all’arancia e mascarpone è un dolce elegante e scenografico, perfetto per la tavola delle feste. Una torta a strati che racchiude alcuni dei sapori più amati del Natale: arancia, cannella e cioccola...",
-      "date": "2026-12-15T11:35:00.0000000Z"
     }
   ]
 }
