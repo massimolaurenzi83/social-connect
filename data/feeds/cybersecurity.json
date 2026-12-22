@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-22T12:09:51.9168784Z",
+  "updated": "2026-12-22T19:19:43.3326759Z",
   "items": [
+    {
+      "id": "cybersecurity360:e0aad511c335",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Prompt Injection: l’allegato che dà ordini al tuo agente AI",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/prompt-injection-lallegato-che-da-ordini-al-tuo-agente-ai/",
+      "image": null,
+      "summary": "Non serve più ingannare una persona per compromettere la sicurezza aziendale: può bastare ingannare l'agente AI a cui ha delegato le proprie attività. La Prompt Injection indiretta mette in discussione la fiducia negl...",
+      "date": "2026-12-22T15:19:33.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:e397c02acd6b",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/nis2-alla-prova-degli-attacchi-agentici-le-raccomandazioni-di-enisa/",
+      "image": null,
+      "summary": "Enisa ha messo in consultazione fino al 21 gennaio 2027 una bozza con 13 controlli e 11 rischi legati alle minacce AI per i soggetti NIS2. Gli attacchi agentici impongono difese più rapide, ma servono chiarimenti su c...",
+      "date": "2026-12-22T14:07:09.0000000Z"
+    },
     {
       "id": "cybersecurity360:361e4a1c70a0",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "Quattro false app di Meta Muse e degli strumenti pubblicitari erano progettate per sottrarre le sessioni Facebook anche con autenticazione a due fattori; una quinta imitava il marchio senza furto documentato. Il caso ...",
       "date": "2026-12-21T15:01:42.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:880a1593daaa",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/sistemi-iot-e-ot-infrastrutture-critiche-europee-sempre-piu-esposte-a-cyber-attacchi/",
-      "image": null,
-      "summary": "Secondo una nuova ricercam, i sistemi IoT e OT risultano esposti alle minacce informatiche. Intanto l'intelligenza artificiale accelera le capacità offensive. Ecco una panoramica dello scenario delle infrastrutture cr...",
-      "date": "2026-12-21T10:55:03.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:7df746642695",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa",
-      "url": "https://www.cybersecurity360.it/legal/cyber-solidarity-act-la-risposta-agli-attacchi-informatici-diventa-una-responsabilita-condivisa/",
-      "image": null,
-      "summary": "Lo schema di decreto italiano sul Cyber Solidarity Act rafforza il ruolo di ACN, prevede una rete nazionale dei CSIRT regionali e disciplina l'accesso alla Riserva europea. Non nuovi obblighi di compliance per le impr...",
-      "date": "2026-12-21T10:28:51.0000000Z"
     }
   ]
 }
