@@ -1,7 +1,19 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-22T04:43:27.7456119Z",
+  "updated": "2026-12-22T12:09:51.9031059Z",
   "items": [
+    {
+      "id": "ferrovie:7d3ae23e8481",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Linea Luino-Gallarate ancora interrotta dopo lo svio del treno merci a Sangiano",
+      "url": "https://www.ferrovie.info/treni-reali/linea-luino-gallarate-ancora-interrotta-dopo-lo-svio-del-treno-merci-a-sangiano.html",
+      "image": "https://www.ferrovie.info/images/incidenti/incidente_laveno_bls_cargo_treno_1_1215.webp",
+      "summary": "Resta interrotta anche nella mattinata di martedì 22 dicembre la circolazione ferroviaria sulla linea Luino-Gallarate , dopo lo svio di un treno merci avvenuto nella giornata di ieri. L'episodio si è verificato nel te...",
+      "date": "2026-12-22T07:57:08.0000000Z"
+    },
     {
       "id": "ferrovie:f2ecada26bae",
       "sourceId": "ferrovie",
@@ -121,18 +133,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10635/2di0.jpg",
       "summary": "Il rapporto Pendolaria 2026 di Legambiente, presentato il 17 dicembre, inserisce la linea FL3 Roma-Capranica-Viterbo tra le dieci peggiori ferrovie italiane . Una fotografia che evidenzia le difficoltà quotidiane dei ...",
       "date": "2026-12-21T06:44:12.0000000Z"
-    },
-    {
-      "id": "ferrovie:9d8a49fc4711",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Euro9000 Stadler Rail, prove ETCS in Italia per la locomotiva di ELP",
-      "url": "https://www.ferrovie.info/treni-reali/euro9000-stadler-rail-prove-etcs-in-italia-per-la-locomotiva-di-elp.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10054/normal_2019_332_ELP_LLOB_gtya.jpeg",
-      "summary": "Le locomotive Euro9000 di Stadler continuano ad affacciarsi sul mercato ferroviario italiano, accompagnando l'ampliamento delle possibilità di impiego di questa piattaforma multisistema nel trasporto merci. Dopo le pr...",
-      "date": "2026-12-20T14:23:01.0000000Z"
     },
     {
       "id": "ferrovie:0ed37ddf19f4",
