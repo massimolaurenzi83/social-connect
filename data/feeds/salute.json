@@ -1,6 +1,6 @@
 {
   "category": "salute",
-  "updated": "2026-12-23T11:53:37.6924928Z",
+  "updated": "2026-12-23T18:36:40.8421435Z",
   "items": [
     {
       "id": "repubblica-salute:233452d294de",
@@ -37,6 +37,18 @@
       "image": "https://www.repstatic.it/content/contenthub/img/2026/12/16/133624481-dbbf8ced-95c2-4809-8e75-7f5aa461e128.jpg",
       "summary": "In questa rubrica, gli specialisti rispondono a dubbi, perplessità e domande che riguardano la salute. Inviate le vostre domande a salute@gedi.it",
       "date": "2026-12-23T01:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica-salute:3d7828a8fdf7",
+      "sourceId": "repubblica-salute",
+      "source": "Repubblica Salute",
+      "platform": "rss",
+      "category": "salute",
+      "title": "Franco Locatelli: “Una bambina torna a camminare dopo la terapia, che sorpresa queste Car-T”",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/23/news/franco_locatelli_terapia_car-t_tumori-425822206/?rss",
+      "image": "https://www.repstatic.it/content/nazionale/img/2026/12/23/180428152-e32f0b31-f75d-4ae7-8e9c-6432cad8de18.jpg",
+      "summary": "Usate all’inizio con successo per pochi tumori del sangue adesso si punta a quelli solidi come mammella e pancreas. Con un occhio ai costi. Il caso Bambino Gesù e le ricerche di Franco Locatelli,",
+      "date": "2026-12-23T00:00:00.0000000Z"
     },
     {
       "id": "repubblica-salute:067b90185645",
@@ -111,18 +123,6 @@
       "date": "2026-12-22T04:00:00.0000000Z"
     },
     {
-      "id": "repubblica-salute:eb362041aaab",
-      "sourceId": "repubblica-salute",
-      "source": "Repubblica Salute",
-      "platform": "rss",
-      "category": "salute",
-      "title": "L’anestesista Daniela Perrotta: “Piango ancora quando un bambino ce la fa”",
-      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/18/news/anestesista_daniela_perrotta_bambino_gesu_piango_quando_un_bambino_ce_la_fa-425803053/?rss",
-      "image": "https://www.repstatic.it/content/nazionale/img/2026/12/17/122101148-92f36409-dae3-41e1-b6ab-d97eba84b431.jpg",
-      "summary": "Daniela Perrotta, dirige l’unità di Anestesia e rianimazione della sede di Palidoro. E racconta: “Si sentono supereroi’ e prima dell’intervento mi chiedono se ce la farò ad addormentarli”",
-      "date": "2026-12-22T00:00:00.0000000Z"
-    },
-    {
       "id": "repubblica-salute:991a36d744e8",
       "sourceId": "repubblica-salute",
       "source": "Repubblica Salute",
@@ -135,16 +135,16 @@
       "date": "2026-12-22T00:00:00.0000000Z"
     },
     {
-      "id": "repubblica-salute:e77cf137129a",
+      "id": "repubblica-salute:eb362041aaab",
       "sourceId": "repubblica-salute",
       "source": "Repubblica Salute",
       "platform": "rss",
       "category": "salute",
-      "title": "Covid e influenza, polmoniti in crescita. I casi più gravi non sono vaccinati",
-      "url": "https://www.repubblica.it/salute/2026/12/21/news/covid_e_influenza_polmoniti_in_crescita_i_casi_piu_gravi_non_sono_vaccinati-425815761/?rss",
-      "image": "https://www.repstatic.it/content/contenthub/img/2026/12/21/173144290-3017daf8-19d7-4f9d-8833-f40cff67ee7a.jpg",
-      "summary": "In una settimana 670mila nuove infezioni respiratorie. Ciccozzi: “Niente allarmismi: la variante Perijove è molto veloce, ma meno aggressiva di altre”",
-      "date": "2026-12-21T16:31:51.0000000Z"
+      "title": "L’anestesista Daniela Perrotta: “Piango ancora quando un bambino ce la fa”",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/18/news/anestesista_daniela_perrotta_bambino_gesu_piango_quando_un_bambino_ce_la_fa-425803053/?rss",
+      "image": "https://www.repstatic.it/content/nazionale/img/2026/12/17/122101148-92f36409-dae3-41e1-b6ab-d97eba84b431.jpg",
+      "summary": "Daniela Perrotta, dirige l’unità di Anestesia e rianimazione della sede di Palidoro. E racconta: “Si sentono supereroi’ e prima dell’intervento mi chiedono se ce la farò ad addormentarli”",
+      "date": "2026-12-22T00:00:00.0000000Z"
     },
     {
       "id": "corriere-salute:133353e1bdf8",
