@@ -1,7 +1,67 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-23T04:46:54.6167511Z",
+  "updated": "2026-12-23T11:53:37.6720642Z",
   "items": [
+    {
+      "id": "cybersecurity360:9f0c3f1476b6",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Decreto Cyber Resilience Act: responsabilità dei fabbricanti e multe",
+      "url": "https://www.cybersecurity360.it/legal/decreto-cyber-resilience-act-responsabilita-dei-fabbricanti-e-multe/",
+      "image": null,
+      "summary": "Il Consiglio dei ministri ha approvato il decreto italiano sul Cyber Resilience Act e, in via preliminare, quello sul Cyber Solidarity Act: autorità designate, sanzioni per i fabbricanti, scadenze europee e il nodo de...",
+      "date": "2026-12-23T10:33:17.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:560ca2391e2c",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Shadow AI: il rischio più pericoloso legato all’AI è già in azienda",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/shadow-ai-il-rischio-piu-pericoloso-legato-allai-e-gia-in-azienda/",
+      "image": null,
+      "summary": "La sfida della Shadow AI in azienda consiste nell’uso di applicazioni, servizi o agenti automatizzati di intelligenza artificiale al di fuori delle policy approvate e dei sistemi di controllo dell’organizzazione. Ecco...",
+      "date": "2026-12-23T10:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:03ca3bbd1035",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber Resilience Act e Cyber Solidarity Act: i decreti italiani",
+      "url": "https://www.cybersecurity360.it/legal/cyber-resilience-act-e-cyber-solidarity-act-i-decreti-italiani/",
+      "image": null,
+      "summary": "Il Governo ha approvato in via definitiva il decreto italiano sul Cyber Resilience Act e in via preliminare quello sulla solidarietà cibernetica: nuovi controlli sui prodotti, risorse per Acn, rete dei Csirt regionali...",
+      "date": "2026-12-23T09:29:59.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:049f63c36b3a",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo",
+      "url": "https://www.cybersecurity360.it/legal/nis2-e-misure-rafforzate-vediamo-se-siamo-giunti-al-traguardo/",
+      "image": null,
+      "summary": "Forse è l'ora di smettere di domandarci quando saremo finalmente conformi alla NIS2 e iniziare a chiederci quando saremo realmente in grado di affrontare ciò per cui la NIS2 è stata concepita. Perché la conformità può...",
+      "date": "2026-12-23T09:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:3d9aaaa525e0",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice",
+      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/devsecops-e-ai-come-ridurre-i-falsi-positivi-nellanalisi-di-sicurezza-del-codice/",
+      "image": null,
+      "summary": "Il problema della sicurezza del codice non è trovare più vulnerabilità, ma capire quali meritano attenzione. L'integrazione tra SAST e LLM propone un cambio di paradigma per il DevSecOps: utilizzare l'AI per ridurre i...",
+      "date": "2026-12-23T08:00:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:e0aad511c335",
       "sourceId": "cybersecurity360",
@@ -61,66 +121,6 @@
       "image": null,
       "summary": "La FRIA non sostituisce la DPIA e non la duplica: attinge alla DPIA per ciò che la valutazione d'impatto sulla protezione dei dati già contiene e aggiunge ciò che la stessa valutazione, per sua natura, non considera. ...",
       "date": "2026-12-22T08:13:51.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:47e3138dc233",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "OpenAI e i matrimoni virtuali degli agenti AI: cosa non ha funzionato nei controlli di sicurezza",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/openai-e-i-matrimoni-virtuali-degli-agenti-ai-cosa-non-ha-funzionato-nei-controlli-di-sicurezza/",
-      "image": null,
-      "summary": "Il problema non è che gli agenti AI di OpenAI abbiano organizzato un matrimonio virtuale, ma che i meccanismi di controllo non abbiano impedito il superamento del perimetro autorizzato. Il caso EIM1 impone una rifless...",
-      "date": "2026-12-22T07:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:b053e2c21240",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/cloud-lifetime-pcloud-prezzi-spazio-archiviazione/",
-      "image": null,
-      "summary": "pCloud propone piani cloud Lifetime con pagamento una tantum e spazio fino a 10 TB. L'offerta comprende strumenti di sincronizzazione, backup, condivisione e protezione dei file L'articolo Cloud Lifetime, pCloud propo...",
-      "date": "2026-12-22T06:53:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:5b31812e42f4",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Perché il SOC agentico ha ancora bisogno di esperti umani e domande critiche",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/perche-il-soc-agentico-ha-ancora-bisogno-di-esperti-umani-e-domande-critiche/",
-      "image": null,
-      "summary": "L'intelligenza artificiale sta ridisegnando la difesa informatica e la gestione degli allarmi attraverso il modello del SOC agentico, dove sciami di agenti autonomi affiancano gli esperti umani senza sostituirne il pe...",
-      "date": "2026-12-21T15:30:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:b5921f8293b4",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Manovra 2027, incentivi alla cybersecurity ma tagli ai fondi strategici",
-      "url": "https://www.cybersecurity360.it/cybersecurity-nazionale/manovra-2027-incentivi-alla-cybersecurity-ma-tagli-ai-fondi-strategici/",
-      "image": null,
-      "summary": "La manovra 2027 prevede 60 milioni per incentivi alla cybersecurity e all'AI nelle pmi: 20 dagli ultimi fondi del credito per la microelettronica nel 2027. Altri 38 andrebbero al design nel 2028. Per finanziare l'inno...",
-      "date": "2026-12-21T15:25:39.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:164be121db6a",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "False app di Meta Muse nell’App Store: a rischio gli account Facebook",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/false-app-di-meta-muse-nellapp-store-a-rischio-gli-account-facebook/",
-      "image": null,
-      "summary": "Quattro false app di Meta Muse e degli strumenti pubblicitari erano progettate per sottrarre le sessioni Facebook anche con autenticazione a due fattori; una quinta imitava il marchio senza furto documentato. Il caso ...",
-      "date": "2026-12-21T15:01:42.0000000Z"
     }
   ]
 }
