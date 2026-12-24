@@ -1,7 +1,31 @@
 {
   "category": "scienza",
-  "updated": "2026-12-24T10:57:28.3044593Z",
+  "updated": "2026-12-24T17:37:13.8362453Z",
   "items": [
+    {
+      "id": "media-inaf:b5c4122c13e8",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Benguella, terra incognita per Hera",
+      "url": "https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/benguella-crop-150x150.png",
+      "summary": "L'Agenzia spaziale europea ha approvato l'estensione della missione di difesa planetaria Hera. Conclusa l'esplorazione del sistema binario Didymos-Dimorphos, la sonda farà rotta verso Benguella, un asteroide di 12 chi...",
+      "date": "2026-12-24T12:22:14.0000000Z"
+    },
+    {
+      "id": "focus:6c66b68196ad",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "La vera storia dei tortellini",
+      "url": "https://www.focus.it/cultura/curiosita/tortellini-dal-mito-dell-ombelico-di-venere-alla-vera-ricetta-depositata-con-atto-notarile",
+      "image": "https://www.focus.it/images/2026/12/14/tortellini--storia_w630.jpg?imbypass=true",
+      "summary": "Protagonisti della tavola delle feste (si mangiavano già nel Natale 1708 a Bologna) e oggetto di un'eterna sfida tra Bologna e Modena su forma, brodo e ripieno: tutto quello che c'è da sapere sui tortellini.",
+      "date": "2026-12-24T11:00:00.0000000Z"
+    },
     {
       "id": "media-inaf:719c89020b62",
       "sourceId": "media-inaf",
@@ -47,7 +71,7 @@
       "title": "Tutti gli ingredienti dell’Atp in un asteroide",
       "url": "https://www.media.inaf.it/2026/12/24/tutti-gli-ingredienti-dellatp-in-un-asteroide/",
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-12.32.10-150x150.png",
-      "summary": "Nelle antiche acque del corpo celeste da cui ha avuto origine Bennu – l’asteroide del quale la missione Osiris-Rex ha portato campioni sulla Terra – potrebbero essersi formati, miliardi di anni fa, composti del fosfor...",
+      "summary": "Nelle antiche acque del corpo celeste da cui ha avuto origine Bennu – l’asteroide dal quale la missione Osiris-Rex ha portato campioni sulla Terra – potrebbero essersi formati, miliardi di anni fa, composti del fosfor...",
       "date": "2026-12-24T09:28:36.0000000Z"
     },
     {
@@ -137,18 +161,6 @@
       "date": "2026-12-23T09:53:00.0000000Z"
     },
     {
-      "id": "focus:cdf80f916cc5",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Guasto sulla ISS: Natale al lavoro",
-      "url": "https://www.focus.it/scienza/spazio/sulla-stazione-spaziale-internazionale-un-guasto-a-un-circuito-di-raffreddamento",
-      "image": "https://www.focus.it/images/2026/12/23/iss-guasto_w630.jpg?imbypass=true",
-      "summary": "Un imprevisto a 400 km d'altezza ha costretto la NASA a spegnere alcuni apparecchi nei moduli della Stazione Spaziale Internazionale dopo il blocco del circuito di raffreddamento B. L'equipaggio è al sicuro grazie al ...",
-      "date": "2026-12-23T09:00:00.0000000Z"
-    },
-    {
       "id": "focus:81abf0c99beb",
       "sourceId": "focus",
       "source": "Focus",
@@ -158,6 +170,18 @@
       "url": "https://www.focus.it/cultura/curiosita/nato-come-cibo-per-gli-atleti-nell-antica-grecia-la-vera-storia-del-torrone-e-la-ricetta-originale-di-cremona",
       "image": "https://www.focus.it/images/2026/12/16/torrone-francia_w630.jpg?imbypass=true",
       "summary": "Dalle prime tracce nell'antica Grecia alla forma ispirata al Torrazzo di Cremona: ecco come il torrone è diventato il protagonista delle tavole natalizie italiane.",
+      "date": "2026-12-23T09:00:00.0000000Z"
+    },
+    {
+      "id": "focus:cdf80f916cc5",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Guasto sulla ISS: Natale al lavoro",
+      "url": "https://www.focus.it/scienza/spazio/sulla-stazione-spaziale-internazionale-un-guasto-a-un-circuito-di-raffreddamento",
+      "image": "https://www.focus.it/images/2026/12/23/iss-guasto_w630.jpg?imbypass=true",
+      "summary": "Un imprevisto a 400 km d'altezza ha costretto la NASA a spegnere alcuni apparecchi nei moduli della Stazione Spaziale Internazionale dopo il blocco del circuito di raffreddamento B. L'equipaggio è al sicuro grazie al ...",
       "date": "2026-12-23T09:00:00.0000000Z"
     },
     {
@@ -285,18 +309,6 @@
       "date": "2026-12-22T12:00:00.0000000Z"
     },
     {
-      "id": "focus:e4c107b26faa",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Crisi energetiche: dall'antica Roma all'Iran",
-      "url": "https://www.focus.it/cultura/storia/crisi-energetiche-iran-chiude-tutto-risparmiare-gas-piani-austerity-esistono-dall-antica-roma",
-      "image": "https://www.focus.it/images/2026/12/22/furgone-cavalli_w630.jpg?imbypass=true",
-      "summary": "Dalla stretta sul riscaldamento nelle terme romane alle tessere annonarie fino alla TV spenta alle 23 negli Anni '70: la storia delle grandi crisi energetiche e di come siamo sopravvissuti al buio e al freddo.",
-      "date": "2026-12-22T12:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:93c8932d6b1d",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -420,18 +432,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/IMG_7169-150x150.jpeg",
       "summary": "È la galassia più povera di metalli finora nota: presenta un’abbondanza relativa di carbonio undicimila volte inferiore a quella del Sole. Osservata in un’epoca in cui l’universo aveva solo 1,1 miliardi di anni, Ump-D...",
       "date": "2026-12-17T06:58:56.0000000Z"
-    },
-    {
-      "id": "media-inaf:df5b0563850d",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Lvk: cento di queste onde gravitazionali",
-      "url": "https://www.media.inaf.it/2026/12/16/cento-gw-lvk/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/GWTC6-cover-150x150.jpg",
-      "summary": "Al catalogo più recente della Collaborazione Ligo-Virgo-Kagra, pubblicato nel maggio di quest’anno, si aggiungono cento nuovi eventi di onde gravitazionali, che portano il numero totale delle rivelazioni effettuate da...",
-      "date": "2026-12-16T12:15:50.0000000Z"
     },
     {
       "id": "geopop:VNEms2ewa8o",

@@ -1,6 +1,6 @@
 {
   "category": "energia",
-  "updated": "2026-12-24T10:57:28.3602735Z",
+  "updated": "2026-12-24T17:37:13.8624036Z",
   "items": [
     {
       "id": "qualenergia:6db323591a4b",
@@ -39,6 +39,18 @@
       "date": "2026-12-24T05:00:00.0000000Z"
     },
     {
+      "id": "qualenergia:e9653dc76047",
+      "sourceId": "qualenergia",
+      "source": "QualEnergia",
+      "platform": "rss",
+      "category": "energia",
+      "title": "Fotovoltaico in condominio: dagli impianti individuali all’autoconsumo collettivo",
+      "url": "https://www.qualenergia.it/articoli/fotovoltaico-condominio-impianti-individuali-autoconsumo-collettivo/",
+      "image": null,
+      "summary": "In Italia circa tre cittadini su quattro vivono in condominio. Anche per loro, laddove sussistano le condizioni tecniche necessarie, è possibile installare un impianto fotovoltaico sul tetto dell’edificio e ridurre la...",
+      "date": "2026-12-23T15:30:04.0000000Z"
+    },
+    {
       "id": "qualenergia:fff68dada4bc",
       "sourceId": "qualenergia",
       "source": "QualEnergia",
@@ -49,18 +61,6 @@
       "image": null,
       "summary": "La Sardegna ha avviato un percorso per definire le compensazioni territoriali e ambientali derivanti dall’installazione di impianti alimentati da fonti rinnovabili. Il 22 dicembre in Consiglio regionale, infatti, è st...",
       "date": "2026-12-23T15:00:11.0000000Z"
-    },
-    {
-      "id": "qualenergia:e9653dc76047",
-      "sourceId": "qualenergia",
-      "source": "QualEnergia",
-      "platform": "rss",
-      "category": "energia",
-      "title": "Fotovoltaico in condominio: dagli impianti individuali all’autoconsumo collettivo",
-      "url": "https://www.qualenergia.it/articoli/fotovoltaico-condominio-impianti-individuali-autoconsumo-collettivo/",
-      "image": null,
-      "summary": "In Italia circa tre cittadini su quattro vivono in condominio. Anche per loro, laddove sussistano le condizioni tecniche necessarie, è possibile installare un impianto fotovoltaico sul tetto dell’edificio e ridurre la...",
-      "date": "2026-12-23T14:45:04.0000000Z"
     },
     {
       "id": "qualenergia:f7b1cd9473f5",
