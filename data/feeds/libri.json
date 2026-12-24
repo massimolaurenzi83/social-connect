@@ -1,7 +1,31 @@
 {
   "category": "libri",
-  "updated": "2026-12-24T03:39:57.1241525Z",
+  "updated": "2026-12-24T10:57:28.3017362Z",
   "items": [
+    {
+      "id": "illibraio:9dcb98167a6f",
+      "sourceId": "illibraio",
+      "source": "Il Libraio",
+      "platform": "rss",
+      "category": "libri",
+      "title": "20 libri per chi è in cerca di buoni propositi per l’anno nuovo",
+      "url": "https://www.illibraio.it/news/narrativa/libri-buoni-propositi-anno-nuovo-1515654/",
+      "image": null,
+      "summary": "Ora che un nuovo anno è alle porte, torna a farsi strada il desiderio di riconsiderare le nostre priorità e immaginare modi diversi per stare bene con noi stessi e con gli altri. E quale migliore alleato dei libri per...",
+      "date": "2026-12-24T02:00:42.0000000Z"
+    },
+    {
+      "id": "illibraio:96c989fde473",
+      "sourceId": "illibraio",
+      "source": "Il Libraio",
+      "platform": "rss",
+      "category": "libri",
+      "title": "25 poeti italiani del Novecento da leggere assolutamente",
+      "url": "https://www.illibraio.it/news/storie/poeti-italiani-novecento-1391025/",
+      "image": null,
+      "summary": "Una selezione delle opere di 25 poetesse e poeti italiani del Novecento, appartenenti a diverse correnti artistiche: dal futurismo al simbolismo, passando per l'ermetismo e le neoavanguardie. Un viaggio tra i versi di...",
+      "date": "2026-12-23T10:18:59.0000000Z"
+    },
     {
       "id": "illibraio:a208c558a955",
       "sourceId": "illibraio",
@@ -85,30 +109,6 @@
       "image": null,
       "summary": "Che cosa si nasconde dietro uno dei più grandi scrittori del '900? In \"Lettere a Vera\", Vladimir Nabokov racconta alla moglie oltre mezzo secolo di vita insieme: un amore fatto di nomignoli buffi e improbabili, viaggi...",
       "date": "2026-12-20T02:22:35.0000000Z"
-    },
-    {
-      "id": "illibraio:c2f6f007d539",
-      "sourceId": "illibraio",
-      "source": "Il Libraio",
-      "platform": "rss",
-      "category": "libri",
-      "title": "Auguri di Natale letterari: tante idee per i vostri biglietti",
-      "url": "https://www.illibraio.it/news/storie/auguri-di-natale-letterari-1412933/",
-      "image": null,
-      "summary": "Avete già fatto tutti i regali di Natale, ma non sapete quali parole di accompagnamento dedicare ai destinatari dei vostri doni? Da Charles Dickens ad Alda Merini, passando per Rainer Maria Rilke, Jostein Gaarder e Ch...",
-      "date": "2026-12-19T07:05:59.0000000Z"
-    },
-    {
-      "id": "illibraio:a680ff696eaa",
-      "sourceId": "illibraio",
-      "source": "Il Libraio",
-      "platform": "rss",
-      "category": "libri",
-      "title": "Libri per chi odia il Natale…",
-      "url": "https://www.illibraio.it/news/dautore/libri-per-chi-odia-il-natale-1515958/",
-      "image": null,
-      "summary": "Il Natale non è per tutti il periodo più bello dell’anno: per alcuni porta con sé malinconie, ricordi dolorosi e legami familiari complicati. Per chi non cerca baci sotto il vischio né ritorni a casa con lieto fine, a...",
-      "date": "2026-12-19T02:05:20.0000000Z"
     }
   ]
 }

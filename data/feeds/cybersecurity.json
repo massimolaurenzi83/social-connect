@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-24T03:39:57.1730504Z",
+  "updated": "2026-12-24T10:57:28.3726986Z",
   "items": [
+    {
+      "id": "cybersecurity360:2e6962dc66ec",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Mamma ho perso il controllo!",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/mamma-ho-perso-il-controllo/",
+      "image": null,
+      "summary": "Mantenere la capacità di controllare asset e strumenti impiegati nella gestione della sicurezza cyber dell'organizzazione è un must-have fondamentale, soprattutto con una frontiera tecnologica in costante evoluzione, ...",
+      "date": "2026-12-24T08:52:35.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:66730978eb02",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/cyber-attacchi-e-escalation-e-il-2027-si-annuncia-terribile-ecco-perche/",
+      "image": null,
+      "summary": "I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono sommerse. Idem gli esperti. Che ci aspetta? L...",
+      "date": "2026-12-24T07:14:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:e30cb73eda74",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "Il problema della sicurezza del codice non è trovare più vulnerabilità, ma capire quali meritano attenzione. L'integrazione tra SAST e LLM propone un cambio di paradigma per il DevSecOps: utilizzare l'AI per ridurre i...",
       "date": "2026-12-23T08:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:e0aad511c335",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Prompt Injection: l’allegato che dà ordini al tuo agente AI",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/prompt-injection-lallegato-che-da-ordini-al-tuo-agente-ai/",
-      "image": null,
-      "summary": "Non serve più ingannare una persona per compromettere la sicurezza aziendale: può bastare ingannare l'agente AI a cui ha delegato le proprie attività. La Prompt Injection indiretta mette in discussione la fiducia negl...",
-      "date": "2026-12-22T15:19:33.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:e397c02acd6b",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/nis2-alla-prova-degli-attacchi-agentici-le-raccomandazioni-di-enisa/",
-      "image": null,
-      "summary": "Enisa ha messo in consultazione fino al 21 gennaio 2027 una bozza con 13 controlli e 11 rischi legati alle minacce AI per i soggetti NIS2. Gli attacchi agentici impongono difese più rapide, ma servono chiarimenti su c...",
-      "date": "2026-12-22T14:07:09.0000000Z"
     }
   ]
 }
