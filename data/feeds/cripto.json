@@ -1,7 +1,55 @@
 {
   "category": "cripto",
-  "updated": "2026-12-25T02:36:54.5538486Z",
+  "updated": "2026-12-25T09:30:31.9508294Z",
   "items": [
+    {
+      "id": "cryptonomist:c7bab4d21deb",
+      "sourceId": "cryptonomist",
+      "source": "The Cryptonomist",
+      "platform": "rss",
+      "category": "cripto",
+      "title": "Prezzo di Cardano +2,72%: il test a 0,1331 decide il breve",
+      "url": "https://cryptonomist.ch/2026/12/25/prezzo-di-cardano-test-decide-breve-25-dicembre-2026/",
+      "image": null,
+      "summary": "Prezzo di Cardano in rialzo nel breve, ma il quadro giornaliero resta neutrale: livelli tecnici e volumi indicano scenari ancora incerti.",
+      "date": "2026-12-25T06:24:11.0000000Z"
+    },
+    {
+      "id": "cryptonomist:e559ea9700fe",
+      "sourceId": "cryptonomist",
+      "source": "The Cryptonomist",
+      "platform": "rss",
+      "category": "cripto",
+      "title": "Il prezzo di Ethereum sale del 2,01%, ma il quadro resta neutrale",
+      "url": "https://cryptonomist.ch/2026/12/25/prezzo-di-ethereum-sale-quadro-resta-neutrale-25-dicembre-2026/",
+      "image": null,
+      "summary": "Prezzo di Ethereum guadagna il 2,01% in 24 ore, ma il trend giornaliero resta neutrale: livelli tecnici e scenari per il breve.",
+      "date": "2026-12-25T06:21:58.0000000Z"
+    },
+    {
+      "id": "cryptonomist:58a2ef414f12",
+      "sourceId": "cryptonomist",
+      "source": "The Cryptonomist",
+      "platform": "rss",
+      "category": "cripto",
+      "title": "Il prezzo di Hyperliquid sale del 2,13%, ma i volumi frenano",
+      "url": "https://cryptonomist.ch/2026/12/25/prezzo-di-hyperliquid-sale-volumi-frenano-25-dicembre-2026/",
+      "image": null,
+      "summary": "Prezzo di Hyperliquid sale a 70,83 dollari: medie rialziste e RSI positivo, ma volumi sotto la media e sentiment in paura estrema.",
+      "date": "2026-12-25T06:21:27.0000000Z"
+    },
+    {
+      "id": "cryptonomist:96b93f4d8f06",
+      "sourceId": "cryptonomist",
+      "source": "The Cryptonomist",
+      "platform": "rss",
+      "category": "cripto",
+      "title": "Il prezzo di Bitcoin rimbalza del 4,29%, ma il trend resta neutrale",
+      "url": "https://cryptonomist.ch/2026/12/25/prezzo-di-bitcoin-rimbalza-trend-resta-neutrale-25-dicembre-2026/",
+      "image": null,
+      "summary": "Prezzo di Bitcoin: il rimbalzo sale del 4,29% in 24 ore, ma il quadro giornaliero resta neutrale e i volumi sono sotto la media.",
+      "date": "2026-12-25T06:13:33.0000000Z"
+    },
     {
       "id": "cryptonomist:ee633569ca58",
       "sourceId": "cryptonomist",
@@ -73,54 +121,6 @@
       "image": null,
       "summary": "Le azioni Strategy hanno guadagnato il 7,31% rispetto alla chiusura precedente.",
       "date": "2026-12-25T01:00:22.0000000Z"
-    },
-    {
-      "id": "cryptonomist:6dedcdd6ef5e",
-      "sourceId": "cryptonomist",
-      "source": "The Cryptonomist",
-      "platform": "rss",
-      "category": "cripto",
-      "title": "Data breach di WalletConnect: esposti dati di utenti dei pagamenti e contatti",
-      "url": "https://cryptonomist.ch/2026/12/24/data-breach-walletconnect/",
-      "image": null,
-      "summary": "Il data breach di WalletConnect ha esposto dati personali e contatti; l’accesso non autorizzato è avvenuto il 21 e 22 dicembre.",
-      "date": "2026-12-24T20:59:55.0000000Z"
-    },
-    {
-      "id": "cryptonomist:c5099027ecaf",
-      "sourceId": "cryptonomist",
-      "source": "The Cryptonomist",
-      "platform": "rss",
-      "category": "cripto",
-      "title": "Azioni Tesla chiudono in calo dello 0,13%, ancora sopra tutte e tre le EMA giornaliere",
-      "url": "https://cryptonomist.ch/2026/12/24/tesla-azioni-tesla-chiudono-39352/",
-      "image": null,
-      "summary": "Le azioni Tesla chiudono a 393,52 dollari con RSI14 a 55,27 e prezzo sopra EMA20, EMA50 e EMA200 giornaliere il 24 dicembre 2026.",
-      "date": "2026-12-24T19:34:56.0000000Z"
-    },
-    {
-      "id": "cryptonomist:9d0b077993ba",
-      "sourceId": "cryptonomist",
-      "source": "The Cryptonomist",
-      "platform": "rss",
-      "category": "cripto",
-      "title": "Le azioni Micron chiudono in calo dell’1,41%, appena sopra due supporti EMA giornalieri",
-      "url": "https://cryptonomist.ch/2026/12/24/micron-azioni-micron-chiudono-76019/",
-      "image": null,
-      "summary": "Le azioni Micron hanno un quadro giornaliero neutrale, ma i grafici di breve periodo favoriscono i venditori.",
-      "date": "2026-12-24T19:27:00.0000000Z"
-    },
-    {
-      "id": "cryptonomist:edb49ebe17d4",
-      "sourceId": "cryptonomist",
-      "source": "The Cryptonomist",
-      "platform": "rss",
-      "category": "cripto",
-      "title": "Le azioni Microsoft guadagnano l’1,46% mentre i segnali complicano il quadro giornaliero",
-      "url": "https://cryptonomist.ch/2026/12/24/microsoft-azioni-microsoft-quadro-giornaliero/",
-      "image": null,
-      "summary": "Le azioni Microsoft hanno un quadro giornaliero neutrale, nonostante un posizionamento rialzista nel breve termine.",
-      "date": "2026-12-24T19:22:09.0000000Z"
     }
   ]
 }

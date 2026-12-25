@@ -1,7 +1,31 @@
 {
   "category": "scienza",
-  "updated": "2026-12-25T02:36:54.5448462Z",
+  "updated": "2026-12-25T09:30:31.9451189Z",
   "items": [
+    {
+      "id": "focus:4cf84c2cd524",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Da un papiro riaffiora messaggio di Cristo a Efeso",
+      "url": "https://www.focus.it/cultura/storia/retro-atto-romano-messaggio-cristo-efeso-papiro-98",
+      "image": "https://www.focus.it/images/2026/12/24/papiro-98_w630.jpg?imbypass=true",
+      "summary": "Sul retro di un atto legale dell'Egitto romano riaffiora un frammento inedito dell'Apocalisse di Giovanni con parte del messaggio di Cristo a Efeso.",
+      "date": "2026-12-25T07:00:00.0000000Z"
+    },
+    {
+      "id": "focus:65540bb35d72",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Le iguane “piantano” i semi al sole",
+      "url": "https://www.focus.it/ambiente/animali/le-iguane-piantano-i-semi-al-sole",
+      "image": "https://www.focus.it/images/2026/12/16/iguana-codaspinosa_w630.jpg?imbypass=true",
+      "summary": "I semi mangiati dalle iguane vengono “depositati” da questi rettili in aree assolate, favorendone la crescita.",
+      "date": "2026-12-25T05:00:00.0000000Z"
+    },
     {
       "id": "focus:91427ff63985",
       "sourceId": "focus",
@@ -222,18 +246,6 @@
       "date": "2026-12-23T06:00:29.0000000Z"
     },
     {
-      "id": "focus:76835f5e5cf8",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Le seppie hanno una loro personalità",
-      "url": "https://www.focus.it/ambiente/animali/le-seppie-e-la-loro-personalita-cutanea",
-      "image": "https://www.focus.it/images/2026/12/18/seppia_w630.jpg?imbypass=true",
-      "summary": "Le seppie hanno personalità molto differenti tra loro, e lo si vede già guardando la loro pelle.",
-      "date": "2026-12-23T05:00:00.0000000Z"
-    },
-    {
       "id": "curiuss:3kF4jFixTJA",
       "sourceId": "curiuss",
       "source": "CURIUSS",
@@ -270,18 +282,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/20261217_103150-150x150.jpg",
       "summary": "Il 14 dicembre Micado ha visto la prima luce nei laboratori del Max Planck Institute nella periferia di Monaco di Baviera. È la prima volta che lo strumento viene assemblato in tutte le sue parti, raffreddato alla tem...",
       "date": "2026-12-22T16:18:20.0000000Z"
-    },
-    {
-      "id": "focus:c39b47e587ba",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Perché la bolletta non è mai uguale al mese prima (e cosa significa davvero \"prezzo indicizzato\")",
-      "url": "https://www.focus.it/native/perche-la-bolletta-non-e-mai-uguale-al-mese-prima-e-cosa-significa-davvero-prezzo-indicizzato",
-      "image": "https://www.focus.it/images/2026/12/10/lampadina-risparmio_w630.jpg?imbypass=true",
-      "summary": "Luce e gas cambiano prezzo ogni giorno. Le offerte indicizzate seguono il mercato: ecco come funzionano e a chi convengono",
-      "date": "2026-12-22T15:00:00.0000000Z"
     },
     {
       "id": "media-inaf:787faeba8fc8",
@@ -525,19 +525,6 @@
       "date": "2026-11-23T19:00:37.0000000Z"
     },
     {
-      "id": "curiuss:wPnB9gBzfHA",
-      "sourceId": "curiuss",
-      "source": "CURIUSS",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "Cesena & Brescia - Stelle e Deriva",
-      "url": "https://www.youtube.com/watch?v=wPnB9gBzfHA",
-      "image": "https://i.ytimg.com/vi/wPnB9gBzfHA/hqdefault.jpg",
-      "summary": "",
-      "videoId": "wPnB9gBzfHA",
-      "date": "2026-11-13T12:31:16.0000000Z"
-    },
-    {
       "id": "curiuss:vsRTG6coBVU",
       "sourceId": "curiuss",
       "source": "CURIUSS",
@@ -601,6 +588,19 @@
       "summary": "",
       "videoId": "e8p5tg55yDE",
       "date": "2026-10-08T19:00:00.0000000Z"
+    },
+    {
+      "id": "barbascura:J0w-SlR8V8M",
+      "sourceId": "barbascura",
+      "source": "Barbascura X",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "Quello che NON volevi sapere sulle LONTRE - SCIENZA BRUTTA",
+      "url": "https://www.youtube.com/watch?v=J0w-SlR8V8M",
+      "image": "https://i.ytimg.com/vi/J0w-SlR8V8M/hqdefault.jpg",
+      "summary": "",
+      "videoId": "J0w-SlR8V8M",
+      "date": "2026-09-28T12:00:06.0000000Z"
     }
   ]
 }

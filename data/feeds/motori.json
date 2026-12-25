@@ -1,7 +1,67 @@
 {
   "category": "motori",
-  "updated": "2026-12-25T02:36:54.5148840Z",
+  "updated": "2026-12-25T09:30:31.8995248Z",
   "items": [
+    {
+      "id": "hdmotori:7683b294f828",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Mercedes-AMG, la firma sotto il cofano sopravvive al V8: cosa cambia sulla GT elettrica",
+      "url": "https://www.hdmotori.it/mercedes-amg-firma-motore-elettrico/",
+      "image": null,
+      "summary": "La nuova GT 4 porte elettrica conserva la targhetta firmata tipica delle AMG, ma il nome inciso non appartiene più a chi ha assemblato il motore The post Mercedes-AMG, la firma sotto il cofano sopravvive al V8: cosa c...",
+      "date": "2026-12-25T09:00:41.0000000Z"
+    },
+    {
+      "id": "hdmotori:a06c7789d3cf",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Nissan Qashqai, in Cina si vende ancora il modello del 2013: costa 13.800 euro",
+      "url": "https://www.hdmotori.it/nissan-qashqai-2013-venduta-cina/",
+      "image": null,
+      "summary": "Nissan aggiorna la Qashqai Glory per il mercato cinese: schermi più grandi, sedili ventilati e lo stesso quattro cilindri aspirato a benzina da 2 litri The post Nissan Qashqai, in Cina si vende ancora il modello del 2...",
+      "date": "2026-12-25T08:00:53.0000000Z"
+    },
+    {
+      "id": "vaielettrico:e0c45425d41a",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Flotte PA ancora termiche, Consip mette in gara 450 veicoli elettrici per 18 milioni",
+      "url": "https://www.vaielettrico.it/flotte-pa-ancora-termiche-consip-mette-in-gara-450-veicoli-elettrici-per-18-milioni/",
+      "image": null,
+      "summary": "Consip offre anche l’elettrico. Dai servizi comunali al trasporto di merci e persone, si aprono nuove possibilità per… L'articolo Flotte PA ancora termiche, Consip mette in gara 450 veicoli elettrici per 18 milioni pr...",
+      "date": "2026-12-25T07:31:53.0000000Z"
+    },
+    {
+      "id": "motor1:bda62cf4cdc3",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "I piccoli segreti delle auto che raccontano grandi storie",
+      "url": "https://it.motor1.com/news/819799/easter-egg-design-auto/",
+      "image": "https://cdn.motor1.com/images/mgl/ZnlR3o/s3/i-piccoli-segreti-delle-auto-che-raccontano-grandi-storie.jpg",
+      "summary": "Da Renault a Fiat e Opel, vi porto alla scoperta dei dettagli che i designer nascondono nelle auto, spesso per farci sorridere",
+      "date": "2026-12-25T06:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:6c13b73fb4d2",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Tutti i motori della Porsche Cayenne elettrica",
+      "url": "https://insideevs.it/news/816366/porsche-cayenne-elettrica-motori-batteria/",
+      "image": "https://cdn.motor1.com/images/mgl/P3MmLL/s3/porsche-cayenne-electric-2026-und-porsche-cayenne-turbo-electric-2026.jpg",
+      "summary": "Scopriamo tutti i segreti del powertrain della Porsche di serie più potente di sempre, dai motori alle batterie",
+      "date": "2026-12-25T06:00:00.0000000Z"
+    },
     {
       "id": "hdmotori:d923598e54b1",
       "sourceId": "hdmotori",
@@ -171,30 +231,6 @@
       "date": "2026-12-24T10:03:17.0000000Z"
     },
     {
-      "id": "hdmotori:4f8afb1ee6b9",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "“Trasparenza Mai Vista”: BYD anticipa le regole sul credito al consumo",
-      "url": "https://www.hdmotori.it/byd-findomestic-trasparenza-mai-vista-finanziamenti/",
-      "image": null,
-      "summary": "BYD anticipa la stretta sul credito ai consumatori con Findomestic: dal 25 dicembre scatta Trasparenza Mai Vista, senza ancora dettagli su modelli e tassi. The post “Trasparenza Mai Vista”: BYD anticipa le regole sul ...",
-      "date": "2026-12-24T09:30:23.0000000Z"
-    },
-    {
-      "id": "hdmotori:509231c5cf25",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Audi: via libera in Germania ai test sulla guida autonoma di Livello 4",
-      "url": "https://www.hdmotori.it/audi-germania-guida-autonoma-livello-4/",
-      "image": null,
-      "summary": "L'autorità KBA autorizza le prove su strade e autostrade tedesche fino a 130 km/h per il sistema sviluppato con Cariad. The post Audi: via libera in Germania ai test sulla guida autonoma di Livello 4 appeared first on...",
-      "date": "2026-12-24T08:30:13.0000000Z"
-    },
-    {
       "id": "vaielettrico:aef01dde0ee2",
       "sourceId": "vaielettrico",
       "source": "Vaielettrico",
@@ -231,18 +267,6 @@
       "date": "2026-12-24T06:46:32.0000000Z"
     },
     {
-      "id": "motor1:013410fdfd03",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Come sarà il nuovo SUV di Volvo",
-      "url": "https://it.motor1.com/news/819572/volvo-ex50-render-anticipazioni/",
-      "image": "https://cdn.motor1.com/images/mgl/8A0yKe/s3/volvo-ex50-2027-il-render-di-motor1.com.jpg",
-      "summary": "In arrivo nel 2027, la EX50 si dovrebbe basare sulla piattaforma della EX60, ma sarà più corta. Ecco cosa sappiamo",
-      "date": "2026-12-24T06:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:0f97d2196824",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -252,6 +276,18 @@
       "url": "https://insideevs.it/news/819893/toyota-batterie-stato-solido-2027-2028/",
       "image": "https://cdn.motor1.com/images/mgl/E6YLJ3/s3/toyota-corolla-concept-2026.jpg",
       "summary": "La Casa conferma il debutto delle batterie allo stato solido tra il 2027 e il 2028 e avvia i preparativi per la produzione",
+      "date": "2026-12-24T06:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:013410fdfd03",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Come sarà il nuovo SUV di Volvo",
+      "url": "https://it.motor1.com/news/819572/volvo-ex50-render-anticipazioni/",
+      "image": "https://cdn.motor1.com/images/mgl/8A0yKe/s3/volvo-ex50-2027-il-render-di-motor1.com.jpg",
+      "summary": "In arrivo nel 2027, la EX50 si dovrebbe basare sulla piattaforma della EX60, ma sarà più corta. Ecco cosa sappiamo",
       "date": "2026-12-24T06:00:00.0000000Z"
     },
     {
@@ -303,18 +339,6 @@
       "date": "2026-12-23T16:30:00.0000000Z"
     },
     {
-      "id": "insideevs:77faad9c72b2",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Auto elettriche, c'è chi vola e chi perde terreno in Europa",
-      "url": "https://insideevs.it/news/819887/crescita-vendite-auto-cinesi-europa/",
-      "image": "https://cdn.motor1.com/images/mgl/ojEAVL/s3/auto-elettriche-c-e-chi-vola-e-chi-perde-terreno-in-europa.jpg",
-      "summary": "Nei primi undici mesi dell'anno immatricolate quasi 3,3 milioni di vetture a batteria. A novembre Tesla cresce del 70,7%",
-      "date": "2026-12-23T16:00:00.0000000Z"
-    },
-    {
       "id": "motor1:70068ab5e1a0",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -324,6 +348,18 @@
       "url": "https://it.motor1.com/news/819852/tesla-model-y-dacia-sandero-vendite-auto-europa-2026/",
       "image": "https://cdn.motor1.com/images/mgl/ZnlRJe/s3/dacia-sandero-tesla-model-y-vendite-europa-2026.jpg",
       "summary": "A un mese dalla fine del 2026 Tesla Model Y e Dacia Sandero sono staccate di appena 2.326 immatricolazioni",
+      "date": "2026-12-23T16:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:77faad9c72b2",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Auto elettriche, c'è chi vola e chi perde terreno in Europa",
+      "url": "https://insideevs.it/news/819887/crescita-vendite-auto-cinesi-europa/",
+      "image": "https://cdn.motor1.com/images/mgl/ojEAVL/s3/auto-elettriche-c-e-chi-vola-e-chi-perde-terreno-in-europa.jpg",
+      "summary": "Nei primi undici mesi dell'anno immatricolate quasi 3,3 milioni di vetture a batteria. A novembre Tesla cresce del 70,7%",
       "date": "2026-12-23T16:00:00.0000000Z"
     },
     {
@@ -337,18 +373,6 @@
       "image": "https://cdn.motor1.com/images/mgl/W8My66/s3/fabbrica-auto-byd.jpg",
       "summary": "ANFIA, ANIASA, Motus-E e UNRAE contestano l’assenza di fondi per il settore, l’uso dei 14,4 miliardi e la riforma fiscale da 515 milioni",
       "date": "2026-12-23T15:30:28.0000000Z"
-    },
-    {
-      "id": "motor1:0fb886c2b178",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Bugatti di Michael Schumacher torna all’asta",
-      "url": "https://it.motor1.com/news/819837/bugatti-eb110-michael-schumacher-asta/",
-      "image": "https://cdn.motor1.com/images/mgl/Mk6RlE/s3/bugatti-eb110-michael-schumacher.jpg",
-      "summary": "La EB110 Super Sport gialla di Schumacher conquistò il pilota in pochissimo tempo. E potrebbe valere tantissimo",
-      "date": "2026-12-23T15:00:00.0000000Z"
     },
     {
       "id": "insideevs:b561b7b011c2",
@@ -447,18 +471,6 @@
       "date": "2026-12-23T08:00:00.0000000Z"
     },
     {
-      "id": "vaielettrico:6964f522af70",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "L’ETS aiuta l’elettrico: 2,6 miliardi a Croazia e Olanda, Italia in attesa",
-      "url": "https://www.vaielettrico.it/lets-aiuta-lelettrico-26-miliardi-a-croazia-e-olanda-italia-in-attesa/",
-      "image": null,
-      "summary": "In Italia sull’ETS è in corso una grande battaglia, dal mondo politico a quello imprenditoriale. Eppure, far pagare… L'articolo L’ETS aiuta l’elettrico: 2,6 miliardi a Croazia e Olanda, Italia in attesa proviene da Va...",
-      "date": "2026-12-23T07:32:56.0000000Z"
-    },
-    {
       "id": "insideevs:0f844ffa77a1",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -505,18 +517,6 @@
       "image": "https://cdn.motor1.com/images/mgl/Mk6AZN/s3/byd-denza-z-sets-nurburgring-record.jpg",
       "summary": "La sportiva cinese di BYD percorre i 20,8 km della Nordschleife in 6'50\"964, avvicinandosi al tempo della Porsche 911 GT3 Manthey",
       "date": "2026-12-22T12:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:f8c8c5e264ac",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Auto elettriche, il nuovo comparatore Motus-E ti dice se risparmi davvero",
-      "url": "https://insideevs.it/news/819720/motus-e-comparatore-costi-rifornimento/",
-      "image": "https://cdn.motor1.com/images/mgl/jl81rl/s3/auto-elettriche-il-nuovo-comparatore-motus-e-ti-dice-se-risparmi-davvero.jpg",
-      "summary": "Il simulatore gratuito di Motus-E confronta il costo per 100 km tra auto tradizionali ed elettriche e stima il risparmio annuo",
-      "date": "2026-12-22T11:00:00.0000000Z"
     },
     {
       "id": "motor1:d021258d8390",
