@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-25T16:49:08.3517181Z",
+  "updated": "2026-12-25T21:42:45.9322357Z",
   "items": [
+    {
+      "id": "cybersecurity360:efbf2cf11ed3",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Dora, incidenti informatici: come segnalarli alla Banca d’Italia",
+      "url": "https://www.cybersecurity360.it/legal/dora-incidenti-informatici-come-segnalarli-alla-banca-ditalia/",
+      "image": null,
+      "summary": "La Banca d’Italia ha pubblicato le istruzioni e il modulo per la segnalazione degli incidenti informatici gravi nel quadro di Dora. Dal primo gennaio 2027 l’obbligo si estende agli intermediari dell’articolo 106 del T...",
+      "date": "2026-12-25T19:47:28.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:1192964aa0e8",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Attacco ad A2A a Natale: chiariamo le conseguenze",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/",
+      "image": null,
+      "summary": "Un tentativo di attacco informatico ad A2A ha bloccato sito, area clienti e app dalla Vigilia. Non sono accertati furti di dati o danni alle forniture. Chiariamo punti chiave, distinguendo tra DDoS e intrusione, il co...",
+      "date": "2026-12-25T19:19:03.0000000Z"
+    },
     {
       "id": "cybersecurity360:386d7bb8d31b",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "La sfida della Shadow AI in azienda consiste nell’uso di applicazioni, servizi o agenti automatizzati di intelligenza artificiale al di fuori delle policy approvate e dei sistemi di controllo dell’organizzazione. Ecco...",
       "date": "2026-12-23T10:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:03ca3bbd1035",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber Resilience Act e Cyber Solidarity Act: i decreti italiani",
-      "url": "https://www.cybersecurity360.it/legal/cyber-resilience-act-e-cyber-solidarity-act-i-decreti-italiani/",
-      "image": null,
-      "summary": "Il Governo ha approvato in via definitiva il decreto italiano sul Cyber Resilience Act e in via preliminare quello sulla solidarietà cibernetica: nuovi controlli sui prodotti, risorse per Acn, rete dei Csirt regionali...",
-      "date": "2026-12-23T09:29:59.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:049f63c36b3a",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo",
-      "url": "https://www.cybersecurity360.it/legal/nis2-e-misure-rafforzate-vediamo-se-siamo-giunti-al-traguardo/",
-      "image": null,
-      "summary": "Forse è l'ora di smettere di domandarci quando saremo finalmente conformi alla NIS2 e iniziare a chiederci quando saremo realmente in grado di affrontare ciò per cui la NIS2 è stata concepita. Perché la conformità può...",
-      "date": "2026-12-23T09:00:00.0000000Z"
     }
   ]
 }
