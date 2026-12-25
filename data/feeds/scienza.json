@@ -1,7 +1,19 @@
 {
   "category": "scienza",
-  "updated": "2026-12-24T22:11:57.6905907Z",
+  "updated": "2026-12-25T02:36:54.5448462Z",
   "items": [
+    {
+      "id": "focus:91427ff63985",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Il dinosauro di Clint Eastwood",
+      "url": "https://www.focus.it/cultura/curiosita/il-dinosauro-di-clint-eastwood",
+      "image": "https://www.focus.it/images/2026/12/24/clint-eastwood_w630.jpg?imbypass=true",
+      "summary": "Clint Eastwood non avrà fatto la storia della scienza come quella del cinema, ma lo zampino ce l'ha messo, suo malgrado: chiedete a un dinosauro spagnolo, a un neurone e a quattro macachi.",
+      "date": "2026-12-24T21:00:00.0000000Z"
+    },
     {
       "id": "media-inaf:b5c4122c13e8",
       "sourceId": "media-inaf",
@@ -39,18 +51,6 @@
       "date": "2026-12-24T10:26:25.0000000Z"
     },
     {
-      "id": "focus:5cadd8110118",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Buon Natale... stressante!",
-      "url": "https://www.focus.it/comportamento/psicologia/lo-stress-delle-feste-perche-quasi-9-adulti-su-10-si-sentono-sopraffatti-proprio-a-natale",
-      "image": "https://www.focus.it/images/2026/12/24/natale-che-stress_w630.jpg?imbypass=true",
-      "summary": "Quasi nove adulti statunitensi su dieci dichiarano di vivere situazioni di stress durante le feste: spese eccessive, ricerca dei regali e dinamiche familiari sono le cause principali, ma per molti il gioco vale ancora...",
-      "date": "2026-12-24T10:00:00.0000000Z"
-    },
-    {
       "id": "focus:398a39df48cf",
       "sourceId": "focus",
       "source": "Focus",
@@ -60,6 +60,18 @@
       "url": "https://www.focus.it/scienza/salute/cenare-in-famiglia-protegge-i-giovani-dall-alcol-a-una-condizione",
       "image": "https://www.focus.it/images/2026/12/22/cena-di-natale_w630.jpg?imbypass=true",
       "summary": "Condividere i pasti in famiglia in un clima sereno protegge gli adolescenti dall'abuso di alcol, ma solo se i genitori non si ubriacano (nemmeno una volta).",
+      "date": "2026-12-24T10:00:00.0000000Z"
+    },
+    {
+      "id": "focus:5cadd8110118",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Buon Natale... stressante!",
+      "url": "https://www.focus.it/comportamento/psicologia/lo-stress-delle-feste-perche-quasi-9-adulti-su-10-si-sentono-sopraffatti-proprio-a-natale",
+      "image": "https://www.focus.it/images/2026/12/24/natale-che-stress_w630.jpg?imbypass=true",
+      "summary": "Quasi nove adulti statunitensi su dieci dichiarano di vivere situazioni di stress durante le feste: spese eccessive, ricerca dei regali e dinamiche familiari sono le cause principali, ma per molti il gioco vale ancora...",
       "date": "2026-12-24T10:00:00.0000000Z"
     },
     {
@@ -295,18 +307,6 @@
       "summary": "",
       "videoId": "4-K2f2nm6WY",
       "date": "2026-12-22T12:00:17.0000000Z"
-    },
-    {
-      "id": "focus:29b3c92c6d44",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Si può ricongelare un alimento dopo averlo cotto?",
-      "url": "https://www.focus.it/scienza/salute/si-puo-ricongelare-il-cibo-dopo-averlo-scongelato-e-cotto-le-regole-per-conservare-gli-avanzi-delle-feste",
-      "image": "https://www.focus.it/images/2026/12/22/cibo-congelato_w630.jpg?imbypass=true",
-      "summary": "Secondo l'Istituto Superiore di Sanità un alimento precedentemente congelato può essere nuovamente congelato dopo la cottura, purché sia stato scongelato, cucinato e conservato correttamente.",
-      "date": "2026-12-22T12:00:00.0000000Z"
     },
     {
       "id": "media-inaf:93c8932d6b1d",
