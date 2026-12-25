@@ -1,6 +1,6 @@
 {
   "category": "energia",
-  "updated": "2026-12-25T09:30:31.8899223Z",
+  "updated": "2026-12-25T16:49:08.3945109Z",
   "items": [
     {
       "id": "qualenergia:c806b8589e7b",
@@ -13,6 +13,18 @@
       "image": null,
       "summary": "SOMMARIO Rinnovabili elettriche: dati giornalieri, settimanali, mensili Prezzo unico nazionale (PUN) ed esteri Prezzi petrolio e gas Prezzi CO2 e certificati bianchi Potenza rinnovabile elettrica Mercato fotovoltaico ...",
       "date": "2026-12-25T05:15:00.0000000Z"
+    },
+    {
+      "id": "qualenergia:db82419f50df",
+      "sourceId": "qualenergia",
+      "source": "QualEnergia",
+      "platform": "rss",
+      "category": "energia",
+      "title": "Impianti fino a 1 MW, pubblicate le nuove tariffe del Fer X",
+      "url": "https://www.qualenergia.it/pro/articoli-pro/fer-x-nuove-tariffe-impianti-fino-1-mw/",
+      "image": null,
+      "summary": "Definiti finalmente anche i prezzi di aggiudicazione del Fer X a regime per gli impianti fino a 1 MW, che accedono agli incentivi senza passare per le aste. Passata di quasi due mesi la scadenza del 5 novembre imposta...",
+      "date": "2026-12-24T17:00:37.0000000Z"
     },
     {
       "id": "qualenergia:6db323591a4b",
@@ -133,18 +145,6 @@
       "image": null,
       "summary": "Il calo previsto delle nuove installazioni fotovoltaiche, le nuove frontiere delle batterie allo stato solido, la crescita della domanda globale di inverter, le incertezze dell’eolico offshore, le vendite in aumento d...",
       "date": "2026-12-23T09:30:40.0000000Z"
-    },
-    {
-      "id": "qualenergia:28111f30606d",
-      "sourceId": "qualenergia",
-      "source": "QualEnergia",
-      "platform": "rss",
-      "category": "energia",
-      "title": "Data center, le Linee guida nazionali inviate alla Conferenza Unificata",
-      "url": "https://www.qualenergia.it/pro/articoli-pro/data-center-linee-guida-nazionali-inviate-conferenza-unificata/",
-      "image": null,
-      "summary": "Il ministero delle Imprese e del Made in Italy ha trasmesso il 22 dicembre alla Conferenza Unificata il testo delle Linee guida nazionali sui data center. Il documento, spiega una nota del Mimit, fissa criteri uniform...",
-      "date": "2026-12-23T09:15:58.0000000Z"
     }
   ]
 }

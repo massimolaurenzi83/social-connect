@@ -1,7 +1,43 @@
 {
   "category": "motori",
-  "updated": "2026-12-25T09:30:31.8995248Z",
+  "updated": "2026-12-25T16:49:08.3719691Z",
   "items": [
+    {
+      "id": "motor1:7b8367cec355",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Ferrari 12Cilindri Spider, la prova immersiva in prima persona",
+      "url": "https://it.motor1.com/reviews/819566/ferrari-12cilindri-spider-video-pov/",
+      "image": "https://cdn.motor1.com/images/mgl/ojEAXq/s3/ferrari-12cilindri-spider-la-prova-immersiva-in-prima-persona.jpg",
+      "summary": "830 CV, un V12 aspirato senza elettrificazione e il piacere di guidare a cielo aperto: ecco la Ferrari 12Cilindri Spider",
+      "date": "2026-12-25T16:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:6dc7d2558fa1",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Bentley 2027, tutte le novità in arrivo",
+      "url": "https://it.motor1.com/news/819888/bentley-2027-novita-modelli-prezzi/",
+      "image": "https://cdn.motor1.com/images/mgl/3WBbPR/s3/bentley-novita-2027.jpg",
+      "summary": "Debutta la Bentley Torcal, prima elettrica della Casa inglese nonché modello più potente mai creato",
+      "date": "2026-12-25T14:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:6f2e3a5f90b1",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La slitta di Babbo Natale VS la scopa della Befana",
+      "url": "https://it.motor1.com/news/819775/slitta-babbo-natale-befana-scopa/",
+      "image": "https://cdn.motor1.com/images/mgl/JO6RpX/s3/la-slitta-di-babbo-natale-vs-la-scopa-della-befana.jpg",
+      "summary": "Un V8 \"naturale\" contro una scopa elettrica con architettura a 800 Volt. Due mezzi e una sola missione: consegnare regali in una notte",
+      "date": "2026-12-25T12:00:00.0000000Z"
+    },
     {
       "id": "hdmotori:7683b294f828",
       "sourceId": "hdmotori",
@@ -39,18 +75,6 @@
       "date": "2026-12-25T07:31:53.0000000Z"
     },
     {
-      "id": "motor1:bda62cf4cdc3",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "I piccoli segreti delle auto che raccontano grandi storie",
-      "url": "https://it.motor1.com/news/819799/easter-egg-design-auto/",
-      "image": "https://cdn.motor1.com/images/mgl/ZnlR3o/s3/i-piccoli-segreti-delle-auto-che-raccontano-grandi-storie.jpg",
-      "summary": "Da Renault a Fiat e Opel, vi porto alla scoperta dei dettagli che i designer nascondono nelle auto, spesso per farci sorridere",
-      "date": "2026-12-25T06:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:6c13b73fb4d2",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -60,6 +84,18 @@
       "url": "https://insideevs.it/news/816366/porsche-cayenne-elettrica-motori-batteria/",
       "image": "https://cdn.motor1.com/images/mgl/P3MmLL/s3/porsche-cayenne-electric-2026-und-porsche-cayenne-turbo-electric-2026.jpg",
       "summary": "Scopriamo tutti i segreti del powertrain della Porsche di serie più potente di sempre, dai motori alle batterie",
+      "date": "2026-12-25T06:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:bda62cf4cdc3",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "I piccoli segreti delle auto che raccontano grandi storie",
+      "url": "https://it.motor1.com/news/819799/easter-egg-design-auto/",
+      "image": "https://cdn.motor1.com/images/mgl/ZnlR3o/s3/i-piccoli-segreti-delle-auto-che-raccontano-grandi-storie.jpg",
+      "summary": "Da Renault a Fiat e Opel, vi porto alla scoperta dei dettagli che i designer nascondono nelle auto, spesso per farci sorridere",
       "date": "2026-12-25T06:00:00.0000000Z"
     },
     {
@@ -267,18 +303,6 @@
       "date": "2026-12-24T06:46:32.0000000Z"
     },
     {
-      "id": "insideevs:0f97d2196824",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Toyota, le batterie allo stato solido entrano nella fase di industrializzazione",
-      "url": "https://insideevs.it/news/819893/toyota-batterie-stato-solido-2027-2028/",
-      "image": "https://cdn.motor1.com/images/mgl/E6YLJ3/s3/toyota-corolla-concept-2026.jpg",
-      "summary": "La Casa conferma il debutto delle batterie allo stato solido tra il 2027 e il 2028 e avvia i preparativi per la produzione",
-      "date": "2026-12-24T06:00:00.0000000Z"
-    },
-    {
       "id": "motor1:013410fdfd03",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -288,6 +312,18 @@
       "url": "https://it.motor1.com/news/819572/volvo-ex50-render-anticipazioni/",
       "image": "https://cdn.motor1.com/images/mgl/8A0yKe/s3/volvo-ex50-2027-il-render-di-motor1.com.jpg",
       "summary": "In arrivo nel 2027, la EX50 si dovrebbe basare sulla piattaforma della EX60, ma sarà più corta. Ecco cosa sappiamo",
+      "date": "2026-12-24T06:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:0f97d2196824",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Toyota, le batterie allo stato solido entrano nella fase di industrializzazione",
+      "url": "https://insideevs.it/news/819893/toyota-batterie-stato-solido-2027-2028/",
+      "image": "https://cdn.motor1.com/images/mgl/E6YLJ3/s3/toyota-corolla-concept-2026.jpg",
+      "summary": "La Casa conferma il debutto delle batterie allo stato solido tra il 2027 e il 2028 e avvia i preparativi per la produzione",
       "date": "2026-12-24T06:00:00.0000000Z"
     },
     {
@@ -327,30 +363,6 @@
       "date": "2026-12-23T16:31:17.0000000Z"
     },
     {
-      "id": "motor1:65b23c7c86ce",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Omoda 4 con motore da 218 CV è pronta per l'Europa",
-      "url": "https://it.motor1.com/news/819937/omoda-4-ev-debutto-informazioni-prezzo/",
-      "image": "https://cdn.motor1.com/images/mgl/L36RpQ/s3/omoda-4-ev.jpg",
-      "summary": "L'Omoda 4 EV debutta al Salone di Bruxelles 2027 con motore da 160 kW e batteria da 67 kWh",
-      "date": "2026-12-23T16:30:00.0000000Z"
-    },
-    {
-      "id": "motor1:70068ab5e1a0",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Quale sarà l'auto più venduta in Europa nel 2026?",
-      "url": "https://it.motor1.com/news/819852/tesla-model-y-dacia-sandero-vendite-auto-europa-2026/",
-      "image": "https://cdn.motor1.com/images/mgl/ZnlRJe/s3/dacia-sandero-tesla-model-y-vendite-europa-2026.jpg",
-      "summary": "A un mese dalla fine del 2026 Tesla Model Y e Dacia Sandero sono staccate di appena 2.326 immatricolazioni",
-      "date": "2026-12-23T16:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:77faad9c72b2",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -361,18 +373,6 @@
       "image": "https://cdn.motor1.com/images/mgl/ojEAVL/s3/auto-elettriche-c-e-chi-vola-e-chi-perde-terreno-in-europa.jpg",
       "summary": "Nei primi undici mesi dell'anno immatricolate quasi 3,3 milioni di vetture a batteria. A novembre Tesla cresce del 70,7%",
       "date": "2026-12-23T16:00:00.0000000Z"
-    },
-    {
-      "id": "motor1:ede3cdf523bb",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Così la legge di bilancio si è dimenticata dell'auto",
-      "url": "https://it.motor1.com/news/819936/allarme-associazioni-automotive-legge-bilancio-2027/",
-      "image": "https://cdn.motor1.com/images/mgl/W8My66/s3/fabbrica-auto-byd.jpg",
-      "summary": "ANFIA, ANIASA, Motus-E e UNRAE contestano l’assenza di fondi per il settore, l’uso dei 14,4 miliardi e la riforma fiscale da 515 milioni",
-      "date": "2026-12-23T15:30:28.0000000Z"
     },
     {
       "id": "insideevs:b561b7b011c2",

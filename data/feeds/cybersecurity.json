@@ -1,7 +1,19 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-25T09:30:31.9216375Z",
+  "updated": "2026-12-25T16:49:08.3517181Z",
   "items": [
+    {
+      "id": "cybersecurity360:386d7bb8d31b",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/avast-antivirus-sconti-60-per-cento-protezione-dispositivi/",
+      "image": null,
+      "summary": "Avast propone sconti fino al 60% sul primo anno per le sue soluzioni di sicurezza. I pacchetti proteggono fino a 10 dispositivi e includono strumenti contro malware, ransomware, phishing e truffe online. L'offerta com...",
+      "date": "2026-12-25T09:24:38.0000000Z"
+    },
     {
       "id": "cybersecurity360:2e6962dc66ec",
       "sourceId": "cybersecurity360",
@@ -109,18 +121,6 @@
       "image": null,
       "summary": "Forse è l'ora di smettere di domandarci quando saremo finalmente conformi alla NIS2 e iniziare a chiederci quando saremo realmente in grado di affrontare ciò per cui la NIS2 è stata concepita. Perché la conformità può...",
       "date": "2026-12-23T09:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:3d9aaaa525e0",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/devsecops-e-ai-come-ridurre-i-falsi-positivi-nellanalisi-di-sicurezza-del-codice/",
-      "image": null,
-      "summary": "Il problema della sicurezza del codice non è trovare più vulnerabilità, ma capire quali meritano attenzione. L'integrazione tra SAST e LLM propone un cambio di paradigma per il DevSecOps: utilizzare l'AI per ridurre i...",
-      "date": "2026-12-23T08:00:00.0000000Z"
     }
   ]
 }
