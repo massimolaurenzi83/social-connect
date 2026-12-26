@@ -1,7 +1,79 @@
 {
   "category": "motori",
-  "updated": "2026-12-26T07:52:23.6656137Z",
+  "updated": "2026-12-26T14:36:44.8809225Z",
   "items": [
+    {
+      "id": "motor1:0c43498be19f",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Renault Captur, tutti i prezzi e gli allestimenti",
+      "url": "https://it.motor1.com/news/816363/renault-captur-prezzi-allestimenti-motori/",
+      "image": "https://cdn.motor1.com/images/mgl/lE212J/s3/renault-captur-restyling-la-prova-di-motor1.com.jpg",
+      "summary": "Infotainment con Google integrato, dettagli Alpine e tre motorizzazioni: scopriamo cosa offrono le diverse versioni della Captur",
+      "date": "2026-12-26T14:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:e0d8d3f97557",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Bugatti EB110 Super Sport di Schumacher all’asta: stima 7-8 milioni",
+      "url": "https://www.hdmotori.it/bugatti-eb110-super-sport-schumacher-asta-parigi/",
+      "image": null,
+      "summary": "La Bugatti EB110 Super Sport del 1994 appartenuta a Michael Schumacher va all'asta da RM Sotheby's a Parigi il 3 febbraio: ecco la storia e la stima milionaria. The post Bugatti EB110 Super Sport di Schumacher all’ast...",
+      "date": "2026-12-26T13:00:47.0000000Z"
+    },
+    {
+      "id": "motor1:fac17befec4a",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Guidare una Jaguar XKR con la mitragliatrice? Fatto!",
+      "url": "https://it.motor1.com/reviews/820076/jaguar-xkr-007-armi-zao/",
+      "image": "https://cdn.motor1.com/images/mgl/P3VxnX/s3/guidare-una-jaguar-xkr-con-la-mitragliatrice-fatto.jpg",
+      "summary": "Razzi, missili e un V8 sovralimentato: con Subito Motori ho guidato la XKR di Zao, il nemico di James Bond ne “La morte può attendere”",
+      "date": "2026-12-26T11:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:66b913a50db5",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Finisce l’alleanza tra Honda e GM: cos’è successo dopo quasi 30 anni",
+      "url": "https://www.hdmotori.it/finisce-alleanza-honda-gm/",
+      "image": null,
+      "summary": "Dopo il fallimento del progetto sulle elettriche economiche, Honda interrompe le collaborazioni con GM e punta soprattutto sulle motorizzazioni ibride The post Finisce l’alleanza tra Honda e GM: cos’è successo dopo qu...",
+      "date": "2026-12-26T10:00:59.0000000Z"
+    },
+    {
+      "id": "vaielettrico:f5ca3e530d93",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Tesla da record, accelerazioni super, BYD…/ Settimana flash",
+      "url": "https://www.vaielettrico.it/tesla-da-record-gara-di-accelerazione-byd-settimana-flash/",
+      "image": null,
+      "summary": "Tesla da record, un milione di km – Le elettriche con la migliore accelerazione – Nomina in BYD… L'articolo Tesla da record, accelerazioni super, BYD…/ Settimana flash proviene da Vaielettrico .",
+      "date": "2026-12-26T09:32:29.0000000Z"
+    },
+    {
+      "id": "hdmotori:89a2a7586684",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La prima kei car ibrida è di Daihatsu: come funziona la nuova tecnologia",
+      "url": "https://www.hdmotori.it/daihatsu-prima-kei-car-ibrida/",
+      "image": null,
+      "summary": "Il nuovo sistema e-Smart Hybrid debutta sulle piccole giapponesi: promette consumi ridotti, fino a 1.000 km di autonomia e nessuna ricarica alla presa The post La prima kei car ibrida è di Daihatsu: come funziona la n...",
+      "date": "2026-12-26T08:00:30.0000000Z"
+    },
     {
       "id": "vaielettrico:908a56797363",
       "sourceId": "vaielettrico",
@@ -27,18 +99,6 @@
       "date": "2026-12-26T06:19:20.0000000Z"
     },
     {
-      "id": "insideevs:6713e4e316e1",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Mercedes-AMG elettrica che vuole farti dimenticare il V8",
-      "url": "https://insideevs.it/reviews/819733/mercedes-amg-gt-la-prova/",
-      "image": "https://cdn.motor1.com/images/mgl/JO6R2M/s3/2027-mercedes-amg-gt-electric.jpg",
-      "summary": "Oltre 1.100 CV, ricarica a 600 kW e tecnologia derivata dalla Formula 1. L'abbiamo guidata sul circuito di Austin",
-      "date": "2026-12-26T06:00:00.0000000Z"
-    },
-    {
       "id": "motor1:760437e56c7d",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -48,6 +108,18 @@
       "url": "https://it.motor1.com/news/814033/suzuki-hayabusa-concept-storia/",
       "image": "https://cdn.motor1.com/images/mgl/6ZOXeZ/s3/suzuki-hayabusa-prototype-2002.jpg",
       "summary": "Nel 2002 Suzuki Sport presenta una delle sportive più folli della sua storia, con un motore da moto e ali di gabbiano",
+      "date": "2026-12-26T06:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:6713e4e316e1",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La Mercedes-AMG elettrica che vuole farti dimenticare il V8",
+      "url": "https://insideevs.it/reviews/819733/mercedes-amg-gt-la-prova/",
+      "image": "https://cdn.motor1.com/images/mgl/JO6R2M/s3/2027-mercedes-amg-gt-electric.jpg",
+      "summary": "Oltre 1.100 CV, ricarica a 600 kW e tecnologia derivata dalla Formula 1. L'abbiamo guidata sul circuito di Austin",
       "date": "2026-12-26T06:00:00.0000000Z"
     },
     {
@@ -243,18 +315,6 @@
       "date": "2026-12-24T14:00:00.0000000Z"
     },
     {
-      "id": "hdmotori:a0e242049118",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Noleggio a lungo termine per privati: la formula REVEL con i servizi inclusi",
-      "url": "https://www.hdmotori.it/noleggio-a-lungo-termine-privati-formula-revel-servizi-inclusi/",
-      "image": null,
-      "summary": "Nessun anticipo e un canone mensile con assicurazione, manutenzione e assistenza incluse: ecco come funziona il noleggio REVEL The post Noleggio a lungo termine per privati: la formula REVEL con i servizi inclusi appe...",
-      "date": "2026-12-24T13:00:40.0000000Z"
-    },
-    {
       "id": "motor1:c009fe4bf7ce",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -277,30 +337,6 @@
       "image": "https://cdn.motor1.com/images/mgl/8A0bOq/s3/xpeng-novita-2027.jpg",
       "summary": "La Casa cinese pronta con 4 nuovi modelli per il 2027. E c'è anche una berlina",
       "date": "2026-12-24T12:00:00.0000000Z"
-    },
-    {
-      "id": "hdmotori:56b61c2a3ebe",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Una inedita Lamborghini Countach off-road nel nuovo ‘Jumanji: Open World’",
-      "url": "https://www.hdmotori.it/lamborghini-countach-jumanji-open-world-set/",
-      "image": null,
-      "summary": "Uno scatto Instagram di Lamborghini svela la Countach rossa con fari sul tetto sul set del nuovo film di Jumanji accanto a The Rock, Karen Gillan e un treno in corsa. The post Una inedita Lamborghini Countach off-road...",
-      "date": "2026-12-24T11:30:32.0000000Z"
-    },
-    {
-      "id": "hdmotori:ac54b4cd5c54",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "SC01: al via gli ordini da 75.000 euro, ma il prezzo scende giorno dopo giorno",
-      "url": "https://www.hdmotori.it/sc01-ordini-prezzo/",
-      "image": null,
-      "summary": "FIPA apre gli ordini della SC01, coupé elettrica da 435 CV con sospensioni push-rod: 100 Launch Edition con prezzo in calo fino a 60.000 euro il 9 gennaio 2027. The post SC01: al via gli ordini da 75.000 euro, ma il p...",
-      "date": "2026-12-24T10:30:48.0000000Z"
     },
     {
       "id": "motor1:eb0e6b355e93",
@@ -339,18 +375,6 @@
       "date": "2026-12-24T08:11:30.0000000Z"
     },
     {
-      "id": "motor1:05ef08b85d66",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Il van di Scooby-Doo rinasce come un Volkswagen Microbus",
-      "url": "https://it.motor1.com/news/819556/volkswagen-microbus-mystery-machine-asta/",
-      "image": "https://cdn.motor1.com/images/mgl/g427l8/s3/volkswagen-type-2-21-window-microbus-mystery-machine-custom-1967.jpg",
-      "summary": "Questo Microbus del 1967 rende omaggio alla Mystery Machine: il restauro è costato più di 100.000 dollari",
-      "date": "2026-12-24T08:00:00.0000000Z"
-    },
-    {
       "id": "vaielettrico:f03edd89003f",
       "sourceId": "vaielettrico",
       "source": "Vaielettrico",
@@ -372,18 +396,6 @@
       "url": "https://insideevs.it/news/819893/toyota-batterie-stato-solido-2027-2028/",
       "image": "https://cdn.motor1.com/images/mgl/E6YLJ3/s3/toyota-corolla-concept-2026.jpg",
       "summary": "La Casa conferma il debutto delle batterie allo stato solido tra il 2027 e il 2028 e avvia i preparativi per la produzione",
-      "date": "2026-12-24T06:00:00.0000000Z"
-    },
-    {
-      "id": "motor1:013410fdfd03",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Come sarà il nuovo SUV di Volvo",
-      "url": "https://it.motor1.com/news/819572/volvo-ex50-render-anticipazioni/",
-      "image": "https://cdn.motor1.com/images/mgl/8A0yKe/s3/volvo-ex50-2027-il-render-di-motor1.com.jpg",
-      "summary": "In arrivo nel 2027, la EX50 si dovrebbe basare sulla piattaforma della EX60, ma sarà più corta. Ecco cosa sappiamo",
       "date": "2026-12-24T06:00:00.0000000Z"
     },
     {
@@ -433,18 +445,6 @@
       "image": "https://cdn.motor1.com/images/mgl/MkgRxw/s3/geely-e5-2026-im-test.jpg",
       "summary": "Il gruppo cinese rileverà il 75% dello stabilimento Volvo di Gand, che diventerà un polo produttivo per più marchi del gruppo",
       "date": "2026-12-23T14:30:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:8a1c176c0428",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Addio alla BMW i4 (con due interrogativi)",
-      "url": "https://www.vaielettrico.it/addio-alla-bmw-i4-con-due-interrogativi/",
-      "image": null,
-      "summary": "Addio alla BMW i4: l’arrivo della i3 ha indotto la marca bavarese a una mossa largamente attesa. Ma… L'articolo Addio alla BMW i4 (con due interrogativi) proviene da Vaielettrico .",
-      "date": "2026-12-23T14:27:58.0000000Z"
     },
     {
       "id": "insideevs:ab427a66f24d",

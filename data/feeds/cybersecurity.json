@@ -1,7 +1,19 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-26T07:52:23.6604571Z",
+  "updated": "2026-12-26T14:36:44.8952944Z",
   "items": [
+    {
+      "id": "cybersecurity360:3b51dc2ff3fc",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Attacco informatico a Nexi: perché il furto dei CVV è rilevante",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-informatico-a-nexi-perche-il-furto-dei-cvv-e-rilevante/",
+      "image": null,
+      "summary": "L'attacco informatico a Nexi ha coinvolto dati di carte relativi a circa 42 mila transazioni, anche i codici di sicurezza (CVV) in alcuni casi. Il gruppo riferisce di aver contenuto l'incidente, ma restano da chiarire...",
+      "date": "2026-12-26T09:32:23.0000000Z"
+    },
     {
       "id": "cybersecurity360:efbf2cf11ed3",
       "sourceId": "cybersecurity360",
@@ -109,18 +121,6 @@
       "image": null,
       "summary": "Il Consiglio dei ministri ha approvato il decreto italiano sul Cyber Resilience Act e, in via preliminare, quello sul Cyber Solidarity Act: autorità designate, sanzioni per i fabbricanti, scadenze europee e il nodo de...",
       "date": "2026-12-23T10:33:17.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:560ca2391e2c",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Shadow AI: il rischio più pericoloso legato all’AI è già in azienda",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/shadow-ai-il-rischio-piu-pericoloso-legato-allai-e-gia-in-azienda/",
-      "image": null,
-      "summary": "La sfida della Shadow AI in azienda consiste nell’uso di applicazioni, servizi o agenti automatizzati di intelligenza artificiale al di fuori delle policy approvate e dei sistemi di controllo dell’organizzazione. Ecco...",
-      "date": "2026-12-23T10:00:00.0000000Z"
     }
   ]
 }
