@@ -1,7 +1,19 @@
 {
   "category": "libri",
-  "updated": "2026-12-26T14:36:44.8908641Z",
+  "updated": "2026-12-26T19:06:09.8202939Z",
   "items": [
+    {
+      "id": "illibraio:dc6ec5542d34",
+      "sourceId": "illibraio",
+      "source": "Il Libraio",
+      "platform": "rss",
+      "category": "libri",
+      "title": "In anteprima 55 libri d’esordio italiani di cui si parlerà nel 2027",
+      "url": "https://www.illibraio.it/news/editoria/scrittrici-scrittori-esordienti-2027-1513371/",
+      "image": null,
+      "summary": "Quali saranno le scrittrici e gli scrittori all'esordio nel corso del 2027? Quali i debutti più attesi nella narrativa italiana? Il nostro speciale, con tante nuove voci letterarie in anteprima da scoprire Leggi l'art...",
+      "date": "2026-12-26T02:18:52.0000000Z"
+    },
     {
       "id": "illibraio:e6d852951980",
       "sourceId": "illibraio",
@@ -97,18 +109,6 @@
       "image": null,
       "summary": "Tra film e libri, il Natale si trasforma in un rifugio di storie d'amore prevedibili, ma irresistibili. Errori che intrecciano destini, diari che uniscono cuori, incontri magici in caffetterie innevate o sugli sci: og...",
       "date": "2026-12-24T14:48:44.0000000Z"
-    },
-    {
-      "id": "illibraio:96c989fde473",
-      "sourceId": "illibraio",
-      "source": "Il Libraio",
-      "platform": "rss",
-      "category": "libri",
-      "title": "25 poeti italiani del Novecento da leggere assolutamente",
-      "url": "https://www.illibraio.it/news/storie/poeti-italiani-novecento-1391025/",
-      "image": null,
-      "summary": "Una selezione delle opere di 25 poetesse e poeti italiani del Novecento, appartenenti a diverse correnti artistiche: dal futurismo al simbolismo, passando per l'ermetismo e le neoavanguardie. Un viaggio tra i versi di...",
-      "date": "2026-12-24T14:47:59.0000000Z"
     }
   ]
 }
