@@ -1,7 +1,19 @@
 {
   "category": "cronaca",
-  "updated": "2026-12-27T01:59:38.5310139Z",
+  "updated": "2026-12-27T08:39:17.4471323Z",
   "items": [
+    {
+      "id": "ansa-cronaca:8a152d5ed914",
+      "sourceId": "ansa-cronaca",
+      "source": "ANSA Cronaca",
+      "platform": "rss",
+      "category": "cronaca",
+      "title": "#AccadeOggi",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
+      "image": null,
+      "summary": "I principali avvenimenti previsti per la giornata",
+      "date": "2026-12-27T07:14:22.0000000Z"
+    },
     {
       "id": "ansa-cronaca:a5570375eb46",
       "sourceId": "ansa-cronaca",
@@ -121,18 +133,6 @@
       "image": null,
       "summary": "Eseguita l'autopsia, la 22enne morta per shock emorragico, più di 6 coltellate",
       "date": "2026-12-26T16:13:40.0000000Z"
-    },
-    {
-      "id": "ansa-cronaca:dc935f78e42b",
-      "sourceId": "ansa-cronaca",
-      "source": "ANSA Cronaca",
-      "platform": "rss",
-      "category": "cronaca",
-      "title": "Aumentano i casi di Covid, i ricoveri ospedalieri in crescita del 10%",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/ricoveri-ospedalieri-per-il-covid-in-aumento-toccano-il-10_92d4b01a-47f3-4f23-ab03-25be0cc437ab.html",
-      "image": null,
-      "summary": "Allerta internisti. Iss, 740mila casi da inizio stagione contro 625mila di influenza",
-      "date": "2026-12-26T15:59:40.0000000Z"
     },
     {
       "id": "ansa-cronaca:93b3eec408fe",
