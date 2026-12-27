@@ -1,7 +1,175 @@
 {
   "category": "tecnologia",
-  "updated": "2026-12-27T15:40:36.1383313Z",
+  "updated": "2026-12-27T20:03:25.9778623Z",
   "items": [
+    {
+      "id": "tomshw:8149235a53a3",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "De'Longhi Magnifica Evo Next a 499,90€, il latte del cappuccino lo monta lei",
+      "url": "https://www.tomshw.it/altro/delonghi-magnifica-evo-next-a-49990eur-il-latte-del-cappuccino-lo-monta-lei",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131922/tomshw-offer-2504980.png",
+      "summary": "De'Longhi Magnifica Evo Next costa 499,90€ su Amazon, con uno sconto del 9% sui 549,90€ di listino e un risparmio di 50€. La caraffa LatteCrema Hot monta automaticamente il latte, per chi vuole prepar...",
+      "date": "2026-12-27T19:48:00.0000000Z"
+    },
+    {
+      "id": "tomshw:eea7007dddf0",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Windows 11: touchpad fermo dopo la sospensione, che fare",
+      "url": "https://www.tomshw.it/hardware/touchpad-bloccato-dopo-sospensione-windows-11",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130775/cover.png",
+      "summary": "Se il touchpad non funziona dopo la sospensione di Windows 11, usa la tastiera per aprire Gestione dispositivi prima di riavviare. Se hai già un mouse, collegalo direttamente al portatile quando ti se...",
+      "date": "2026-12-27T19:00:00.0000000Z"
+    },
+    {
+      "id": "tomshw:d895123f57b9",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "I malware ora passano attraverso le skills dell'AI",
+      "url": "https://www.tomshw.it/altro/skill-malevole-rubano-password-se-lagente-ha-accesso",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131684/approfondimenti-weekend-cover-2499838.png",
+      "summary": "Una skill malevola su skills.sh può rubare password quando l’agente IA legge le sue istruzioni e avvia un programma che accede ai dati personali. Il file di testo indica che cosa fare. L’agente mette...",
+      "date": "2026-12-27T19:00:00.0000000Z"
+    },
+    {
+      "id": "tomshw:96ad13c1fab9",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Jackery Explorer 1000 Plus v2 a 799€: il backup per PC, router e campeggio",
+      "url": "https://www.tomshw.it/altro/jackery-explorer-1000-plus-v2-a-799eur-il-backup-per-pc-router-e-campeggio",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131921/tomshw-offer-2504934.png",
+      "summary": "Jackery Explorer 1000 Plus v2 costa 799€ su Amazon e offre una riserva di energia per casa e campeggio. La funzione UPS con commutazione entro 10 ms la rende particolarmente interessante per mantenere...",
+      "date": "2026-12-27T18:48:00.0000000Z"
+    },
+    {
+      "id": "tomshw:4bd48083cc63",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Rowenta X-Clean 12 aspira e lava a 459,98€, poi il rullo si pulisce da solo",
+      "url": "https://www.tomshw.it/altro/rowenta-x-clean-12-aspira-e-lava-a-45998eur-poi-il-rullo-si-pulisce-da-solo",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131920/tomshw-offer-2504910.png",
+      "summary": "A 459,98€ su Amazon, Rowenta X-Clean 12 aspira e lava i pavimenti, con il 23% di sconto sui 599,99€ di listino. La tecnologia Clean Cut contrasta i grovigli di peli e capelli, mentre l’autopulizia del...",
+      "date": "2026-12-27T18:18:00.0000000Z"
+    },
+    {
+      "id": "tomshw:9353c75293fb",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Haier M90 al -55%, un affare per giocare su un 55\" Mini LED",
+      "url": "https://www.tomshw.it/altro/haier-m90-al-55-un-affare-per-giocare-su-un-55-mini-led",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131919/tomshw-offer-2504901.png",
+      "summary": "Haier M90 costa 499€ su Amazon, con uno sconto del 55% sul listino di 1.099€. Il televisore da 55 pollici abbina Mini LED 4K e pannello a 144 Hz nativi, una combinazione interessante per alternare cin...",
+      "date": "2026-12-27T17:48:00.0000000Z"
+    },
+    {
+      "id": "tomshw:d336ada81187",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Garmin Fenix 9 vs Garmin Fenix 8: quale scegliere?",
+      "url": "https://www.tomshw.it/altro/garmin-fenix-9-vs-garmin-fenix-8-quale-scegliere",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/130762/garmin-fenix-9-vs-garmin-fenix-8-quale-scegliere.png",
+      "summary": "Garmin Fenix 9 ha più spazio per la cartografia, mappe più rapide da scorrere e un AMOLED più luminoso. Entrambi offrono mappe integrate, Garmin Pay e torcia LED. Il nuovo ha senso per chi esplora spe...",
+      "date": "2026-12-27T17:00:00.0000000Z"
+    },
+    {
+      "id": "hdblog:e205df254a90",
+      "sourceId": "hdblog",
+      "source": "HDblog",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Fallout 4 è stato decompilato al 100%, fioccano già le mod con RT e DLSS",
+      "url": "https://www.hdblog.it/windows/articoli/n681357/fallout-4-decompilato-modding-ai-dlss-ray-tracing/",
+      "image": null,
+      "summary": "Framerate raddoppiato grazie a DLSS e DirectX 12.",
+      "date": "2026-12-27T16:25:00.0000000Z"
+    },
+    {
+      "id": "tomshw:d440651e4e5a",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Elgato Facecam MK.2 e Stream Deck Mini, gestisci le dirette dai tasti a 159,98€",
+      "url": "https://www.tomshw.it/hardware/elgato-facecam-mk2-e-stream-deck-mini-gestisci-le-dirette-dai-tasti-a-15998eur",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131918/tomshw-offer-2504818.png",
+      "summary": "Elgato Facecam MK.2 + Stream Deck Mini a 159,98€ su Amazon riunisce una webcam Full HD e una pulsantiera per gestire zoom, esposizione ed effetti durante streaming e videochiamate su Mac e PC. Puoi in...",
+      "date": "2026-12-27T16:19:00.0000000Z"
+    },
+    {
+      "id": "tomshw:f4b9c992907e",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "OnePlus Watch Lite in offerta: 102,08€ con AMOLED",
+      "url": "https://www.tomshw.it/offerte/oneplus-watch-lite-in-offerta-10208eur-con-amoled",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131917/ali-daily-cover-2504819.png",
+      "summary": "OnePlus Watch Lite è uno smartwatch per chi cerca un display AMOLED, GPS a doppia frequenza e una batteria a lunga durata. Su AliExpress la versione globale Argento/Nero costa 102,08€, rispetto al pre...",
+      "date": "2026-12-27T16:18:04.0000000Z"
+    },
+    {
+      "id": "hdblog:e717eb263cd0",
+      "sourceId": "hdblog",
+      "source": "HDblog",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Redmi Turbo 6, ecco le presunte specifiche tecniche: qualche downgrade",
+      "url": "https://www.hdblog.it/smartphone/articoli/n681354/redmi-turbo-6-batteria-chip-fotocamere-colori/",
+      "image": null,
+      "summary": "Migliorano batteria e fotocamera, ma la piattaforma hardware fa un passo indietro.",
+      "date": "2026-12-27T15:55:00.0000000Z"
+    },
+    {
+      "id": "dday:a1dde396e184",
+      "sourceId": "dday",
+      "source": "DDay.it",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Abbiamo chiesto ad Astra di raccontare in video il matrimonio di gruppo degli agenti IA di OpenAI",
+      "url": "https://www.dday.it/redazione/60026/abbiamo-chiesto-ad-astra-di-raccontare-in-video-il-matrimonio-di-gruppo-degli-agenti-ia-di-openai",
+      "image": null,
+      "summary": "",
+      "date": "2026-12-27T15:51:00.0000000Z"
+    },
+    {
+      "id": "tomshw:944332a5febe",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "TP-Link 4G sotto i 40€, Internet con una SIM per casa e ufficio",
+      "url": "https://www.tomshw.it/hardware/tp-link-4g-sotto-i-40eur-internet-con-una-sim-per-casa-e-ufficio",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131916/tomshw-offer-2504805.png",
+      "summary": "Il TP-Link TL-MR110 costa 39,99€ su Amazon, con uno sconto del 20% sui 49,99€ di listino. Basta inserire una SIM per condividere la connessione con PC, smartphone e altri dispositivi, senza affrontare...",
+      "date": "2026-12-27T15:48:00.0000000Z"
+    },
+    {
+      "id": "hdblog:e4c47f6137bf",
+      "sourceId": "hdblog",
+      "source": "HDblog",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Honor 800 Series, tante novità in arrivo: un Pro Max e un \"Wide\"",
+      "url": "https://www.hdblog.it/smartphone/articoli/n681352/honor-800-pro-max-wide-novita-smartphone/",
+      "image": null,
+      "summary": "Prime indiscrezioni sui prossimi device di fascia medio/alta della società cinese.",
+      "date": "2026-12-27T15:30:00.0000000Z"
+    },
     {
       "id": "tomshw:8046cac97d9d",
       "sourceId": "tomshw",
@@ -27,42 +195,6 @@
       "date": "2026-12-27T14:18:00.0000000Z"
     },
     {
-      "id": "tomshw:256cc964ac22",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Film e giochi fino a 500 pollici con Epson 4K PRO-UHD, ora a 909€",
-      "url": "https://www.tomshw.it/altro/film-e-giochi-fino-a-500-pollici-con-epson-4k-pro-uhd-ora-a-909eur",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131913/tomshw-offer-2504680.png",
-      "summary": "Epson EH-TW6250 costa 909€ su Amazon, con il 31% di sconto sul listino di 1.320,65€. Il proiettore 4K PRO-UHD arriva fino a 500 pollici e integra Android TV, per dedicare una parete a film, eventi spo...",
-      "date": "2026-12-27T13:47:00.0000000Z"
-    },
-    {
-      "id": "tomshw:c63f74d1b4ed",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Gli occhiali AR Rayneo GT costano solo 210,78€",
-      "url": "https://www.tomshw.it/offerte/gli-occhiali-ar-rayneo-gt-costano-solo-21078eur",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131912/ali-daily-cover-2504671.png",
-      "summary": "Rayneo GT è un paio di occhiali AR pensato per chi vuole dedicare uno schermo virtuale alla visione di contenuti da smartphone o laptop. Su AliExpress costa 210,78€ invece del prezzo precedente di 469...",
-      "date": "2026-12-27T13:28:21.0000000Z"
-    },
-    {
-      "id": "tomshw:541ad7cb9ca4",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Jackery Explorer 2000 Plus v2 a 1.349€, energia pronta per blackout e camper",
-      "url": "https://www.tomshw.it/altro/jackery-explorer-2000-plus-v2-a-1349eur-energia-pronta-per-blackout-e-camper",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131911/tomshw-offer-2504652.png",
-      "summary": "Jackery Explorer 2000 Plus v2 costa 1.349€ su Amazon e mette a disposizione 2048 Wh per alimentare elettrodomestici e utensili in camper o durante un blackout. La funzione UPS da 10 ms e il controllo...",
-      "date": "2026-12-27T13:18:00.0000000Z"
-    },
-    {
       "id": "hdblog:ea772e142ee1",
       "sourceId": "hdblog",
       "source": "HDblog",
@@ -73,30 +205,6 @@
       "image": null,
       "summary": "Nuovi rumor dalla Cina anticipano dettagli del prossimo foldable Honor.",
       "date": "2026-12-27T13:10:00.0000000Z"
-    },
-    {
-      "id": "tomshw:00ea79570f89",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Scoperta sul grafene: superconduttività mai vista prima",
-      "url": "https://www.tomshw.it/scienze/magnetismo-e-superconduttivita-insoliti-sul-grafene-a-strati",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131690/magnetismo-e-superconduttivita-insoliti-sul-grafene-a-strati.png",
-      "summary": "Un gruppo di ricercatori dell'Università della California a Santa Barbara ha scoperto che le superfici di un cristallo di grafene possono ospitare proprietà magnetiche e superconduttive insolite. In d...",
-      "date": "2026-12-27T12:31:00.0000000Z"
-    },
-    {
-      "id": "tomshw:7b4f708342a8",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "La Nilox J1 Pro si piega e ti accompagna fino a 40 km per 585€",
-      "url": "https://www.tomshw.it/automotive/la-nilox-j1-pro-si-piega-e-ti-accompagna-fino-a-40-km-per-585eur",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131910/tomshw-offer-2504614.png",
-      "summary": "A 585€ su Amazon, Nilox J1 Pro è una bici elettrica pieghevole pensata per gli spostamenti in città. Il telaio ripiegabile e la batteria rimovibile semplificano due momenti della routine quotidiana: t...",
-      "date": "2026-12-27T12:18:00.0000000Z"
     },
     {
       "id": "hdblog:271dfb0fd213",
@@ -111,18 +219,6 @@
       "date": "2026-12-27T11:55:00.0000000Z"
     },
     {
-      "id": "tomshw:84a04ce28b52",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Anker SOLIX C2000 Gen 2 tiene acceso il frigorifero fino a 32 ore",
-      "url": "https://www.tomshw.it/altro/anker-solix-c2000-gen-2-tiene-acceso-il-frigorifero-fino-a-32-ore",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131909/tomshw-offer-2504598.png",
-      "summary": "Anker SOLIX C2000 Gen 2 costa 2.842,82€ su Amazon: il kit abbina una centrale elettrica da 2.048 Wh al pannello solare PS400. È pensato per avere energia di riserva anche per gli elettrodomestici, con...",
-      "date": "2026-12-27T11:48:00.0000000Z"
-    },
-    {
       "id": "hdblog:e58bd72a5c9f",
       "sourceId": "hdblog",
       "source": "HDblog",
@@ -133,18 +229,6 @@
       "image": null,
       "summary": "GPT 6.3-Astra di OpenAI colpisce (e stupisce) ancora.",
       "date": "2026-12-27T11:25:00.0000000Z"
-    },
-    {
-      "id": "tomshw:08364ca9baed",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Lenovo Duet da 379€ a 299€, tablet e notebook per studiare con tastiera inclusa",
-      "url": "https://www.tomshw.it/hardware/lenovo-duet-da-379eur-a-299eur-tablet-e-notebook-per-studiare-con-tastiera-inclusa",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131908/tomshw-offer-2504551.png",
-      "summary": "Lenovo Duet costa 299€ su Amazon, contro i 379€ di listino, con uno sconto del 21%. Tastiera e folio stand inclusi permettono di alternare appunti, documenti e lettura in modalità tablet senza acquist...",
-      "date": "2026-12-27T11:18:00.0000000Z"
     },
     {
       "id": "hdblog:68609b6d0570",
@@ -159,30 +243,6 @@
       "date": "2026-12-27T10:55:00.0000000Z"
     },
     {
-      "id": "tomshw:09b8945ebbe4",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "HUAWEI FreeBuds SE 4 ANC al -40%: meno rumore, fino a 50 ore di musica",
-      "url": "https://www.tomshw.it/smartphone/huawei-freebuds-se-4-anc-al-40-meno-rumore-fino-a-50-ore-di-musica",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131907/tomshw-offer-2504534.png",
-      "summary": "HUAWEI FreeBuds SE 4 ANC a 34,49€ su Amazon: il 40% in meno per ascoltare musica e gestire le chiamate anche durante gli spostamenti. La cancellazione del rumore regolabile permette di ridurre le dist...",
-      "date": "2026-12-27T10:48:00.0000000Z"
-    },
-    {
-      "id": "tomshw:bc20c18d863c",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Tablet 2.5K a meno di 210€: Xiaomi Redmi Pad 2 Wi-Fi",
-      "url": "https://www.tomshw.it/offerte/tablet-25k-a-meno-di-210eur-xiaomi-redmi-pad-2-wi-fi",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131906/ali-daily-cover-2504525.png",
-      "summary": "Xiaomi Redmi Pad 2 Wi-Fi è un tablet da 11 pollici che ha senso per chi cerca un dispositivo per video, lettura e navigazione tramite Wi-Fi. Su AliExpress costa 201,85€, contro un prezzo precedente di...",
-      "date": "2026-12-27T10:33:09.0000000Z"
-    },
-    {
       "id": "hdblog:fa19f32044f6",
       "sourceId": "hdblog",
       "source": "HDblog",
@@ -193,18 +253,6 @@
       "image": null,
       "summary": "Ho provato le nuove periferiche ASUS ROG, in particolare il Gladius IV Ace e la Falchion Ace 75 HE.",
       "date": "2026-12-27T10:31:00.0000000Z"
-    },
-    {
-      "id": "tomshw:cf5d266db720",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "NAVEE XT5 Pro, fino a 75 km e sospensioni per muoverti più comodi",
-      "url": "https://www.tomshw.it/automotive/navee-xt5-pro-fino-a-75-km-e-sospensioni-per-muoverti-piu-comodi",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131905/tomshw-offer-2504498.png",
-      "summary": "NAVEE XT5 Pro costa 1.109,49€ su Amazon e abbina sospensioni Damping Arm a pneumatici tubeless da 12 pollici. È un monopattino elettrico pensato per chi incontra buche, pavé e asfalto irregolare nei t...",
-      "date": "2026-12-27T10:18:00.0000000Z"
     },
     {
       "id": "hdblog:61efff563675",
@@ -253,42 +301,6 @@
       "image": null,
       "summary": "Il SUV cinese più venduto in Italia si rinnova nel 2027 con modifiche estetiche, un abitacolo rivisto e una nuova motorizzazione ibrida ricaricabile",
       "date": "2026-12-27T09:00:43.0000000Z"
-    },
-    {
-      "id": "hdblog:8b66f878236c",
-      "sourceId": "hdblog",
-      "source": "HDblog",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Intel Open Image Denoise 3.0 alpha, ricostruzione delle immagini con AI",
-      "url": "https://www.hdblog.it/intel/articoli/n681262/intel-open-image-denoise-3-0-alpha/",
-      "image": null,
-      "summary": "Intel rilascia la prima alpha di Open Image Denoise 3.0 con nuovi filtri neurali, denoising temporale e upscaling.",
-      "date": "2026-12-27T08:55:00.0000000Z"
-    },
-    {
-      "id": "hdblog:be5ab888fbc2",
-      "sourceId": "hdblog",
-      "source": "HDblog",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Google Fitbit Air in offerta su Amazon: nuovo minimo con lo sconto al check-out",
-      "url": "https://www.hdblog.it/indossabili/offerte/n681335/google-fitbit-air-offerta-amazon-27-dic-26/",
-      "image": null,
-      "summary": "La Google Fitbit Air è in offerta su Amazon con uno sconto al check-out e tocca oggi il suo minimo storico.",
-      "date": "2026-12-27T08:40:00.0000000Z"
-    },
-    {
-      "id": "hdblog:d4c0ae058c42",
-      "sourceId": "hdblog",
-      "source": "HDblog",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Galaxy S27 Ultra, cinque colori secondo Blass e lancio a febbraio",
-      "url": "https://www.hdblog.it/smartphone/articoli/n681321/galaxy-s27-ultra-colori/",
-      "image": null,
-      "summary": "Tra le finiture spuntano Raspberry e Pink Vanilla. Unpacked atteso a febbraio.",
-      "date": "2026-12-27T08:25:00.0000000Z"
     },
     {
       "id": "dday:b806b1c68891",
@@ -421,18 +433,6 @@
       "image": null,
       "summary": "",
       "date": "2026-12-23T14:51:00.0000000Z"
-    },
-    {
-      "id": "dday:638cbd1ad4f8",
-      "sourceId": "dday",
-      "source": "DDay.it",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "SSD che si autoriparano nello spazio usando il calore",
-      "url": "https://www.dday.it/redazione/60013/ssd-che-si-autoriparano-nello-spazio-usando-il-calore",
-      "image": null,
-      "summary": "",
-      "date": "2026-12-23T14:23:00.0000000Z"
     },
     {
       "id": "techprincess:IZ8KHtK8eZE",
