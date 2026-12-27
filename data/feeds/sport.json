@@ -1,7 +1,79 @@
 {
   "category": "sport",
-  "updated": "2026-12-27T20:03:25.9666680Z",
+  "updated": "2026-12-27T23:45:01.6715975Z",
   "items": [
+    {
+      "id": "ansa-sport:1e38aa402795",
+      "sourceId": "ansa-sport",
+      "source": "ANSA Sport",
+      "platform": "rss",
+      "category": "sport",
+      "title": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
+      "image": null,
+      "summary": "Il norvegese sconfitto in due set dal numero 1 Atp",
+      "date": "2026-12-27T21:57:31.0000000Z"
+    },
+    {
+      "id": "ansa-sport:6af1665c281e",
+      "sourceId": "ansa-sport",
+      "source": "ANSA Sport",
+      "platform": "rss",
+      "category": "sport",
+      "title": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
+      "image": null,
+      "summary": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori. Il Manchester United vince ed esce dalla zona retrocessione",
+      "date": "2026-12-27T21:32:29.0000000Z"
+    },
+    {
+      "id": "ansa-sport:18edc50a8733",
+      "sourceId": "ansa-sport",
+      "source": "ANSA Sport",
+      "platform": "rss",
+      "category": "sport",
+      "title": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/in-premier-league-manchester-city-e-brighton-avvicinano-larsenal_4fd6e739-e813-4e7a-8102-916c692e9561.html",
+      "image": null,
+      "summary": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori",
+      "date": "2026-12-27T21:28:40.0000000Z"
+    },
+    {
+      "id": "corrieresport:1a3928dd6829",
+      "sourceId": "corrieresport",
+      "source": "Corriere dello Sport",
+      "platform": "rss",
+      "category": "sport",
+      "title": "<p>Camilo Dur&aacute;n, dalle biciclette di pap&agrave; Hugo ai 13 gol nel Celtic</p>",
+      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/27-153549576/camilo_durn_dalle_biciclette_di_pap_hugo_ai_13_gol_nel_celtic/",
+      "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/201718084-cf6c81ba-2d9e-44a7-8aa8-b99c6517a703.jpg",
+      "summary": "Centravanti, 24 anni, colombiano: è arrivato in estate dal Qarabağ per cinque milioni di sterline",
+      "date": "2026-12-27T20:18:50.0000000Z"
+    },
+    {
+      "id": "corrieresport:fda40c258157",
+      "sourceId": "corrieresport",
+      "source": "Corriere dello Sport",
+      "platform": "rss",
+      "category": "sport",
+      "title": "<p>Marc Santos e il muro del Levante: clausola da 50 milioni</p>",
+      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/27-153549302/marc_santos_e_il_muro_del_levante_clausola_da_50_milioni/",
+      "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/200918989-ab353dac-6352-4856-8358-60e3fd9b0d3d.jpg",
+      "summary": "Terzino sinistro, classe 2010, spagnolo, ha stregato le big della Liga: è la sorpresa del 4-2-3-1 di Luís Castro",
+      "date": "2026-12-27T20:10:24.0000000Z"
+    },
+    {
+      "id": "corrieresport:6d0633edf9c5",
+      "sourceId": "corrieresport",
+      "source": "Corriere dello Sport",
+      "platform": "rss",
+      "category": "sport",
+      "title": "<p>Carlos Maci&agrave;, il regalo al nonno e la Champions con il Villarreal</p>",
+      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/27-153549208/carlos_maci_il_regalo_al_nonno_e_la_champions_con_il_villarreal/",
+      "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/195824821-05050675-78a4-4741-8d25-9e4e26df753d.jpg",
+      "summary": "Regista, classe 2008, è una delle rivelazioni della Liga: in Spagna lo paragonano a Rodri e a Sergio Busquets",
+      "date": "2026-12-27T20:01:40.0000000Z"
+    },
     {
       "id": "corrieresport:cbf86f81f5a2",
       "sourceId": "corrieresport",
@@ -27,18 +99,6 @@
       "date": "2026-12-27T19:40:26.0000000Z"
     },
     {
-      "id": "ansa-sport:47199e03d845",
-      "sourceId": "ansa-sport",
-      "source": "ANSA Sport",
-      "platform": "rss",
-      "category": "sport",
-      "title": "Figc: la verità di Scaroni 'Marotta? Da lui mi aspettavo scelta diversa'",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/scaroni-stimo-marotta-ora-spazio-a-nuova-generazione-dirigenti_eb47e8be-bbfc-4664-a531-84f6ffef4e80.html",
-      "image": null,
-      "summary": "'Guardiamo al futuro. Diamo spazio a nuova generazione di dirigenti come Chiellini'",
-      "date": "2026-12-27T19:38:55.0000000Z"
-    },
-    {
       "id": "ansa-sport:e89b1215c903",
       "sourceId": "ansa-sport",
       "source": "ANSA Sport",
@@ -61,30 +121,6 @@
       "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/192252363-54d99d6c-ad21-41cf-9d06-729e568c1acf.jpg",
       "summary": "Ala sinistra, 18 anni, francese: dal college dell’Olympique Lione al gol in Ligue 1",
       "date": "2026-12-27T19:21:16.0000000Z"
-    },
-    {
-      "id": "ansa-sport:2b942d059a65",
-      "sourceId": "ansa-sport",
-      "source": "ANSA Sport",
-      "platform": "rss",
-      "category": "sport",
-      "title": "Serie A: Gattuso sulle orme di Maestrelli, Lazio vede scudetto d'inverno",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/27/serie-a-gattuso-sulle-orme-di-maestrelli-lazio-vede-scudetto-dinverno_6fae77f3-9f16-40cc-ac2c-76f1d8658ae4.html",
-      "image": null,
-      "summary": "A parte il Napoli, le big hanno stesso passo dell'anno scorso, la capolista vola a +19",
-      "date": "2026-12-27T19:18:34.0000000Z"
-    },
-    {
-      "id": "ansa-sport:6af1665c281e",
-      "sourceId": "ansa-sport",
-      "source": "ANSA Sport",
-      "platform": "rss",
-      "category": "sport",
-      "title": "Premier League: il Manchester United vince ed esce dalla zona retrocessione",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
-      "image": null,
-      "summary": "Nottingham Forest battuto 2-0, prima della partita proteste all'Old Trafford",
-      "date": "2026-12-27T19:15:57.0000000Z"
     },
     {
       "id": "corrieresport:10eee3270b6c",
@@ -365,10 +401,10 @@
       "source": "Corriere dello Sport",
       "platform": "rss",
       "category": "sport",
-      "title": "<p>Il Manchester United batte il Nottingham e respira per qualche ora. Il Chelsea torna a vincere con la tripletta di Joao Pedro</p>",
+      "title": "<p>Il Manchester United batte il Nottingham ed esce dalla zona retrocessione. Il Chelsea torna a vincere, solo un pari per l&#39;Arsenal</p>",
       "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/2026/12/27-153539874/il_chelsea_torna_a_vincere_nel_segno_di_joao_pedro_coventry_ko/",
       "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/183257157-551abd19-8a9a-4df8-87b2-934b085cdae2.jpg",
-      "summary": "Red Devils (momentaneamente) fuori dalla zona retrocessione. Il brasiliano si scatena e firma la tripletta decisiva per i Blues: Xabi Alonso respira dopo i passi falsi con City e Aston Villa",
+      "summary": "Red Devils al quartultimo posto e fuori dalla zona rossa della classifica. Joao Pedro si scatena e firma la tripletta decisiva per i Blues, mentre il Crystal Palace ferma Arteta",
       "date": "2026-12-27T15:54:55.0000000Z"
     },
     {
@@ -383,18 +419,6 @@
       "summary": "",
       "videoId": "GJBjUCbo-d0",
       "date": "2026-12-27T15:53:58.0000000Z"
-    },
-    {
-      "id": "corrieresport:d1c12bd70a05",
-      "sourceId": "corrieresport",
-      "source": "Corriere dello Sport",
-      "platform": "rss",
-      "category": "sport",
-      "title": "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a parte",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/27-153539689/la_roma_si_ritrova_a_trigoria_prova_del_peso_pranzo_e_allenamento_wesley_ok_mancini_e_molina_a_parte/",
-      "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/145350692-166bd9a6-62c8-4a96-bb7e-830e6ba52ae6.jpg",
-      "summary": "Gasperini riaccoglie i giallorossi dopo sette giorni di stop e prepara la sfida del 2 gennaio contro il Frosinone: Pellegrini parzialmente in gruppo",
-      "date": "2026-12-27T14:58:44.0000000Z"
     },
     {
       "id": "skysport-yt:zOurXB3IMaw",
@@ -421,30 +445,6 @@
       "summary": "",
       "videoId": "B_awdmc_g7E",
       "date": "2026-12-27T14:14:56.0000000Z"
-    },
-    {
-      "id": "corrieresport:b769064624e7",
-      "sourceId": "corrieresport",
-      "source": "Corriere dello Sport",
-      "platform": "rss",
-      "category": "sport",
-      "title": "Tutto pronto a Dubai per i Globe Soccer Awards 2026: i candidati e dove seguire l&#39;evento in tv e in streaming",
-      "url": "https://www.corrieredellosport.it/news/calcio/2026/12/27-153535684/tutto_pronto_a_dubai_per_i_globe_soccer_awards_2026_i_candidati_e_dove_seguire_l_evento_in_tv_e_in_streaming/",
-      "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/105927828-60078ef8-4a54-4c8a-a33d-2f1ff5ae5c44.jpg",
-      "summary": "Calciatori, tecnici, dirigenti, club e vertici del calcio mondiale saranno protagonisti della cerimonia all'Atlantis The Palm: tutti i dettagli",
-      "date": "2026-12-27T11:03:00.0000000Z"
-    },
-    {
-      "id": "corrieresport:83227a6b8b47",
-      "sourceId": "corrieresport",
-      "source": "Corriere dello Sport",
-      "platform": "rss",
-      "category": "sport",
-      "title": "Modena e Palermo non si fanno male: sblocca un gol di Vavassori, pari di Montevago",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/27-153533546/modena-palermo_diretta_serie_b_segui_lo_scontro_al_vertice_tra_galloppa_e_inzaghi_live/",
-      "image": "https://cdn.corrieredellosport.it/img/800/600/2026/12/27/132859368-3ab47f7c-cfb0-4004-8b8a-3a2f7798c034.jpg",
-      "summary": "Al \"Braglia\" i rosanero pareggiano e si laureano campioni d'inverno. Galloppa insegue ancora",
-      "date": "2026-12-27T10:45:05.0000000Z"
     },
     {
       "id": "cronachespogliatoio:l7WxLE4M-0w",
