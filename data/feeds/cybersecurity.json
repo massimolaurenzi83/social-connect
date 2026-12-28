@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-28T03:26:23.1547048Z",
+  "updated": "2026-12-28T12:09:28.0968087Z",
   "items": [
+    {
+      "id": "cybersecurity360:a6e8706e89e0",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica",
+      "url": "https://www.cybersecurity360.it/outlook/rischi-cyber-colonnine-ricarica/",
+      "image": null,
+      "summary": "La ricarica intelligente lega auto, colonnine e piattaforme cloud. I sistemi di gestione possono diventare bersagli di attacchi coordinati, ma i disservizi già documentati vanno distinti dagli scenari di rischio per l...",
+      "date": "2026-12-28T09:00:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:c80ca6466a4b",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Affidarsi al solo SOC è un’illusione quando il problema è il debito accumulato",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/affidarsi-al-solo-soc-e-unillusione-quando-il-problema-e-il-debito-accumulato/",
+      "image": null,
+      "summary": "Debito tecnologico, operativo, organizzativo e decisionale: perché rilevare più velocemente le minacce non basta se non si riduce la latenza difensiva. Ecco quali sono i quattro debiti della cyber security L'articolo ...",
+      "date": "2026-12-28T08:00:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:3b51dc2ff3fc",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "Un server risponde «404 Not Found», ma il contenuto del file è già nella sua memoria. Da questo apparente paradosso emerge la pericolosità di IIS2Bleed. Il racconto di chi ha scoperto la vulnerabilità, dalla prima sch...",
       "date": "2026-12-23T14:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:4bf40515ab77",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Quantum computing, la doppia agenda dei Ceo tra investimenti e sicurezza",
-      "url": "https://www.cybersecurity360.it/quantum-computing/quantum-computing-la-doppia-agenda-dei-ceo-tra-investimenti-e-sicurezza/",
-      "image": null,
-      "summary": "Il mercato del quantum computing potrebbe raggiungere i 5 miliardi di dollari nel 2030 secondo Bcg. Per le imprese si apre una doppia agenda: sperimentare le applicazioni che generano valore e accelerare la migrazione...",
-      "date": "2026-12-23T11:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:9f0c3f1476b6",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Decreto Cyber Resilience Act: responsabilità dei fabbricanti e multe",
-      "url": "https://www.cybersecurity360.it/legal/decreto-cyber-resilience-act-responsabilita-dei-fabbricanti-e-multe/",
-      "image": null,
-      "summary": "Il Consiglio dei ministri ha approvato il decreto italiano sul Cyber Resilience Act e, in via preliminare, quello sul Cyber Solidarity Act: autorità designate, sanzioni per i fabbricanti, scadenze europee e il nodo de...",
-      "date": "2026-12-23T10:33:17.0000000Z"
     }
   ]
 }

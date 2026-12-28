@@ -1,7 +1,31 @@
 {
   "category": "mobilita",
-  "updated": "2026-12-28T03:26:23.1019076Z",
+  "updated": "2026-12-28T12:09:28.1124531Z",
   "items": [
+    {
+      "id": "ferrovie:b06bd78187f0",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "Sicilia Express, secondo collegamento per le festività con Arenaways",
+      "url": "https://www.ferrovie.info/treni-reali/sicilia-express-secondo-collegamento-per-le-festivita-con-arenaways.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/11405/normal_483_003_arenaways_milano_lambrate_lolp.jpeg",
+      "summary": "Prosegue il programma dei collegamenti speciali del Sicilia Express , il servizio ferroviario pensato per agevolare gli spostamenti verso l'isola durante le festività natalizie. Dopo il primo viaggio effettuato il 19 ...",
+      "date": "2026-12-28T08:06:51.0000000Z"
+    },
+    {
+      "id": "ferrovie:a0ad2d8e9fed",
+      "sourceId": "ferrovie",
+      "source": "Ferrovie.info",
+      "platform": "rss",
+      "category": "mobilita",
+      "title": "HTR 412, consegnato il secondo nuovo Masaccio per il Trentino",
+      "url": "https://www.ferrovie.info/treni-reali/htr-412-consegnato-il-secondo-nuovo-masaccio-per-il-trentino.html",
+      "image": "https://www.fotoferrovie.info/albums/userpics/11487/normal_HTR_412_Trentino_Masaccio_Hitachi_Rail.jpeg",
+      "summary": "Prosegue il programma di rinnovo del materiale rotabile destinato ai servizi ferroviari della Provincia autonoma di Trento , con un nuovo arrivo per la flotta dei treni regionali. A distanza di circa un mese dalla pri...",
+      "date": "2026-12-28T07:50:50.0000000Z"
+    },
     {
       "id": "ferrovie:4a1659c9007f",
       "sourceId": "ferrovie",
@@ -121,30 +145,6 @@
       "image": "https://www.fotoferrovie.info/albums/userpics/10529/normal_ETR_460_Trenitalia_Demolizione_1215.jpg",
       "summary": "Si chiude un altro capitolo nella storia dei Pendolino di seconda generazione delle Ferrovie dello Stato. L'ETR 460 n.23, costruito da Fiat Ferroviaria ed entrato in servizio nel 1995, ha lasciato definitivamente il p...",
       "date": "2026-12-22T15:20:50.0000000Z"
-    },
-    {
-      "id": "ferrovie:305ea5b1bb87",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Micronews ferroviarie del 22 dicembre 2026, le notizie in aggiornamento",
-      "url": "https://www.ferrovie.info/treni-reali/micronews-ferroviarie-del-22-dicembre-2026-le-notizie-in-aggiornamento.html",
-      "image": "https://www.fotoferrovie.info/albums/userpics/10608/ETR204_035.JPG",
-      "summary": "Le notizie brevi dal mondo ferroviario, in Italia e all'estero, con aggiornamenti nel corso della giornata. Una raccolta in costante evoluzione per seguire le novità su treni, infrastrutture, stazioni, trasporti e azi...",
-      "date": "2026-12-22T08:49:53.0000000Z"
-    },
-    {
-      "id": "ferrovie:7d3ae23e8481",
-      "sourceId": "ferrovie",
-      "source": "Ferrovie.info",
-      "platform": "rss",
-      "category": "mobilita",
-      "title": "Linea Luino-Gallarate ancora interrotta dopo lo svio del treno merci a Sangiano",
-      "url": "https://www.ferrovie.info/treni-reali/linea-luino-gallarate-ancora-interrotta-dopo-lo-svio-del-treno-merci-a-sangiano.html",
-      "image": "https://www.ferrovie.info/images/incidenti/incidente_laveno_bls_cargo_treno_1_1215.webp",
-      "summary": "Resta interrotta anche nella mattinata di martedì 22 dicembre la circolazione ferroviaria sulla linea Luino-Gallarate , dopo lo svio di un treno merci avvenuto nella giornata di ieri. L'episodio si è verificato nel te...",
-      "date": "2026-12-22T07:57:08.0000000Z"
     }
   ]
 }
