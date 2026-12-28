@@ -1,7 +1,19 @@
 {
   "category": "cucina",
-  "updated": "2026-12-28T12:09:28.0770929Z",
+  "updated": "2026-12-28T22:26:58.4874569Z",
   "items": [
+    {
+      "id": "dissapore:f93087b106ec",
+      "sourceId": "dissapore",
+      "source": "Dissapore",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Il problema non è che Trump ci rubi il Parmigiano, ma che gli Italiani non possano più permetterselo",
+      "url": "https://www.dissapore.com/spesa/il-problema-non-e-che-trump-ci-rubi-il-parmigiano-ma-che-gli-italiani-non-possano-piu-permetterselo/",
+      "image": null,
+      "summary": "A cosa serve difendere le nostre eccellenze gastronomiche nel mondo, a partire dal Parmigiano Reggiano tanto minacciato dal Farm Bill, se non siamo capaci di renderle accessibili agli italiani? L'articolo Il problema ...",
+      "date": "2026-12-28T14:09:03.0000000Z"
+    },
     {
       "id": "dissapore:98fdda1f34cb",
       "sourceId": "dissapore",
@@ -13,6 +25,18 @@
       "image": null,
       "summary": "La regola di Capodanno su birra, vino e gradazioni non ha prove convincenti alle spalle. Più dell'ordine dei bicchieri sembra contare quanto alcol contengono, con qualche riserva sui superalcolici. L'articolo No, misc...",
       "date": "2026-12-28T11:03:03.0000000Z"
+    },
+    {
+      "id": "giallozafferano:7d20736ddaa4",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Lasagne al salmone classiche",
+      "url": "https://ricette.giallozafferano.it/Lasagne-al-salmone-classiche.html",
+      "image": "https://www.giallozafferano.it/images/370-37031/Lasagne-al-salmone-classiche_1200x800.jpg",
+      "summary": "Le lasagne al salmone classiche sono un primo piatto al forno che alterna sottili sfoglie di pasta fresca all'uovo a strati di cremosa besciamella arricchita con salmone affumicato. Una variante delle tradizionali las...",
+      "date": "2026-12-28T10:22:00.0000000Z"
     },
     {
       "id": "dissapore:d713afb2dce9",
@@ -159,18 +183,6 @@
       "date": "2026-12-23T14:03:00.0000000Z"
     },
     {
-      "id": "dissapore:32292b673764",
-      "sourceId": "dissapore",
-      "source": "Dissapore",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "La solitudine a tavola racconta molto di come stiamo cambiando",
-      "url": "https://www.dissapore.com/notizie/la-solitudine-a-tavola-racconta-molto-di-come-stiamo-cambiando/",
-      "image": null,
-      "summary": "Negli Stati Uniti il 38% dei pasti viene consumato in solitudine, un fenomeno in crescita soprattutto tra chi ha un partner. Una trasformazione delle abitudini familiari che mette a rischio la convivialità, proprio me...",
-      "date": "2026-12-23T11:45:41.0000000Z"
-    },
-    {
       "id": "giallozafferano:7785491807d3",
       "sourceId": "giallozafferano",
       "source": "GialloZafferano",
@@ -277,18 +289,6 @@
       "image": "https://www.giallozafferano.it/images/368-36840/Risotto-allo-zafferano-con-arancia-e-liquirizia_1200x800.jpg",
       "summary": "Il risotto allo zafferano con arancia e liquirizia è un primo piatto dai sapori insoliti e accattivanti, perfetto per sorprendere i vostri ospiti con un abbinamento che osa con gusto e stuzzica la curiosità. Al profum...",
       "date": "2026-12-21T09:56:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:a1b9c8001c57",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Tartufi di Natale",
-      "url": "https://ricette.giallozafferano.it/Tartufi-di-Natale.html",
-      "image": "https://www.giallozafferano.it/images/369-36995/Tartufi-di-Natale_1200x800.jpg",
-      "summary": "I tartufi di Natale sono piccoli dolcetti colorati, da servire nel periodo delle feste, a fine pasto o per una merenda golosa. Sotto la copertura di ganache al cioccolato bianco si nasconde un morbido cuore di pan di ...",
-      "date": "2026-12-18T15:01:00.0000000Z"
     }
   ]
 }

@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-28T12:09:28.0968087Z",
+  "updated": "2026-12-28T22:26:58.4597586Z",
   "items": [
+    {
+      "id": "cybersecurity360:7064a2c80abb",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "La cyber security delle PMI alla prova degli attacchi automatizzati",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/la-cyber-security-delle-pmi-alla-prova-degli-attacchi-automatizzati/",
+      "image": null,
+      "summary": "Gli sviluppi più recenti suggeriscono un’evoluzione dove l’AI non solo facilita le singole attività, ma anche coordina sequenze di azioni offensive con un grado crescente di autonomia. Ecco come gli attacchi automatiz...",
+      "date": "2026-12-28T10:30:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:a18937670c85",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Agenti AI, il controllo umano non tiene il passo delle segnalazioni",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/agenti-ai-il-controllo-umano-non-tiene-il-passo-delle-segnalazioni/",
+      "image": null,
+      "summary": "Nei test di METR sugli agenti AI di Anthropic, solo 17 simulazioni su 861 sono comparse nei rapporti destinati ai revisori. Il confronto con OSS Scanner aiuta a capire come misurare la capacità di controllo di imprese...",
+      "date": "2026-12-28T09:30:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:a6e8706e89e0",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono sommerse. Idem gli esperti. Che ci aspetta? L...",
       "date": "2026-12-24T07:14:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:e30cb73eda74",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "OSS Scanner, le patch di Claude aiutano l’open source a correggere i bug",
-      "url": "https://www.cybersecurity360.it/soluzioni-aziendali/oss-scanner-le-patch-di-claude-aiutano-lopen-source-a-correggere-i-bug/",
-      "image": null,
-      "summary": "OSS Scanner ha inviato 85.077 segnalazioni ai progetti open source aderenti. I manutentori hanno corretto 21.337 problemi. Le proposte di Claude sono associate a correzioni più rapide. Dal bilancio di Anthropic emerge...",
-      "date": "2026-12-23T17:04:31.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:c1582168a8c9",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/iis2bleed-oltre-la-patch-anatomia-dellexploit-e-strategie-di-difesa-per-i-server-iis/",
-      "image": null,
-      "summary": "Un server risponde «404 Not Found», ma il contenuto del file è già nella sua memoria. Da questo apparente paradosso emerge la pericolosità di IIS2Bleed. Il racconto di chi ha scoperto la vulnerabilità, dalla prima sch...",
-      "date": "2026-12-23T14:00:00.0000000Z"
     }
   ]
 }
