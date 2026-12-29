@@ -1,7 +1,45 @@
 {
   "category": "scienza",
-  "updated": "2026-12-29T12:54:39.4946335Z",
+  "updated": "2026-12-29T20:38:45.4681071Z",
   "items": [
+    {
+      "id": "curiuss:0zTUozAxQLo",
+      "sourceId": "curiuss",
+      "source": "CURIUSS",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "Cosa accade nel 2027 - CURIUSS",
+      "url": "https://www.youtube.com/watch?v=0zTUozAxQLo",
+      "image": "https://i.ytimg.com/vi/0zTUozAxQLo/hqdefault.jpg",
+      "summary": "",
+      "videoId": "0zTUozAxQLo",
+      "date": "2026-12-29T18:50:30.0000000Z"
+    },
+    {
+      "id": "geopop:107JeXwBSjc",
+      "sourceId": "geopop",
+      "source": "Geopop",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "L’assurda storia del Killdozer: dalla creazione del mezzo alla distruzione della città",
+      "url": "https://www.youtube.com/watch?v=107JeXwBSjc",
+      "image": "https://i.ytimg.com/vi/107JeXwBSjc/hqdefault.jpg",
+      "summary": "",
+      "videoId": "107JeXwBSjc",
+      "date": "2026-12-29T17:30:11.0000000Z"
+    },
+    {
+      "id": "focus:3b088c155556",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Test nucleare in una foto di Apollo 8?",
+      "url": "https://www.focus.it/scienza/spazio/apollo-8-l-intelligenza-artificiale-individua-un-lampo-che-potrebbe-risalire-a-un-test-nucleare-del-1968",
+      "image": "https://www.focus.it/images/2026/12/29/apollo-8-test-nucleare_w630.jpg?imbypass=true",
+      "summary": "Tre fotografie dell'Apollo 8 analizzate con l'intelligenza artificiale mostrano un lampo che potrebbe essere legato a un test nucleare cinese del 1968.",
+      "date": "2026-12-29T12:00:00.0000000Z"
+    },
     {
       "id": "media-inaf:19104fd27696",
       "sourceId": "media-inaf",
@@ -13,6 +51,18 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Mosaico-esagonale-di-nebulosa-colorata-150x150.png",
       "summary": "In uno studio pubblicato su The Astrophysical Journal è stata risolta la discrepanza relativa all’abbondanza di ossigeno nella Nebulosa Laguna ottenuta con metodi diversi. Cruciale è stato l’impiego del Local Volume M...",
       "date": "2026-12-29T11:30:55.0000000Z"
+    },
+    {
+      "id": "focus:9562dd37885d",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Tre giorni di cibi grassi infiammano l'organismo",
+      "url": "https://www.focus.it/scienza/salute/tre-giorni-cibi-ricchi-di-grassi-infiammano-l-organismo-per-settimane",
+      "image": "https://www.focus.it/images/2026/12/18/dieta-ricca-di-grassi_w630.jpg?imbypass=true",
+      "summary": "Una breve dieta ad alto contenuto di grassi può alterare il modo in cui il sistema immunitario reagisce alle irritazioni, un effetto che dura a lungo.",
+      "date": "2026-12-29T11:00:00.0000000Z"
     },
     {
       "id": "focus:8a23c261effc",
@@ -88,18 +138,6 @@
       "date": "2026-12-28T09:00:06.0000000Z"
     },
     {
-      "id": "focus:40a26bd52d92",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Usa-Cuba: storia del lungo braccio di ferro",
-      "url": "https://www.focus.it/cultura/storia/le-mani-su-cuba-storia-del-lungo-e-tormentato-rapporto-tra-gli-stati-uniti-e-l-isola-caraibica",
-      "image": "https://www.focus.it/images/2026/12/26/relitto-maine_w630.jpg?imbypass=true",
-      "summary": "Dalla guerra ispano-americana del 1898 al protettorato, passando per il \"casinò\" di Batista, Fidel Castro e la Baia dei Porci: un secolo di scontri e ingerenze tra Cuba e gli Stati Uniti.",
-      "date": "2026-12-28T08:00:00.0000000Z"
-    },
-    {
       "id": "focus:ef29eeb554ea",
       "sourceId": "focus",
       "source": "Focus",
@@ -109,6 +147,18 @@
       "url": "https://www.focus.it/scienza/salute/usa-un-metodo-facile-per-ridurre-le-prescrizioni-di-oppioidi",
       "image": "https://www.focus.it/images/2026/12/21/pillole_w630.jpg?imbypass=true",
       "summary": "Basta aggiungere un promemoria che inviti il medico a un’ulteriore riflessione prima di scrivere la ricetta per ridurre di quasi il 20% le prescrizioni di oppioidi.",
+      "date": "2026-12-28T08:00:00.0000000Z"
+    },
+    {
+      "id": "focus:40a26bd52d92",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Usa-Cuba: storia del lungo braccio di ferro",
+      "url": "https://www.focus.it/cultura/storia/le-mani-su-cuba-storia-del-lungo-e-tormentato-rapporto-tra-gli-stati-uniti-e-l-isola-caraibica",
+      "image": "https://www.focus.it/images/2026/12/26/relitto-maine_w630.jpg?imbypass=true",
+      "summary": "Dalla guerra ispano-americana del 1898 al protettorato, passando per il \"casinò\" di Batista, Fidel Castro e la Baia dei Porci: un secolo di scontri e ingerenze tra Cuba e gli Stati Uniti.",
       "date": "2026-12-28T08:00:00.0000000Z"
     },
     {
@@ -182,30 +232,6 @@
       "image": "https://www.focus.it/images/2026/12/21/sesso-medioevo_w630.jpg?imbypass=true",
       "summary": "Dalle regole imposte dalla Chiesa ai divieti durante Quaresima, feste religiose e gravidanza: i giorni di astinenza nel Medioevo erano così numerosi da funzionare come metodo di controllo delle nascite.",
       "date": "2026-12-27T10:00:00.0000000Z"
-    },
-    {
-      "id": "focus:38c78c4f0171",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Antibiotici e intestino irritabile",
-      "url": "https://www.focus.it/scienza/salute/l-uso-di-antibiotici-nell-infanzia-e-collegato-alla-sindrome-dell-intestino-irritabile",
-      "image": "https://www.focus.it/images/2026/12/22/intestino-irritabile_w630.jpg?imbypass=true",
-      "summary": "Assumere antibiotici in fase di sviluppo è correlato a un rischio maggiore di intestino irritabile da adulti: no a prescrizioni non necessarie.",
-      "date": "2026-12-27T08:00:00.0000000Z"
-    },
-    {
-      "id": "focus:9a266088990f",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "L’insetto che fa pipì a catapulta",
-      "url": "https://www.focus.it/ambiente/animali/l-insetto-che-fa-pipi-a-catapulta",
-      "image": "https://www.focus.it/images/2026/12/23/lanterna-maculata_w630.jpg?imbypass=true",
-      "summary": "La lanterna maculata è un insetto invasivo che ha inventato un metodo originale per liberarsi dei suoi scarti liquidi.",
-      "date": "2026-12-27T05:00:00.0000000Z"
     },
     {
       "id": "media-inaf:b5c4122c13e8",
@@ -447,19 +473,6 @@
       "date": "2026-12-17T11:01:19.0000000Z"
     },
     {
-      "id": "geopop:VNEms2ewa8o",
-      "sourceId": "geopop",
-      "source": "Geopop",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "Cos'è l'agricoltura di precisione e come sta cambiando il settore con droni e sensori",
-      "url": "https://www.youtube.com/watch?v=VNEms2ewa8o",
-      "image": "https://i.ytimg.com/vi/VNEms2ewa8o/hqdefault.jpg",
-      "summary": "",
-      "videoId": "VNEms2ewa8o",
-      "date": "2026-12-16T12:00:37.0000000Z"
-    },
-    {
       "id": "curiuss:uvPIwDrUNv0",
       "sourceId": "curiuss",
       "source": "CURIUSS",
@@ -588,19 +601,6 @@
       "summary": "",
       "videoId": "e8p5tg55yDE",
       "date": "2026-10-08T19:00:00.0000000Z"
-    },
-    {
-      "id": "barbascura:J0w-SlR8V8M",
-      "sourceId": "barbascura",
-      "source": "Barbascura X",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "Quello che NON volevi sapere sulle LONTRE - SCIENZA BRUTTA",
-      "url": "https://www.youtube.com/watch?v=J0w-SlR8V8M",
-      "image": "https://i.ytimg.com/vi/J0w-SlR8V8M/hqdefault.jpg",
-      "summary": "",
-      "videoId": "J0w-SlR8V8M",
-      "date": "2026-09-28T12:00:06.0000000Z"
     }
   ]
 }

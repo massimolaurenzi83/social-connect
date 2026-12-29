@@ -1,30 +1,246 @@
 {
   "category": "motori",
-  "updated": "2026-12-29T12:54:39.4683847Z",
+  "updated": "2026-12-29T20:38:45.4265901Z",
   "items": [
     {
-      "id": "hdmotori:38a4f51e0735",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
+      "id": "motor1:434d0e1a5e2b",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
       "platform": "rss",
       "category": "motori",
-      "title": "Napoli invasa dalle auto, la protesta dei tassisti",
-      "url": "https://www.hdmotori.it/napoli-invasa-auto-traffico-protesta-taxi/",
-      "image": null,
-      "summary": "Dal Vomero al Centro Storico, le strade sono paralizzate dalle auto: i tassisti accusano il Comune di non aver programmato il traffico natalizio The post Napoli invasa dalle auto, la protesta dei tassisti appeared fir...",
-      "date": "2026-12-29T12:30:52.0000000Z"
+      "title": "La nostra top 10 dei SUV più attesi del 2027",
+      "url": "https://it.motor1.com/news/819918/top-suv-piu-attesi-2027/",
+      "image": "https://cdn.motor1.com/images/mgl/zx0NV0/s3/la-nostra-top-10-dei-suv-piu-attesi-del-2027.jpg",
+      "summary": "Dalla nuova BMW X5 alla Fiat Grizzly, passando per Baby Classe G e Range Rover GT: ecco le novità in arrivo",
+      "date": "2026-12-29T19:00:00.0000000Z"
     },
     {
-      "id": "hdmotori:46c4979c2621",
+      "id": "hdmotori:3afe1f243d0a",
       "sourceId": "hdmotori",
       "source": "HDmotori",
       "platform": "rss",
       "category": "motori",
-      "title": "Il governo mette in campo 1.4 miliardi di aiuti: ora tocca a Stellantis",
-      "url": "https://www.hdmotori.it/aiuti-governo-automotive-piano-stellantis/",
+      "title": "In GTA 6 ci sono le livree MotoGP, da Márquez a Martín: dove trovarle",
+      "url": "https://www.hdmotori.it/gta-6-moto-livree-motogp-dove-trovarle-come-sbloccarle/",
       "image": null,
-      "summary": "Il 22 gennaio nuovo incontro al Mimit: sul tavolo gli aiuti alla filiera e la richiesta di un Piano Italia aggiornato per rilanciare la produzione The post Il governo mette in campo 1.4 miliardi di aiuti: ora tocca a ...",
-      "date": "2026-12-29T12:00:45.0000000Z"
+      "summary": "In GTA 6 si nascondono quattro livree ispirate alle MotoGP di Márquez, Martín, Quartararo e Mir: ecco dove trovare le moto a Leonida e come sbloccarle a Southside The post In GTA 6 ci sono le livree MotoGP, da Márquez...",
+      "date": "2026-12-29T18:00:38.0000000Z"
+    },
+    {
+      "id": "hdmotori:d98f673ed051",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "A quali modelli diremo addio nel 2027? La lista",
+      "url": "https://www.hdmotori.it/modelli-uscita-2027-lista/",
+      "image": null,
+      "summary": "Dalla sportiva con motore cinque cilindri alla monovolume BMW, ecco quali modelli lasceranno il mercato nel 2027 e perché saranno eliminati The post A quali modelli diremo addio nel 2027? La lista appeared first on HD...",
+      "date": "2026-12-29T17:30:35.0000000Z"
+    },
+    {
+      "id": "hdmotori:980a582743da",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "BYD vuole produrre auto negli USA, ma rischia di essere esclusa dal mercato fino al 2042",
+      "url": "https://www.hdmotori.it/byd-produzione-usa-divieti/",
+      "image": null,
+      "summary": "Stella Li apre alla produzione di automobili BYD negli Stati Uniti. Il Congresso americano ha però approvato un divieto che riguarda anche le auto prodotte localmente The post BYD vuole produrre auto negli USA, ma ris...",
+      "date": "2026-12-29T17:00:02.0000000Z"
+    },
+    {
+      "id": "motor1:c5c6da58a0a3",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Porsche 911, tre novità in arrivo e una GT3 RS turbo?",
+      "url": "https://it.motor1.com/news/820272/porsche-911-novita-2027/",
+      "image": "https://cdn.motor1.com/images/mgl/vx8X7q/s3/2027-porsche-911-gt3-s-c-first-drive-review.jpg",
+      "summary": "Secondo Car and Driver, nel 2027 arriverebbero una Turbo Touring, un omaggio alla 930 e una GT3 RS profondamente rivista",
+      "date": "2026-12-29T17:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:791c1b5e22fb",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Ricarica domestica, fino a un quarto dell’energia si perde prima della batteria",
+      "url": "https://insideevs.it/news/820347/ricarica-domestica-auto-elettrica/",
+      "image": "https://cdn.motor1.com/images/mgl/jl8KZ1/s3/ricarica-domestica-la-dispersione-prima-di-arrivare-all-auto.jpg",
+      "summary": "I test ADAC mostrano quanto incidono presa, wallbox e impianto di casa sulla differenza tra contatore e batteria",
+      "date": "2026-12-29T17:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:3769743aea3c",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Dimenticata per quasi 30 anni, questa supercar americana tornerà con un V8 da 1.200 CV",
+      "url": "https://www.hdmotori.it/romolus-predator-supercar-americana/",
+      "image": null,
+      "summary": "La Romulus Predator, supercar americana presentata nel 1997 e mai entrata in produzione, tornerà al SEMA 2027 con un V8 biturbo da 1.200 CV The post Dimenticata per quasi 30 anni, questa supercar americana tornerà con...",
+      "date": "2026-12-29T16:00:33.0000000Z"
+    },
+    {
+      "id": "motor1:6bd2b01e03ab",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Le station wagon piacciono ancora agli appassionati. Ecco perché",
+      "url": "https://it.motor1.com/news/820225/perche-le-wagon-sono-popolari/",
+      "image": "https://cdn.motor1.com/images/mgl/KbY1q0/s3/2025-bmw-m5-touring.jpg",
+      "summary": "Dalle familiari alle supercar travestite, le wagon uniscono praticità e prestazioni. Ma negli Stati Uniti stanno diventando sempre più rare",
+      "date": "2026-12-29T16:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:3651fe67da54",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "GM brevetta il volante personalizzabile: si potranno cambiare pulsanti e impugnature",
+      "url": "https://www.hdmotori.it/gm-brevetta-volante-personalizzabile/",
+      "image": null,
+      "summary": "General Motors studia un volante con pulsanti, joystick e impugnature intercambiabili. I comandi potranno essere trasferiti anche sulla plancia The post GM brevetta il volante personalizzabile: si potranno cambiare pu...",
+      "date": "2026-12-29T15:30:26.0000000Z"
+    },
+    {
+      "id": "motor1:b066f2d0a8ac",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Manovra 2027: bollo addio fino a 80 kW, flotte ancora fuori dalla legge",
+      "url": "https://it.motor1.com/news/820332/legge-bilancio-2027-auto/",
+      "image": "https://cdn.motor1.com/images/mgl/E6XBAo/s3/manovra-finanziaria-2027.jpg",
+      "summary": "La manovra è legge: stop al bollo fino a 80 kW, superbollo ridotto per un anno e più deduzioni agli agenti. Le flotte restano fuori.",
+      "date": "2026-12-29T15:13:57.0000000Z"
+    },
+    {
+      "id": "hdmotori:e97e08fa071f",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Quali novità ci aspettano nel 2027: tutti i nuovi modelli in arrivo",
+      "url": "https://www.hdmotori.it/nuove-auto-2027-modelli/",
+      "image": null,
+      "summary": "Alfa Romeo, Fiat, Volkswagen, BMW e tanti marchi cinesi preparano nuovi modelli: ecco tutte le auto in arrivo nel corso del 2027 The post Quali novità ci aspettano nel 2027: tutti i nuovi modelli in arrivo appeared fi...",
+      "date": "2026-12-29T15:00:46.0000000Z"
+    },
+    {
+      "id": "insideevs:cec1725754f3",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "BYD aggiorna gratis la guida assistita di tre milioni di auto",
+      "url": "https://insideevs.it/news/820299/byd-guida-assistita-aggiornamento-cina/",
+      "image": "https://cdn.motor1.com/images/mgl/AkOYN2/s3/byd-god-s-eye-in-europe.jpg",
+      "summary": "In Cina arriva la navigazione assistita in città per God’s Eye C: aggiornamento a distanza e nessun abbonamento",
+      "date": "2026-12-29T15:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:1528c3b54998",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Citroen C3 Aircross 2026, quanto spazio c'è davvero a bordo?",
+      "url": "https://it.motor1.com/news/820293/citroen-c3-aircross-dimensioni-bagagliaio-spazio/",
+      "image": "https://cdn.motor1.com/images/mgl/pb8ow1/s3/citroen-c3-aircross-2026-prova-di-carico.jpg",
+      "summary": "Lunga 4,40 metri, la Citroen C3 Aircross dichiara un bagagliaio da 460 litri. Ma cosa ci sta davvero dentro?",
+      "date": "2026-12-29T15:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:62018dd6752a",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Rivian R2 mette la divisa: da SUV d’avventura a volante della polizia",
+      "url": "https://www.hdmotori.it/rivian-r2pd-adventure-patrol-auto-polizia-prezzo/",
+      "image": null,
+      "summary": "L'allestitore californiano HedFleet trasforma la Rivian R2 in volante da pattuglia con dotazione tattica su misura. Dai documenti di Greenfield spunta anche il prezzo The post Rivian R2 mette la divisa: da SUV d’avven...",
+      "date": "2026-12-29T14:30:17.0000000Z"
+    },
+    {
+      "id": "hdmotori:85fc3d97e745",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Ritrovata una rarissima Lamborghini Diablo rimasta nascosta per 20 anni: vale quasi 2 milioni",
+      "url": "https://www.hdmotori.it/ritrovata-lamborghini-diablo-nascosta-20-anni/",
+      "image": null,
+      "summary": "Una Lamborghini Diablo GT è rimasta chiusa in un box sopra il Lago d'Orta per oltre vent'anni. Ritrovata da uno YouTuber austriaco, oggi vale quasi due milioni di euro. The post Ritrovata una rarissima Lamborghini Dia...",
+      "date": "2026-12-29T14:00:36.0000000Z"
+    },
+    {
+      "id": "motor1:2a4483d9260f",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Tutti i motori della Volkswagen T-Cross",
+      "url": "https://it.motor1.com/news/816365/volkswagen-t-cross-motori/",
+      "image": "https://cdn.motor1.com/images/mgl/lE4W4w/s3/i-motori-della-volkswagen-t-cross.jpg",
+      "summary": "Il piccolo SUV Volkswagen sceglie la semplicità: due potenze per il tre cilindri turbo e la possibilità del cambio DSG",
+      "date": "2026-12-29T14:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:fe9a2bb82d52",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Changan, doppio colpo in Italia: nel 2027 nuova Nevo Q05 e Deepal S07 plug-in",
+      "url": "https://www.hdmotori.it/changan-2027-nevo-q05-elettrica-deepal-s07-ibrida-plug-in/",
+      "image": null,
+      "summary": "Nel primo trimestre 2027 Changan porta in Italia la nuova famiglia Nevo con il SUV elettrico Q05 e amplia la gamma Deepal S07 con la versione ibrida plug-in da 258 CV The post Changan, doppio colpo in Italia: nel 2027...",
+      "date": "2026-12-29T13:30:05.0000000Z"
+    },
+    {
+      "id": "hdmotori:3c6e808cb3d4",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Renault punta sui range extender? Autonomia oltre i 1000 km",
+      "url": "https://www.hdmotori.it/renault-range-extender-auto-elettriche-1000-km/",
+      "image": null,
+      "summary": "L'ad Fabrice Cambolive apre all'ipotesi di elettriche con motore termico da generatore: oltre 1.000 km di autonomia, ma solo sui modelli di segmento superiore. The post Renault punta sui range extender? Autonomia oltr...",
+      "date": "2026-12-29T13:00:13.0000000Z"
+    },
+    {
+      "id": "insideevs:1b55528de1a6",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Quanta autonomia ha l'auto a energia solare?",
+      "url": "https://insideevs.it/news/820296/aptera-auto-solare-autonomia-test/",
+      "image": "https://cdn.motor1.com/images/mgl/eoWkBN/s3/aptera-tg-drive.jpg",
+      "summary": "Un viaggio in California mostra il contributo reale dei pannelli solari sull'Aptera: 2,5 kWh raccolti e circa 40 km di autonomia teorica",
+      "date": "2026-12-29T13:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:28eed258e5dd",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La nuova BMW Serie 1 potrebbe essere presentata nel 2027",
+      "url": "https://it.motor1.com/news/820292/bmw-serie-1-2028-debutto-salone-monaco-2027/",
+      "image": "https://cdn.motor1.com/images/mgl/bgPylv/s3/bmw-serie-1-2028-il-render-di-motor1.com.jpg",
+      "summary": "La i1 elettrica basata sulla Neue Klasse punterebbe sull’Europa, con carrozzeria a cinque porte e un ritorno alla trazione posteriore",
+      "date": "2026-12-29T13:00:00.0000000Z"
     },
     {
       "id": "motor1:3bf849a4f171",
@@ -39,36 +255,12 @@
       "date": "2026-12-29T12:00:00.0000000Z"
     },
     {
-      "id": "vaielettrico:2f5261471716",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Soldi bloccati in ricarica per la “pre-autorizzazione”",
-      "url": "https://www.vaielettrico.it/soldi-bloccati-in-ricarica-per-la-pre-autorizzazione/",
-      "image": null,
-      "summary": "Soldi bloccati in ricarica per la cosiddetta “pre-autorizzazione”: torniamo su un tema che ha creato notevole sconcerto tra… L'articolo Soldi bloccati in ricarica per la “pre-autorizzazione” proviene da Vaielettrico .",
-      "date": "2026-12-29T11:52:30.0000000Z"
-    },
-    {
-      "id": "vaielettrico:b8790cb9201a",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "A 207 mila km con la Enyaq / Il mio 2026 elettrico (2)",
-      "url": "https://www.vaielettrico.it/a-207-mila-km-con-la-enyaq-il-mio-2026-elettrico-2/",
-      "image": null,
-      "summary": "A 207 mila km con la Skoda Enyaq: per Fabio fine 2026 coincide con questo traguardo. E qui… L'articolo A 207 mila km con la Enyaq / Il mio 2026 elettrico (2) proviene da Vaielettrico .",
-      "date": "2026-12-29T11:21:38.0000000Z"
-    },
-    {
       "id": "motor1:7d9c6b69bb14",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
       "platform": "rss",
       "category": "motori",
-      "title": "La piccola elettrica Volkswagen si chiamerà ID. Up",
+      "title": "La Volkswagen Up è pronta a tornare, le prime foto ufficiali",
       "url": "https://it.motor1.com/news/819850/volkswagen-id-up-elettrica-nome/",
       "image": "https://cdn.motor1.com/images/mgl/6ZObrk/s3/vw-id.-up-2027-teaser.jpg",
       "summary": "Il nome della citycar tornerà nel 2027 su un modello a batteria: la versione di serie nascerà dal concept ID. Every1",
@@ -87,18 +279,6 @@
       "date": "2026-12-29T11:00:00.0000000Z"
     },
     {
-      "id": "hdmotori:65f3475dcd3f",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Great Wall Motor: in arrivo una hypercar plug-in per sfidare l’Europa",
-      "url": "https://www.hdmotori.it/gwm-hypercar-ibrida-arrivo/",
-      "image": null,
-      "summary": "Motore V8 biturbo, tecnologia plug-in e telaio in carbonio: la nuova hypercar cinese punta a sfidare le supercar europee dal 2027 The post Great Wall Motor: in arrivo una hypercar plug-in per sfidare l’Europa appeared...",
-      "date": "2026-12-29T10:30:36.0000000Z"
-    },
-    {
       "id": "motor1:e58d110db9e8",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -111,18 +291,6 @@
       "date": "2026-12-29T10:30:00.0000000Z"
     },
     {
-      "id": "hdmotori:79526fcea803",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Ferrari: in arrivo una hypercar per gli 80 anni del marchio?",
-      "url": "https://www.hdmotori.it/ferrari-hypercar-80-anni/",
-      "image": null,
-      "summary": "Un brevetto registrato in Vietnam svela le forme estreme di una hypercar che richiama la F76 NFT: che Maranello prepari un concept elettrico per gli 80 anni nel 2027? The post Ferrari: in arrivo una hypercar per gli 8...",
-      "date": "2026-12-29T10:00:33.0000000Z"
-    },
-    {
       "id": "motor1:438232f25106",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -133,54 +301,6 @@
       "image": "https://cdn.motor1.com/images/mgl/W8blGj/s3/tarbow-bug-truck-japanische-mini-camper.jpg",
       "summary": "Basato sul Daihatsu Hijet, Tarbow costruisce un minuscolo camper 4x4, su richiesta anche con una sauna mobile in legno",
       "date": "2026-12-29T10:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:c8319b1b53e3",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Week end pre natalizio da Mille Miglia: è la normalità dell’auto elettica",
-      "url": "https://www.vaielettrico.it/mille-miglia-in-un-week-end-pre-natalizio-e-la-normalita-dellauto-elettica/",
-      "image": null,
-      "summary": "Dal Basso Lazio a Bologna e ritorno, passando per Urbino e Riccione: è il week end pre natalizio… L'articolo Week end pre natalizio da Mille Miglia: è la normalità dell’auto elettica proviene da Vaielettrico .",
-      "date": "2026-12-29T09:48:16.0000000Z"
-    },
-    {
-      "id": "vaielettrico:e018ffbb5982",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "In Romagna le comunità energetiche fanno rete",
-      "url": "https://www.vaielettrico.it/in-romagna-le-comunita-energetiche-fanno-rete/",
-      "image": null,
-      "summary": "La Romagna, grazie alla sua tradizione cooperativa, ha costruito una rete di cinque comunità energetiche. Un progetto promosso… L'articolo In Romagna le comunità energetiche fanno rete proviene da Vaielettrico .",
-      "date": "2026-12-29T09:47:34.0000000Z"
-    },
-    {
-      "id": "hdmotori:f509a71283eb",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Stop termico al 2035, Bosch avverte: sulle moto servono benzine alternative",
-      "url": "https://www.hdmotori.it/bosch-stop-2035-moto-batterie-carburanti-sintetici/",
-      "image": null,
-      "summary": "Bosch chiede di rivedere lo stop al 2035: per le moto le batterie pesano troppo e servono e-fuel. Tra i limiti dell'E85 e i dati ICCT, però, il dibattito resta aperto. The post Stop termico al 2035, Bosch avverte: sul...",
-      "date": "2026-12-29T09:30:49.0000000Z"
-    },
-    {
-      "id": "hdmotori:8ff7820ee537",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "L’ultima Miura: la storia della SV voluta da Innocenti",
-      "url": "https://www.hdmotori.it/lultima-miura-la-storia-della-sv-voluta-da-innocenti/",
-      "image": null,
-      "summary": "Il 29 dicembre 1972 veniva immatricolata la Lamborghini Miura SV numero di telaio 5110, l'ultimo esemplare della leggendaria famiglia di supercar: un'automobile speciale, voluta dall'industriale Luigi Innocenti per il...",
-      "date": "2026-12-29T09:00:55.0000000Z"
     },
     {
       "id": "motor1:ae250836f987",
@@ -207,78 +327,6 @@
       "date": "2026-12-29T08:47:45.0000000Z"
     },
     {
-      "id": "hdmotori:d74016b68112",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Abarth Grande Punto Time Attack: una follia da 583 CV e 267 km/h",
-      "url": "https://www.hdmotori.it/abarth-grande-punto-time-attack-gabucci/",
-      "image": null,
-      "summary": "Oltre 55.000 euro di modifiche per scaricare 583 CV sulle ruote anteriori: la storia della Grande Punto Abarth di Gabucci Autotecnica. The post Abarth Grande Punto Time Attack: una follia da 583 CV e 267 km/h appeared...",
-      "date": "2026-12-29T08:30:07.0000000Z"
-    },
-    {
-      "id": "motor1:64ee9a309390",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La nuova Toyota Corolla si mostra in video per la prima volta",
-      "url": "https://it.motor1.com/news/820266/toyota-corolla-2027-video-rivelazione/",
-      "image": "https://cdn.motor1.com/images/mgl/eoWkgK/s3/toyota-corolla-speculative-teaser.jpg",
-      "summary": "Un filmato sembra mettere in bella mostra una berlina vicina al concept, ma il design definitivo resta da confermare",
-      "date": "2026-12-29T08:30:00.0000000Z"
-    },
-    {
-      "id": "hdmotori:49a843afcac2",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Le dieci auto che ricorderemo del 2026",
-      "url": "https://www.hdmotori.it/nuove-auto-2026/",
-      "image": null,
-      "summary": "Tra ritorni attesi, prime elettriche e nuove ibride, ecco le dieci auto che hanno lasciato il segno nel 2026 e raccontano il futuro del settore auto The post Le dieci auto che ricorderemo del 2026 appeared first on HD...",
-      "date": "2026-12-29T08:00:55.0000000Z"
-    },
-    {
-      "id": "motor1:1ae41cab1857",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Quota 1.000 per gli pneumatici dedicati alle auto alla spina",
-      "url": "https://it.motor1.com/news/820193/pirelli-elect-1000-omologazioni/",
-      "image": "https://cdn.motor1.com/images/mgl/vx7XYb/s3/pirelli-p-zero-trofeo-rs-elect-per-mclaren-w1.jpg",
-      "summary": "La tecnologia Pirelli Elect cresce con 1.000 omologazioni globali, oltre 150 dedicate agli pneumatici invernali per veicoli elettrificati",
-      "date": "2026-12-29T08:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:12be9e54f5fc",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Incentivi furgoni: “Niente bonus l’anno scorso, ci riproviamo nel 2027”",
-      "url": "https://www.vaielettrico.it/incentivi-furgoni-niente-bonus-lanno-scorso-ci-riproviamo-nel-2027/",
-      "image": null,
-      "summary": "Gli incentivi per i veicoli commerciali elettrici si esauriscono in pochi minuti, lasciando fuori molte aziende pronte a… L'articolo Incentivi furgoni: “Niente bonus l’anno scorso, ci riproviamo nel 2027” proviene da ...",
-      "date": "2026-12-29T07:20:45.0000000Z"
-    },
-    {
-      "id": "motor1:f66f2987efb6",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Lamborghini Diablo GT dei sogni ritrovata dopo 20 anni in un garage",
-      "url": "https://it.motor1.com/news/820158/lamborghini-diablo-ritrovata-dopo-20-anni/",
-      "image": "https://cdn.motor1.com/images/mgl/ojE8xp/s3/lamborghini-diablo-gt-barn-find.jpg",
-      "summary": "Rimasta nascosta per oltre vent'anni sul Lago d'Orta, questa rarissima Diablo GT arancione è stata ritrovata da uno YouTuber",
-      "date": "2026-12-29T07:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:bd47a5c227f6",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -289,66 +337,6 @@
       "image": "https://cdn.motor1.com/images/mgl/W8bAqN/s3/il-robot-umanoide-optimus-di-tesla.jpg",
       "summary": "Bosch e Schaeffler investono nelle startup della robotica e aprono le porte delle proprie fabbriche ai robot umanoidi",
       "date": "2026-12-29T06:00:00.0000000Z"
-    },
-    {
-      "id": "motor1:928209d6296b",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Gli interni della MG3",
-      "url": "https://it.motor1.com/news/819866/mg-3-interni-bagagliaio/",
-      "image": "https://cdn.motor1.com/images/mgl/YAbR1v/s3/mg3-interni-e-bagagliaio.jpg",
-      "summary": "Due display, tasti fisici e bocchette posteriori: la MG3 punta sulla praticità, con più comfort sulla versione Luxury",
-      "date": "2026-12-29T06:00:00.0000000Z"
-    },
-    {
-      "id": "motor1:30ee5291ae29",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Il VAN di lusso secondo Mercedes: sfida tra Classe V e VLE a colpi di intelligenza artificiale",
-      "url": "https://it.motor1.com/reviews/820181/mercedes-classe-v-vle-video-confronto/",
-      "image": "https://cdn.motor1.com/images/mgl/NG6Agn/s3/mercedes-vle-contro-classe-v-la-sfida-che-per-ora-si-fa-con-l-ia.jpg",
-      "summary": "Non è una Classe V elettrica: la nuova Mercedes VLE cambia approccio e punta tutto su comfort e tecnologia",
-      "date": "2026-12-28T19:00:00.0000000Z"
-    },
-    {
-      "id": "hdmotori:201d3fdb5f56",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Le nuove batterie Toyota promettono una rivoluzione: 1000 km in 10 min di ricarica",
-      "url": "https://www.hdmotori.it/batterie-toyota-1000-km-ricarica/",
-      "image": null,
-      "summary": "Le batterie a stato solido promettono 1.000 km e ricariche rapide: Toyota punta alla produzione dal 2027, ma inizialmente saranno per pochi modelli The post Le nuove batterie Toyota promettono una rivoluzione: 1000 km...",
-      "date": "2026-12-28T18:30:03.0000000Z"
-    },
-    {
-      "id": "hdmotori:4f8f0eb3f3aa",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Tesla Aero Cargo Box: spazio extra per Model Y, ma non è “regalato”",
-      "url": "https://www.hdmotori.it/tesla-aero-cargo-box-model-y-prezzo-caratteristiche/",
-      "image": null,
-      "summary": "Tesla lancia l'Aero Cargo Box per Model Y e Model Y L: 370 litri di capacità, forma sagomata sul tetto e prezzo da 1.250 dollari più spedizione The post Tesla Aero Cargo Box: spazio extra per Model Y, ma non è “regala...",
-      "date": "2026-12-28T18:00:12.0000000Z"
-    },
-    {
-      "id": "motor1:fbad52caa598",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Convertire kW in CV, come non perdersi tra bollo e superbollo",
-      "url": "https://it.motor1.com/features/820174/convertire-kw-cv-formula-esempi/",
-      "image": "https://cdn.motor1.com/images/mgl/L36Kxm/s3/calcolo-cv-kw-auto.jpg",
-      "summary": "Dal valore sul libretto alla potenza in cavalli vapore, i passaggi per calcolare correttamente kW e CV in entrambi i sensi",
-      "date": "2026-12-28T18:00:00.0000000Z"
     },
     {
       "id": "insideevs:30dbfb9d6c74",
@@ -363,30 +351,6 @@
       "date": "2026-12-28T18:00:00.0000000Z"
     },
     {
-      "id": "motor1:859c1aca2320",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Questo è il SUV più costoso del mondo",
-      "url": "https://it.motor1.com/news/820150/karlmann-king-suv-piu-costoso/",
-      "image": "https://cdn.motor1.com/images/mgl/Xnplk/s3/karlmann-king.jpg",
-      "summary": "Carrozzeria sfaccettata, un V10 Ford e abitacolo da salotto. Il Karlmann King porta il lusso su un terreno decisamente insolito",
-      "date": "2026-12-28T17:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:3baeb938c23a",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Slate Truck in produzione: pick-up elettrico da 24.950 dollari",
-      "url": "https://www.vaielettrico.it/slate-truck-in-produzione-pick-up-elettrico-da-24-950-dollari/",
-      "image": null,
-      "summary": "Slate Auto ha avviato nello stabilimento di Warsaw, nell’Indiana, la produzione del suo primo veicolo: Slate Truck pick-up… L'articolo Slate Truck in produzione: pick-up elettrico da 24.950 dollari proviene da Vaielet...",
-      "date": "2026-12-28T16:26:02.0000000Z"
-    },
-    {
       "id": "insideevs:8d5a21d972e1",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -397,30 +361,6 @@
       "image": "https://cdn.motor1.com/images/mgl/ojELWp/s3/suzuki-ignis-2027.jpg",
       "summary": "Citycar da 26 kWh e 220 km dichiarati, nuova Suzuki Ignis arriva con trazione anteriore e dimensioni pensate per l'uso urbano quotidiano",
       "date": "2026-12-28T16:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:0b76d51d51be",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Hornsea 3, il più grande eolico offshore al mondo",
-      "url": "https://www.vaielettrico.it/hornsea-3-il-piu-grande-eolico-offshore-al-mondo/",
-      "image": null,
-      "summary": "Hornsea 3, il più grande parco eolico offshore mai realizzato finora ha iniziato a immettere elettricità nella rete… L'articolo Hornsea 3, il più grande eolico offshore al mondo proviene da Vaielettrico .",
-      "date": "2026-12-28T15:10:53.0000000Z"
-    },
-    {
-      "id": "vaielettrico:eee75ba4d5a4",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Ferrari in fiamme a Cortina: fosse stata l’elettrica…",
-      "url": "https://www.vaielettrico.it/la-ferrari-in-fiamme-a-cortina-fosse-stata-lelettrica/",
-      "image": null,
-      "summary": "La Ferrari in fiamme a Cortina: immaginate che cosa si sarebbe detto se si fosse trattato della Luce,… L'articolo La Ferrari in fiamme a Cortina: fosse stata l’elettrica… proviene da Vaielettrico .",
-      "date": "2026-12-28T14:37:18.0000000Z"
     },
     {
       "id": "insideevs:86c3b975e409",
@@ -447,18 +387,6 @@
       "date": "2026-12-28T12:00:00.0000000Z"
     },
     {
-      "id": "vaielettrico:1283eb777af8",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Il mio 2026 elettrico: inziamo con una Cayenne Turbo",
-      "url": "https://www.vaielettrico.it/il-mio-2026-elettrico-inziamo-con-una-cayenne-turbo/",
-      "image": null,
-      "summary": "Il mio 2026 elettrico / È già tempo di bilanci, per descrivere come vanno veramente le auto elettriche… L'articolo Il mio 2026 elettrico: inziamo con una Cayenne Turbo proviene da Vaielettrico .",
-      "date": "2026-12-28T10:55:07.0000000Z"
-    },
-    {
       "id": "insideevs:269a4bd94f81",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -481,54 +409,6 @@
       "image": "https://cdn.motor1.com/images/mgl/rK6809/s3/batterie-delle-auto-elettriche-l-ai-rende-piu-precisa-la-carica-quando-tutto-cambia.jpg",
       "summary": "Un nuovo metodo unisce modelli fisici e reti neurali per stimare la carica anche a freddo",
       "date": "2026-12-28T08:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:793b39e44537",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "King Long, 255 autobus elettrici a Roma e nuove commesse. Montoro (Dierre): «La nostra forza è l’assistenza»",
-      "url": "https://www.vaielettrico.it/king-long-255-autobus-elettrici-a-roma-e-nuove-commesse-montoro-dierre-la-nostra-forza-e-lassistenza/",
-      "image": null,
-      "summary": "King Long si fa strada in Italia. Dalla maxi fornitura di autobus elettrici per Roma Capitale alle nuove… L'articolo King Long, 255 autobus elettrici a Roma e nuove commesse. Montoro (Dierre): «La nostra forza è l’ass...",
-      "date": "2026-12-28T06:31:27.0000000Z"
-    },
-    {
-      "id": "insideevs:ee4319446d58",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Wallbox a casa, dal 2027 il CIR è obbligatorio ma non per tutti",
-      "url": "https://insideevs.it/news/819862/wallbox-cir-obbligo-2027/",
-      "image": "https://cdn.motor1.com/images/mgl/zx0noL/s3/wallbox-a-casa-dal-2027-il-cir-e-obbligatorio-ma-non-per-tutti.jpg",
-      "summary": "Il controllore scatta solo sui punti installati o sostituiti da quella data, non su quelli già a norma",
-      "date": "2026-12-28T06:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:c1d727b2c10e",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Come gli USA vogliono diventare una potenza dell'auto elettrica",
-      "url": "https://insideevs.it/news/819710/auto-elettrica-usa-novita-investimenti/",
-      "image": "https://cdn.motor1.com/images/mgl/y21wxb/s3/u.s.-ev-supply-chain-art.jpg",
-      "summary": "Dalle batterie Ford ai magneti per GM, prende forma una filiera americana che punta a ridurre costi e dipendenza dalla Cina",
-      "date": "2026-12-27T06:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:6713e4e316e1",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Mercedes-AMG elettrica che vuole farti dimenticare il V8",
-      "url": "https://insideevs.it/reviews/819733/mercedes-amg-gt-la-prova/",
-      "image": "https://cdn.motor1.com/images/mgl/JO6R2M/s3/2027-mercedes-amg-gt-electric.jpg",
-      "summary": "Oltre 1.100 CV, ricarica a 600 kW e tecnologia derivata dalla Formula 1. L'abbiamo guidata sul circuito di Austin",
-      "date": "2026-12-26T06:00:00.0000000Z"
     }
   ]
 }

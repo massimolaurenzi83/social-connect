@@ -1,7 +1,31 @@
 {
   "category": "cucina",
-  "updated": "2026-12-29T12:54:39.4987304Z",
+  "updated": "2026-12-29T20:38:45.4825481Z",
   "items": [
+    {
+      "id": "giallozafferano:15eb8b6b9112",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Polpettone di maiale",
+      "url": "https://ricette.giallozafferano.it/Polpettone-di-maiale.html",
+      "image": "https://www.giallozafferano.it/images/370-37030/Polpettone-di-maiale_1200x800.jpg",
+      "summary": "Il polpettone di maiale è un secondo piatto di carne morbido e succoso, perfetto da portare in tavola per il pranzo della domenica o per un'occasione speciale come il cenone di Capodanno . In questa ricetta abbiamo ar...",
+      "date": "2026-12-29T15:55:00.0000000Z"
+    },
+    {
+      "id": "giallozafferano:7cf68a34d06b",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Bloody Mary",
+      "url": "https://ricette.giallozafferano.it/Bloody-Mary.html",
+      "image": "https://www.giallozafferano.it/images/370-37036/Bloody-Mary_1200x800.jpg",
+      "summary": "Il Bloody Mary è un celebre cocktail a base di vodka e succo di pomodoro, caratterizzato da un gusto sapido, speziato e piacevolmente piccante. Con il suo colore rosso intenso e l'inconfondibile guarnizione di sedano,...",
+      "date": "2026-12-29T15:21:00.0000000Z"
+    },
     {
       "id": "dissapore:c16a8924e2bd",
       "sourceId": "dissapore",
@@ -265,30 +289,6 @@
       "image": "https://www.giallozafferano.it/images/370-37011/Insalata-di-lenticchie-invernale_1200x800.jpg",
       "summary": "L’ insalata di lenticchie invernale è un piatto vegetariano da gustare tiepido, che valorizza i colori e i sapori degli ingredienti di stagione. A differenza delle classiche insalate di legumi , questa versione preved...",
       "date": "2026-12-21T16:43:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:a31c1eaf5aa6",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Terrina di pesce delle feste",
-      "url": "https://ricette.giallozafferano.it/Terrina-di-pesce-delle-feste.html",
-      "image": "https://www.giallozafferano.it/images/369-36982/Terrina-di-pesce-delle-feste_1200x800.jpg",
-      "summary": "La terrina di pesce delle feste è un antipasto freddo e senza cottura, perfetto per arricchire il menù della Vigilia di Natale o il cenone di Capodanno. Le fettine di salmone affumicato avvolgono un cuore cremoso a ba...",
-      "date": "2026-12-21T14:17:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:38c5b494f81f",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Risotto allo zafferano con arancia e liquirizia",
-      "url": "https://ricette.giallozafferano.it/Risotto-allo-zafferano-con-arancia-e-liquirizia.html",
-      "image": "https://www.giallozafferano.it/images/368-36840/Risotto-allo-zafferano-con-arancia-e-liquirizia_1200x800.jpg",
-      "summary": "Il risotto allo zafferano con arancia e liquirizia è un primo piatto dai sapori insoliti e accattivanti, perfetto per sorprendere i vostri ospiti con un abbinamento che osa con gusto e stuzzica la curiosità. Al profum...",
-      "date": "2026-12-21T09:56:00.0000000Z"
     }
   ]
 }
