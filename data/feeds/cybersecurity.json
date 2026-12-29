@@ -1,7 +1,67 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-29T04:21:53.0580396Z",
+  "updated": "2026-12-29T12:54:39.5278214Z",
   "items": [
+    {
+      "id": "cybersecurity360:fc16110ccd90",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/effetto-spettatore-nei-soc-quando-la-responsabilita-condivisa-diventa-una-vulnerabilita/",
+      "image": null,
+      "summary": "La visibilità di una minaccia non garantisce la capacità di reagire. Quando tutti ricevono lo stesso allarme, ciascuno può presumere che intervenga qualcun altro. L'effetto spettatore mette in discussione la governanc...",
+      "date": "2026-12-29T11:21:12.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6bf3694b2fbd",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "AI in azienda: il rischio cambia anche quando la licenza resta la stessa",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/ai-in-azienda-il-rischio-cambia-anche-quando-la-licenza-resta-la-stessa/",
+      "image": null,
+      "summary": "I casi Cursor e Claude Desktop evidenziano due criticità diverse, dalla compromissione della filiera software alla trasparenza dei trattamenti. Per CISO, IT manager e CdA si pone un problema comune: come autorizzare e...",
+      "date": "2026-12-29T10:41:36.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:5b4d38698c38",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "VPN per navigare in sicurezza: Proton VPN protegge fino a 10 dispositivi e offre oltre 20.000 server in 140 Paesi",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/vpn-navigare-sicurezza-proton-protezione-dispositivi/",
+      "image": null,
+      "summary": "Una VPN per navigare in sicurezza protegge il traffico internet e limita l'esposizione dei dati personali. Proton VPN propone oltre 20.000 server in 140 Paesi, crittografia avanzata, politica no-log e connessioni per ...",
+      "date": "2026-12-29T10:34:22.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:0e038aad361b",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Quali competenze servono oggi al CISO: tecnica o strategia di business?",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/quali-competenze-servono-oggi-al-ciso-tecnica-o-strategia-di-business/",
+      "image": null,
+      "summary": "Il ruolo del Chief Information Security Officer sta cambiando rapidamente, richiedendo un equilibrio complesso tra competenze tecniche operative, capacità di leadership e visione strategica per guidare la resilienza a...",
+      "date": "2026-12-29T09:33:43.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:1d8968f752c5",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle",
+      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/dpia-lia-e-fria-quando-servono-in-quale-ordine-e-come-coordinarle/",
+      "image": null,
+      "summary": "La DPIA si apre per prima e si chiude per ultima: una regola solo apparentemente controintuitiva. Il coordinamento con LIA e FRIA richiede infatti un processo decisionale integrato, nel quale la base giuridica, le sce...",
+      "date": "2026-12-29T08:00:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:7064a2c80abb",
       "sourceId": "cybersecurity360",
@@ -61,66 +121,6 @@
       "image": null,
       "summary": "L'attacco informatico a Nexi ha coinvolto dati di carte relativi a circa 42 mila transazioni, anche i codici di sicurezza (CVV) in alcuni casi. Il gruppo riferisce di aver contenuto l'incidente, ma restano da chiarire...",
       "date": "2026-12-26T09:32:23.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:efbf2cf11ed3",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Dora, incidenti informatici: come segnalarli alla Banca d’Italia",
-      "url": "https://www.cybersecurity360.it/legal/dora-incidenti-informatici-come-segnalarli-alla-banca-ditalia/",
-      "image": null,
-      "summary": "La Banca d’Italia ha pubblicato le istruzioni e il modulo per la segnalazione degli incidenti informatici gravi nel quadro di Dora. Dal primo gennaio 2027 l’obbligo si estende agli intermediari dell’articolo 106 del T...",
-      "date": "2026-12-25T19:47:28.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:1192964aa0e8",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Attacco ad A2A a Natale: chiariamo le conseguenze",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/",
-      "image": null,
-      "summary": "Un tentativo di attacco informatico ad A2A ha bloccato sito, area clienti e app dalla Vigilia. Non sono accertati furti di dati o danni alle forniture. Chiariamo punti chiave, distinguendo tra DDoS e intrusione, il co...",
-      "date": "2026-12-25T19:19:03.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:386d7bb8d31b",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/avast-antivirus-sconti-60-per-cento-protezione-dispositivi/",
-      "image": null,
-      "summary": "Avast propone sconti fino al 60% sul primo anno per le sue soluzioni di sicurezza. I pacchetti proteggono fino a 10 dispositivi e includono strumenti contro malware, ransomware, phishing e truffe online. L'offerta com...",
-      "date": "2026-12-25T09:24:38.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:2e6962dc66ec",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Mamma ho perso il controllo!",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/mamma-ho-perso-il-controllo/",
-      "image": null,
-      "summary": "Mantenere la capacità di controllare asset e strumenti impiegati nella gestione della sicurezza cyber dell'organizzazione è un must-have fondamentale, soprattutto con una frontiera tecnologica in costante evoluzione, ...",
-      "date": "2026-12-24T08:52:35.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:66730978eb02",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/cyber-attacchi-e-escalation-e-il-2027-si-annuncia-terribile-ecco-perche/",
-      "image": null,
-      "summary": "I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono sommerse. Idem gli esperti. Che ci aspetta? L...",
-      "date": "2026-12-24T07:14:00.0000000Z"
     }
   ]
 }
