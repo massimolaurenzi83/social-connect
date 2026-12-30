@@ -1,7 +1,19 @@
 {
   "category": "ai",
-  "updated": "2026-12-30T01:36:56.0551960Z",
+  "updated": "2026-12-30T08:39:18.6013617Z",
   "items": [
+    {
+      "id": "ai4business:74a00d25c491",
+      "sourceId": "ai4business",
+      "source": "AI4Business",
+      "platform": "rss",
+      "category": "ai",
+      "title": "Infrastrutture IT e OT: come governare l’AI in sicurezza",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/infrastrutture-it-e-ot-come-governare-lai-in-sicurezza/",
+      "image": null,
+      "summary": "L’AI introduce nuove dipendenze nelle infrastrutture IT e OT e rende più delicato il passaggio dalle raccomandazioni alle azioni automatiche. Per proteggere i processi critici servono visibilità, limiti agli agenti, c...",
+      "date": "2026-12-30T08:00:00.0000000Z"
+    },
     {
       "id": "ai4business:be6edaa0fe96",
       "sourceId": "ai4business",
@@ -109,18 +121,6 @@
       "image": null,
       "summary": "La nuova Costituzione di Claude chiarisce i principi di addestramento del modello, ma non sostituisce gli obblighi dell'AI Act né la governance delle organizzazioni. Per imprese ed enti europei che integrano modelli d...",
       "date": "2026-12-24T10:46:14.0000000Z"
-    },
-    {
-      "id": "ai4business:cf2bd96c871f",
-      "sourceId": "ai4business",
-      "source": "AI4Business",
-      "platform": "rss",
-      "category": "ai",
-      "title": "OSS Scanner di Anthropic trova le falle nell’open source, ma solo una su quattro viene corretta",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/oss-scanner-di-anthropic-trova-le-falle-nellopen-source-ma-solo-una-su-quattro-viene-corretta/",
-      "image": null,
-      "summary": "OSS Scanner ha inviato 85.077 segnalazioni a 594 progetti open source. Ogni report costa in media 79 dollari, le patch scritte da Claude tornano indietro nello 0,2% dei casi contro il 2,3% di quelle dei manutentori. I...",
-      "date": "2026-12-24T09:24:35.0000000Z"
     },
     {
       "id": "guerredirete:9ede4d02a7b9",

@@ -1,7 +1,31 @@
 {
   "category": "scienza",
-  "updated": "2026-12-30T01:36:56.0437773Z",
+  "updated": "2026-12-30T08:39:18.6210964Z",
   "items": [
+    {
+      "id": "media-inaf:defd111b8f62",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Giovanni Schiaparelli da Milano a Marte",
+      "url": "https://www.media.inaf.it/2026/12/30/giovanni-schiaparelli-mario-carpino/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/cover-carpino-due-150x150.jpg",
+      "summary": "Il libro di Mario Carpino racconta la vita e la storia di uno dei più grandi astronomi italiani: Giovanni Schiaparelli, colui che per primo osservò i canali marziani. Un’illusione ottica che ha fatto nascere la planet...",
+      "date": "2026-12-30T06:58:41.0000000Z"
+    },
+    {
+      "id": "focus:7fcaf2de4bff",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "La scienza della città di ghiaccio in Cina",
+      "url": "https://www.focus.it/cultura/curiosita/harbin-ice-snow-world-citta-ghiaccio-record",
+      "image": "https://www.focus.it/images/2026/12/29/harbin-citta-di-ghiaccio_w630.jpg?imbypass=true",
+      "summary": "Ad Harbin, dove le temperature invernali possono scendere sotto i −30 °C, sorge il più grande parco di ghiaccio e neve del mondo: ecco la fisica, la termodinamica e l'ingegneria che rendono possibile questa metropoli ...",
+      "date": "2026-12-30T05:00:00.0000000Z"
+    },
     {
       "id": "curiuss:0zTUozAxQLo",
       "sourceId": "curiuss",
@@ -222,18 +246,6 @@
       "date": "2026-12-27T11:00:00.0000000Z"
     },
     {
-      "id": "focus:80629e8ffeb4",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Perché nel Medioevo il sesso era vietato domenica?",
-      "url": "https://www.focus.it/cultura/storia/perche-nel-medioevo-le-coppie-sposate-non-potevano-fare-sesso-di-domenica-era-una-forma-di-controllo-delle-nascite",
-      "image": "https://www.focus.it/images/2026/12/21/sesso-medioevo_w630.jpg?imbypass=true",
-      "summary": "Dalle regole imposte dalla Chiesa ai divieti durante Quaresima, feste religiose e gravidanza: i giorni di astinenza nel Medioevo erano così numerosi da funzionare come metodo di controllo delle nascite.",
-      "date": "2026-12-27T10:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:b5c4122c13e8",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -394,18 +406,6 @@
       "summary": "",
       "videoId": "4-K2f2nm6WY",
       "date": "2026-12-22T12:00:17.0000000Z"
-    },
-    {
-      "id": "media-inaf:93c8932d6b1d",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Quando l’universo diventò infinito",
-      "url": "https://www.media.inaf.it/2026/12/22/gianluca-masi-universo-infinito/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Cover-Masi-Castelvecchi-150x150.jpg",
-      "summary": "La storia di una sconcertante scoperta, ovvero che la Via Lattea non coincide con l'universo ma non è che una delle tante galassie che lo popolano. Nel saggio “Quando l'universo diventò infinito” (Castelvecchi, 2026) ...",
-      "date": "2026-12-22T06:58:37.0000000Z"
     },
     {
       "id": "geopop:tU_-KEY8cmE",
