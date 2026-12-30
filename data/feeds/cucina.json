@@ -1,7 +1,43 @@
 {
   "category": "cucina",
-  "updated": "2026-12-30T08:39:18.6499390Z",
+  "updated": "2026-12-30T16:33:24.5239435Z",
   "items": [
+    {
+      "id": "dissapore:e92106a29d45",
+      "sourceId": "dissapore",
+      "source": "Dissapore",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "A Napoli hanno fatto il funerale alla mozzarella",
+      "url": "https://www.dissapore.com/notizie/a-napoli-hanno-fatto-il-funerale-alla-mozzarella/",
+      "image": null,
+      "summary": "Bara, banda e corone fino a piazza del Plebiscito: gli allevatori bufalini chiedono di essere pagati di più. Vediamo quali sono le richieste e le proposte per una filiera più equa della mozzarella. L'articolo A Napoli...",
+      "date": "2026-12-30T13:22:04.0000000Z"
+    },
+    {
+      "id": "giallozafferano:ff6eb25ac052",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Patate ripiene di radicchio e taleggio filante",
+      "url": "https://ricette.giallozafferano.it/Patate-ripiene-di-radicchio-e-taleggio-filante.html",
+      "image": "https://www.giallozafferano.it/images/370-37033/Patate-ripiene-di-radicchio-e-taleggio-filante_1200x800.jpg",
+      "summary": "Le patate ripiene di radicchio e taleggio filante sono una sfiziosa variante delle classiche patate ripiene al forno, caratterizzata da una farcitura cremosa e una superficie gratinata. Il gusto amarognolo del radicch...",
+      "date": "2026-12-30T11:59:00.0000000Z"
+    },
+    {
+      "id": "dissapore:10e63a92ee0a",
+      "sourceId": "dissapore",
+      "source": "Dissapore",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Dalle patate sulla Luna ai biscotti di plastica: 10 invenzioni del 2026 che cambieranno il nostro modo di mangiare",
+      "url": "https://www.dissapore.com/cucina/dalle-patate-sulla-luna-ai-biscotti-di-plastica-10-invenzioni-del-2026-che-cambieranno-il-nostro-modo-di-mangiare/",
+      "image": null,
+      "summary": "Si conclude un anno di scoperte e nuove tecniche enogastronomiche, soprattutto nell'ambito della sostenibilità: peccato che nessuna sia italiana. L'articolo Dalle patate sulla Luna ai biscotti di plastica: 10 invenzio...",
+      "date": "2026-12-30T11:18:09.0000000Z"
+    },
     {
       "id": "giallozafferano:15eb8b6b9112",
       "sourceId": "giallozafferano",
@@ -159,30 +195,6 @@
       "date": "2026-12-24T16:39:45.0000000Z"
     },
     {
-      "id": "dissapore:2e2d09c2fd2a",
-      "sourceId": "dissapore",
-      "source": "Dissapore",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "il rilancio di BrewDog sta funzionando?",
-      "url": "https://www.dissapore.com/notizie/il-rilancio-di-brewdog-sta-funzionando/",
-      "image": null,
-      "summary": "Quasi 600.000 sterline in undici giorni e ordini del Black Friday a +45%: la nuova proprietà parla di rimonta. I numeri sono buoni, ma per un vero rilancio del marchio la strada è ancora lunga. L'articolo il rilancio ...",
-      "date": "2026-12-24T14:52:12.0000000Z"
-    },
-    {
-      "id": "dissapore:316a28142368",
-      "sourceId": "dissapore",
-      "source": "Dissapore",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Il vostro caviale di Capodanno è cinese? Ecco come leggere la scatoletta",
-      "url": "https://www.dissapore.com/notizie/il-vostro-caviale-di-capodanno-e-cinese-ecco-come-leggere-la-scatoletta/",
-      "image": null,
-      "summary": "Metà del caviale mondiale arriva dalla Cina, e una sola azienda ne fa quasi il 40%. L'origine si può scoprire anche quando nessuno la racconta, ma bisogna saper leggere un codice. L'articolo Il vostro caviale di Capod...",
-      "date": "2026-12-24T11:59:34.0000000Z"
-    },
-    {
       "id": "giallozafferano:b32191894fa4",
       "sourceId": "giallozafferano",
       "source": "GialloZafferano",
@@ -277,18 +289,6 @@
       "image": "https://www.giallozafferano.it/images/370-37009/Torta-rustica-della-befana_1200x800.jpg",
       "summary": "La torta rustica della befana è un a torta rustica sfiziosa e scenografica pensata per festeggiare l'Epifania con un pizzico di fantasia. Due strati di pasta sfoglia racchiudono un morbido ripieno di ricotta e salame ...",
       "date": "2026-12-21T17:01:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:4c5d992f370a",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Insalata di lenticchie invernale",
-      "url": "https://ricette.giallozafferano.it/Insalata-di-lenticchie-invernale.html",
-      "image": "https://www.giallozafferano.it/images/370-37011/Insalata-di-lenticchie-invernale_1200x800.jpg",
-      "summary": "L’ insalata di lenticchie invernale è un piatto vegetariano da gustare tiepido, che valorizza i colori e i sapori degli ingredienti di stagione. A differenza delle classiche insalate di legumi , questa versione preved...",
-      "date": "2026-12-21T16:43:00.0000000Z"
     }
   ]
 }

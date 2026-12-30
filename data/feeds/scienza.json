@@ -1,7 +1,55 @@
 {
   "category": "scienza",
-  "updated": "2026-12-30T08:39:18.6210964Z",
+  "updated": "2026-12-30T16:33:24.5821938Z",
   "items": [
+    {
+      "id": "focus:c2d2d1da826c",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Spumante: il segreto delle bollicine verticali",
+      "url": "https://www.focus.it/cultura/curiosita/perche-nello-spumante-le-bollicine-salgono-in-verticale",
+      "image": "https://www.focus.it/images/2026/12/28/calice-di-spumante_w630.jpg?imbypass=true",
+      "summary": "I tensioattivi presenti nello spumante influenzano il modo in cui le bolle salgono verso la superficie: nell'acqua frizzante procedono a zig zag.",
+      "date": "2026-12-30T13:00:00.0000000Z"
+    },
+    {
+      "id": "focus:ecde252c87ad",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Meno zucchero da piccoli per la salute mentale",
+      "url": "https://www.focus.it/scienza/salute/ridurre-lo-zucchero-nei-primi-mille-giorni-protegge-la-salute-mentale",
+      "image": "https://www.focus.it/images/2026/12/23/bambino-e-dolci_w630.jpg?imbypass=true",
+      "summary": "Una minore esposizione allo zucchero nelle fasi iniziali dello sviluppo sembra collegata a un rischio minore di ansia e depressione in età adulta.",
+      "date": "2026-12-30T10:00:00.0000000Z"
+    },
+    {
+      "id": "focus:6cc72600d63b",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Giovanni Marfia | Cervello in quota: che succede quando voliamo?",
+      "url": "https://www.focus.it/talks/cervello-in-quota-che-succede-quando-voliamo",
+      "image": "https://www.focus.it/images/2026/12/16/cover-cervello-in-quota_w630.jpg?imbypass=true",
+      "summary": "A Focus Live 2026 Giovanni Marfia ha raccontato come cervello e corpo reagiscono al volo ad alta quota e allo spazio, tra cali di ossigeno, accelerazioni, microgravità e radiazioni cosmiche.",
+      "date": "2026-12-30T07:00:00.0000000Z"
+    },
+    {
+      "id": "focus:cbdc5ee8af00",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Abbiamo ritrovato una lucciola perduta",
+      "url": "https://www.focus.it/ambiente/animali/dopo-43-anni-abbiamo-ritrovato-una-lucciola-perduta",
+      "image": "https://www.focus.it/images/2026/12/24/pyractomena-angulata_w630.jpeg?imbypass=true",
+      "summary": "Nel Delaware e in Virginia, due scienziati hanno riscoperto una lucciola che non veniva osservata da più di 40 anni.",
+      "date": "2026-12-30T07:00:00.0000000Z"
+    },
     {
       "id": "media-inaf:defd111b8f62",
       "sourceId": "media-inaf",
@@ -150,6 +198,18 @@
       "date": "2026-12-28T11:00:00.0000000Z"
     },
     {
+      "id": "focus:fb55c582ec72",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Perché vediamo tutto nero",
+      "url": "https://www.focus.it/comportamento/psicologia/perche-vediamo-tutto-nero",
+      "image": "https://www.focus.it/images/2026/12/30/area-x-moro-mauretto_w630.jpg?imbypass=true",
+      "summary": "Siamo convinti che il mondo vada sempre peggio, ma siamo sicuri di conoscerlo? Il 20 gennaio a Torino Giacomo Moro Mauretto ci mette alla prova con un talk-quiz.",
+      "date": "2026-12-28T10:00:00.0000000Z"
+    },
+    {
       "id": "media-inaf:f07505664cdf",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -174,30 +234,6 @@
       "date": "2026-12-28T08:00:00.0000000Z"
     },
     {
-      "id": "focus:40a26bd52d92",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Usa-Cuba: storia del lungo braccio di ferro",
-      "url": "https://www.focus.it/cultura/storia/le-mani-su-cuba-storia-del-lungo-e-tormentato-rapporto-tra-gli-stati-uniti-e-l-isola-caraibica",
-      "image": "https://www.focus.it/images/2026/12/26/relitto-maine_w630.jpg?imbypass=true",
-      "summary": "Dalla guerra ispano-americana del 1898 al protettorato, passando per il \"casinò\" di Batista, Fidel Castro e la Baia dei Porci: un secolo di scontri e ingerenze tra Cuba e gli Stati Uniti.",
-      "date": "2026-12-28T08:00:00.0000000Z"
-    },
-    {
-      "id": "focus:125a066f465e",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Marco Cattaneo, Fabrizio Maiello, Corrado Sinigaglia | Un pallone da calcio può salvare una vita",
-      "url": "https://www.focus.it/talks/un-pallone-da-calcio-puo-salvare-una-vita",
-      "image": "https://www.focus.it/images/2026/12/16/cover-pallone-da-calci-salvare-una-vita-_w630.jpg?imbypass=true",
-      "summary": "A Focus Live 2026, Marco Cattaneo, Fabrizio Maiello e Corrado Sinigaglia hanno esplorato come il gesto atletico e il movimento quotidiano possano riabilitare il cervello in contesti estremi.",
-      "date": "2026-12-28T07:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:b54ac03a09dd",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -208,42 +244,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/field-150x150.jpg",
       "summary": "Un bolide luminoso quasi quanto la Luna piena ha solcato i cieli del Piemonte nelle prime ore del 22 dicembre. Stando ai calcoli degli esperti della rete Prisma dell’Inaf, uno o più frammenti potrebbero essere arrivat...",
       "date": "2026-12-28T05:58:22.0000000Z"
-    },
-    {
-      "id": "focus:ff66576cdc39",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Perché gli uccelli spalmano formiche sulle piume?",
-      "url": "https://www.focus.it/ambiente/animali/uccelli-fanno-prevenzione-con-formiche",
-      "image": "https://www.focus.it/images/2026/12/22/anting_w630.jpg?imbypass=true",
-      "summary": "Abbiamo scoperto a cosa serve l’“anting”, un comportamento diffuso tra gli uccelli che prevede di ricoprirsi di formiche.",
-      "date": "2026-12-28T05:00:00.0000000Z"
-    },
-    {
-      "id": "focus:940e5c1c7540",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Remember Me porta l'AI personale nell'organizzazione di ogni giorno",
-      "url": "https://www.focus.it/native/Remember-me-porta-ai-personale-organizzazione-di-ogni-giorno",
-      "image": "https://www.focus.it/images/2026/12/14/maia-l-assistente-personale-di-remember-me_w630.jpeg?imbypass=true",
-      "summary": "Memoria contestuale, integrazioni e proattività sono i pilastri di MAIA, l'assistente con cui Remember Me Technologies punta ad alleggerire la gestione degli impegni",
-      "date": "2026-12-27T23:00:00.0000000Z"
-    },
-    {
-      "id": "focus:222514d88c2a",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "La fisica dell’attesa",
-      "url": "https://www.focus.it/scienza/scienze/la-fisica-dell-attesa-cosi-scegliamo-il-nostro-posto-in-stazione",
-      "image": "https://www.focus.it/images/2026/12/23/persone-in-stazione_w630.jpg?imbypass=true",
-      "summary": "Panchine e tabelloni ci attirano, le altre persone ci tengono a distanza: un modello matematico descrive i fattori che determinano la fisica dell’attesa in stazione.",
-      "date": "2026-12-27T11:00:00.0000000Z"
     },
     {
       "id": "media-inaf:b5c4122c13e8",
