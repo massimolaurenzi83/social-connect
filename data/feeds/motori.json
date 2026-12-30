@@ -1,7 +1,67 @@
 {
   "category": "motori",
-  "updated": "2026-12-30T16:33:24.5752733Z",
+  "updated": "2026-12-30T22:26:28.4530321Z",
   "items": [
+    {
+      "id": "vaielettrico:4dc5ad1a363f",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Monopattini a Roma, prima dello stop la parola agli esperti",
+      "url": "https://www.vaielettrico.it/monopattini-a-roma-prima-dello-stop-la-parola-agli-esperti/",
+      "image": null,
+      "summary": "Gualtieri istituisce una commissione tecnico-scientifica sulla sicurezza di monopattini e biciclette. Valuterà anche gli effetti di un’eventuale chiusura… L'articolo Monopattini a Roma, prima dello stop la parola agli...",
+      "date": "2026-12-30T20:39:27.0000000Z"
+    },
+    {
+      "id": "motor1:d124cfac8576",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Audi Quattro (1984), Perché Comprarla... Classic",
+      "url": "https://it.motor1.com/reviews/820339/audi-quattro-rally-turbo-prova/",
+      "image": "https://cdn.motor1.com/images/mgl/YAbnvj/s3/audi-quattro-1984-perche-comprarla...-classic.jpg",
+      "summary": "Cinque cilindri, 4x4 e un cruscotto parlante: abbiamo provato la coupé che, dagli anni '80, ha cambiato i rally e il marchio Audi!",
+      "date": "2026-12-30T19:00:00.0000000Z"
+    },
+    {
+      "id": "hdmotori:f88d92a603ea",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Stellantis rivoluziona l’abitacolo: il cruscotto lo personalizzi tu",
+      "url": "https://www.hdmotori.it/stellantis-brevetto-binario-elettrico-cruscotto/",
+      "image": null,
+      "summary": "Un brevetto USA svela l'idea di Stellantis: un binario alimentato lungo la plancia per agganciare e spostare smartphone, comandi, bocchette e portaoggetti senza cavi The post Stellantis rivoluziona l’abitacolo: il cru...",
+      "date": "2026-12-30T18:00:10.0000000Z"
+    },
+    {
+      "id": "vaielettrico:18823df871b5",
+      "sourceId": "vaielettrico",
+      "source": "Vaielettrico",
+      "platform": "rss",
+      "category": "motori",
+      "title": "27 mila km con la Spring / Il mio 2026 elettrico",
+      "url": "https://www.vaielettrico.it/27-mila-km-con-la-spring-il-mio-2026-elettrico/",
+      "image": null,
+      "summary": "27 mila km con la Dacia Spring: senza particolari problemi e un bilancio positivo, fatta eccezione per i… L'articolo 27 mila km con la Spring / Il mio 2026 elettrico proviene da Vaielettrico .",
+      "date": "2026-12-30T17:09:24.0000000Z"
+    },
+    {
+      "id": "hdmotori:f0b26de53cdf",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Ford Fiesta elettrica si farà: anche in versione ST da 215 CV?",
+      "url": "https://www.hdmotori.it/ford-fiesta-elettrica-piattaforma-renault-5-versione-st/",
+      "image": null,
+      "summary": "Ford rilancia in Europa dopo il crollo delle vendite: addio a Explorer e Capri nel 2028, arrivano le nuove elettriche su base Renault 5, il WRC e una possibile ST The post Ford Fiesta elettrica si farà: anche in versi...",
+      "date": "2026-12-30T17:00:58.0000000Z"
+    },
     {
       "id": "vaielettrico:93c47176fcbf",
       "sourceId": "vaielettrico",
@@ -123,18 +183,6 @@
       "date": "2026-12-30T12:00:07.0000000Z"
     },
     {
-      "id": "insideevs:022dbb19ed7b",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Auto elettriche, l'UE corre sulle flotte mentre l’Italia resta al palo",
-      "url": "https://insideevs.it/news/820348/auto-elettriche-divario-italia-europa/",
-      "image": "https://cdn.motor1.com/images/mgl/Znlewe/s3/auto-elettriche-cresce-il-divario-fra-italia-e-europa.jpg",
-      "summary": "Le immatricolazioni crescono in Europa grazie alle flotte aziendali, mentre in Italia il mercato privato frena nonostante gli incentivi",
-      "date": "2026-12-30T12:00:00.0000000Z"
-    },
-    {
       "id": "motor1:57e869d90fef",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -144,6 +192,18 @@
       "url": "https://it.motor1.com/features/820434/esenzione-bollo-auto-campania-lazio-lombardia-piemonte/",
       "image": "https://cdn.motor1.com/images/mgl/qk83OJ/s3/bollo-auto-regioni-italia.jpg",
       "summary": "Per chi ha il bollo con addebito automatico cambiano scadenze, limiti di potenza e obbligo di revoca",
+      "date": "2026-12-30T12:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:022dbb19ed7b",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Auto elettriche, l'UE corre sulle flotte mentre l’Italia resta al palo",
+      "url": "https://insideevs.it/news/820348/auto-elettriche-divario-italia-europa/",
+      "image": "https://cdn.motor1.com/images/mgl/Znlewe/s3/auto-elettriche-cresce-il-divario-fra-italia-e-europa.jpg",
+      "summary": "Le immatricolazioni crescono in Europa grazie alle flotte aziendali, mentre in Italia il mercato privato frena nonostante gli incentivi",
       "date": "2026-12-30T12:00:00.0000000Z"
     },
     {
@@ -195,18 +255,6 @@
       "date": "2026-12-30T11:00:22.0000000Z"
     },
     {
-      "id": "insideevs:fbe367f13539",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Opel Corsa elettrica, tutti i prezzi e gli allestimenti",
-      "url": "https://insideevs.it/news/816397/opel-corsa-elettrica-prezzi-allestimenti/",
-      "image": "https://cdn.motor1.com/images/mgl/YAqewj/s3/opel-corsa-electric-gs-2025-im-test.jpg",
-      "summary": "Dalla nuova Start alla GSE con differenziale autobloccante: quanto costa e cosa offre la compatta elettrica di Opel",
-      "date": "2026-12-30T11:00:00.0000000Z"
-    },
-    {
       "id": "motor1:30a6733831f8",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -216,6 +264,18 @@
       "url": "https://it.motor1.com/news/820440/prezzi-benzina-diesel-prima-capodanno-2026/",
       "image": "https://cdn.motor1.com/images/mgl/eoWkMV/s3/prezzi-benzina-e-diesel-prima-di-capodanno.jpg",
       "summary": "I prezzi dei carburanti alla vigilia del 2027, mentre domani scade il price cap di Eni ed Enilive e Q8",
+      "date": "2026-12-30T11:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:fbe367f13539",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Opel Corsa elettrica, tutti i prezzi e gli allestimenti",
+      "url": "https://insideevs.it/news/816397/opel-corsa-elettrica-prezzi-allestimenti/",
+      "image": "https://cdn.motor1.com/images/mgl/YAqewj/s3/opel-corsa-electric-gs-2025-im-test.jpg",
+      "summary": "Dalla nuova Start alla GSE con differenziale autobloccante: quanto costa e cosa offre la compatta elettrica di Opel",
       "date": "2026-12-30T11:00:00.0000000Z"
     },
     {
@@ -255,18 +315,6 @@
       "date": "2026-12-30T09:30:17.0000000Z"
     },
     {
-      "id": "hdmotori:e39b2c146f76",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Noleggio auto senza anticipo: quali costi e servizi considerare",
-      "url": "https://www.hdmotori.it/noleggio-auto-senza-anticipo-quali-costi-e-servizi-considerare/",
-      "image": null,
-      "summary": "Canone mensile, chilometraggio, franchigia e manutenzione sono gli aspetti da valutare per valutare la migliore soluzione di noleggio The post Noleggio auto senza anticipo: quali costi e servizi considerare appeared f...",
-      "date": "2026-12-30T09:00:12.0000000Z"
-    },
-    {
       "id": "motor1:9f3c24ccbef5",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -301,18 +349,6 @@
       "image": null,
       "summary": "ID.Up in arrivo: dopo i recenti avvistamenti in strada in versione “cammuffata”, ora arriva l’ufficialità. La Volkswagen Up!… L'articolo Volkswagen ID.Up, il ritorno della piccola citycar proviene da Vaielettrico .",
       "date": "2026-12-30T08:10:32.0000000Z"
-    },
-    {
-      "id": "hdmotori:f6a2fc22ca28",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Nuova ID. Up: la piccola elettrica Volkswagen si fa vedere su strada",
-      "url": "https://www.hdmotori.it/volkswagen-id-up-spotted-foto/",
-      "image": null,
-      "summary": "La nuova citycar a batteria è stata fotografata durante i test: arriverà nel 2027, con dimensioni compatte e un prezzo atteso intorno a 20.000 euro The post Nuova ID. Up: la piccola elettrica Volkswagen si fa vedere s...",
-      "date": "2026-12-30T08:00:27.0000000Z"
     },
     {
       "id": "vaielettrico:bbd2a8d39f11",
@@ -351,18 +387,6 @@
       "date": "2026-12-30T07:00:00.0000000Z"
     },
     {
-      "id": "motor1:fce29d0e7601",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Le auto che hanno consumato meno nel 2026: la classifica per alimentazione",
-      "url": "https://it.motor1.com/reviews/819182/consumi-reali-auto-anno-2026-classifica/",
-      "image": "https://cdn.motor1.com/images/mgl/y21vEq/s3/consumi-reali-le-classifiche-per-alimentazione-di-tutto-il-2026.jpg",
-      "summary": "Tutte le nuove auto a benzina, diesel, GPL, mild hybrid, full hybrid e plug-in hybrid provate nel 2026: quale consuma di meno?",
-      "date": "2026-12-30T06:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:f95911c64aa8",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -375,16 +399,16 @@
       "date": "2026-12-30T06:00:00.0000000Z"
     },
     {
-      "id": "motor1:434d0e1a5e2b",
+      "id": "motor1:fce29d0e7601",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
       "platform": "rss",
       "category": "motori",
-      "title": "La nostra top 10 dei SUV più attesi del 2027",
-      "url": "https://it.motor1.com/news/819918/top-suv-piu-attesi-2027/",
-      "image": "https://cdn.motor1.com/images/mgl/zx0NV0/s3/la-nostra-top-10-dei-suv-piu-attesi-del-2027.jpg",
-      "summary": "Dalla nuova BMW X5 alla Fiat Grizzly, passando per Baby Classe G e Range Rover GT: ecco le novità in arrivo",
-      "date": "2026-12-29T19:00:00.0000000Z"
+      "title": "Le auto che hanno consumato meno nel 2026: la classifica per alimentazione",
+      "url": "https://it.motor1.com/reviews/819182/consumi-reali-auto-anno-2026-classifica/",
+      "image": "https://cdn.motor1.com/images/mgl/y21vEq/s3/consumi-reali-le-classifiche-per-alimentazione-di-tutto-il-2026.jpg",
+      "summary": "Tutte le nuove auto a benzina, diesel, GPL, mild hybrid, full hybrid e plug-in hybrid provate nel 2026: quale consuma di meno?",
+      "date": "2026-12-30T06:00:00.0000000Z"
     },
     {
       "id": "vaielettrico:cb41bd0432aa",
@@ -457,30 +481,6 @@
       "image": "https://cdn.motor1.com/images/mgl/eoWkBN/s3/aptera-tg-drive.jpg",
       "summary": "Un viaggio in California mostra il contributo reale dei pannelli solari sull'Aptera: 2,5 kWh raccolti e circa 40 km di autonomia teorica",
       "date": "2026-12-29T13:00:00.0000000Z"
-    },
-    {
-      "id": "vaielettrico:2f5261471716",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Soldi bloccati in ricarica per la “pre-autorizzazione”",
-      "url": "https://www.vaielettrico.it/soldi-bloccati-in-ricarica-per-la-pre-autorizzazione/",
-      "image": null,
-      "summary": "Soldi bloccati in ricarica per la cosiddetta “pre-autorizzazione”: torniamo su un tema che ha creato notevole sconcerto tra… L'articolo Soldi bloccati in ricarica per la “pre-autorizzazione” proviene da Vaielettrico .",
-      "date": "2026-12-29T11:52:30.0000000Z"
-    },
-    {
-      "id": "vaielettrico:b8790cb9201a",
-      "sourceId": "vaielettrico",
-      "source": "Vaielettrico",
-      "platform": "rss",
-      "category": "motori",
-      "title": "A 207 mila km con la Enyaq / Il mio 2026 elettrico (2)",
-      "url": "https://www.vaielettrico.it/a-207-mila-km-con-la-enyaq-il-mio-2026-elettrico-2/",
-      "image": null,
-      "summary": "A 207 mila km con la Skoda Enyaq: per Fabio fine 2026 coincide con questo traguardo. E qui… L'articolo A 207 mila km con la Enyaq / Il mio 2026 elettrico (2) proviene da Vaielettrico .",
-      "date": "2026-12-29T11:21:38.0000000Z"
     },
     {
       "id": "insideevs:366b2a7030a3",

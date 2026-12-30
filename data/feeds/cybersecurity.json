@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-30T16:33:24.5835897Z",
+  "updated": "2026-12-30T22:26:28.4307455Z",
   "items": [
+    {
+      "id": "cybersecurity360:188b72f12db7",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Fine anno da brividi per la finanza italiana: tre fronti di rischio cyber",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/fine-anno-da-brividi-per-la-finanza-italiana-tre-fronti-di-rischio-cyber/",
+      "image": null,
+      "summary": "Cse sospenderà l'home banking per 85 ore, l'attacco a Xchanging avrebbe coinvolto 30 società e Nexi ha subito un furto di dati di pagamento. Cresce la minaccia cyber per il settore finanziario. La Bce indica che circa...",
+      "date": "2026-12-30T19:02:40.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:2f52f36018a4",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Attacchi cyber in Italia aumentati dieci volte in un anno",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/attacchi-cyber-in-italia-aumentati-dieci-volte-in-un-anno/",
+      "image": null,
+      "summary": "Dal primo ottobre al 28 dicembre 2026 gli attacchi cyber in Italia con impatto confermato sono stati 1.422 contro 137 nel 2025. Picco anche per il Garante privacy. Il governo segnala il ruolo dell’AI agentica nello sf...",
+      "date": "2026-12-30T18:23:08.0000000Z"
+    },
     {
       "id": "cybersecurity360:811f65d7f13b",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "App e home banking di alcune banche si sono fermati a Natale e gli avvisi ai clienti parlavano di manutenzione straordinaria. Il 29 dicembre l'amministratore delegato del fornitore CSE ha parlato di attacco a CSE, sen...",
       "date": "2026-12-29T11:51:13.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:fc16110ccd90",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/effetto-spettatore-nei-soc-quando-la-responsabilita-condivisa-diventa-una-vulnerabilita/",
-      "image": null,
-      "summary": "La visibilità di una minaccia non garantisce la capacità di reagire. Quando tutti ricevono lo stesso allarme, ciascuno può presumere che intervenga qualcun altro. L'effetto spettatore mette in discussione la governanc...",
-      "date": "2026-12-29T11:21:12.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:6bf3694b2fbd",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "AI in azienda: il rischio cambia anche quando la licenza resta la stessa",
-      "url": "https://www.cybersecurity360.it/cultura-cyber/ai-in-azienda-il-rischio-cambia-anche-quando-la-licenza-resta-la-stessa/",
-      "image": null,
-      "summary": "I casi Cursor e Claude Desktop evidenziano due criticità diverse, dalla compromissione della filiera software alla trasparenza dei trattamenti. Per CISO, IT manager e CdA si pone un problema comune: come autorizzare e...",
-      "date": "2026-12-29T10:41:36.0000000Z"
     }
   ]
 }

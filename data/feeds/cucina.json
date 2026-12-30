@@ -1,7 +1,19 @@
 {
   "category": "cucina",
-  "updated": "2026-12-30T16:33:24.5239435Z",
+  "updated": "2026-12-30T22:26:28.4982265Z",
   "items": [
+    {
+      "id": "giallozafferano:4268af94c96f",
+      "sourceId": "giallozafferano",
+      "source": "GialloZafferano",
+      "platform": "rss",
+      "category": "cucina",
+      "title": "Minestra siciliana",
+      "url": "https://ricette.giallozafferano.it/Minestra-siciliana.html",
+      "image": "https://www.giallozafferano.it/images/370-37043/Minestra-siciliana_1200x800.jpg",
+      "summary": "La minestra siciliana è un primo piatto semplice e genuino, che valorizza uno degli ortaggi più caratteristici della Sicilia: la zucchina lunga, conosciuta anche come cucuzza. La sua polpa dal gusto delicato si abbina...",
+      "date": "2026-12-30T15:43:00.0000000Z"
+    },
     {
       "id": "dissapore:e92106a29d45",
       "sourceId": "dissapore",
@@ -277,18 +289,6 @@
       "image": "https://www.giallozafferano.it/images/370-37001/Uova-ripiene-di-Natale-con-3-farciture_1200x800.jpg",
       "summary": "Le uova ripiene di Natale con 3 farciture sono un antipasto sfizioso e colorato, perfetto per arricchire la tavola delle feste. Si preparano partendo da una base di uova sode , i cui tuorli diventano protagonisti di t...",
       "date": "2026-12-22T12:36:00.0000000Z"
-    },
-    {
-      "id": "giallozafferano:50f6853e807c",
-      "sourceId": "giallozafferano",
-      "source": "GialloZafferano",
-      "platform": "rss",
-      "category": "cucina",
-      "title": "Torta rustica della befana",
-      "url": "https://ricette.giallozafferano.it/Torta-rustica-della-befana.html",
-      "image": "https://www.giallozafferano.it/images/370-37009/Torta-rustica-della-befana_1200x800.jpg",
-      "summary": "La torta rustica della befana è un a torta rustica sfiziosa e scenografica pensata per festeggiare l'Epifania con un pizzico di fantasia. Due strati di pasta sfoglia racchiudono un morbido ripieno di ricotta e salame ...",
-      "date": "2026-12-21T17:01:00.0000000Z"
     }
   ]
 }
