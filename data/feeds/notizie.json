@@ -1,18 +1,150 @@
 {
   "category": "notizie",
-  "updated": "2026-12-30T22:26:28.3890593Z",
+  "updated": "2026-12-31T02:56:54.0852134Z",
   "items": [
     {
-      "id": "ansa:71bf46a567ae",
+      "id": "repubblica:ea172fc55f43",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Meno processi ai medici, lo scudo penale in sanità diventa permanente",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/medici_processo_scudo_penale_sanita_governo_decreto-425837073/",
+      "image": null,
+      "summary": "La norma nel primo decreto dell’anno che sarà discusso in cdm il 12 gennaio. Sanitari punibili solo in caso di colpa grave",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:8b1331e4752e",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "I castristi sognano i vietcong: imboscate e kalashnikov contro la superpotenza yankee",
+      "url": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_attacco_vietnam-425836815/",
+      "image": null,
+      "summary": "L’esercito cubano non è in grado nemmeno di far volare l’aviazione: ci si affida alla difesa del popolo in stile vietnamita",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:bfe4085c1fa6",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”",
+      "url": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_reportage_key_west_esuli_paura_guerra-425837056/",
+      "image": null,
+      "summary": "In Florida, il luogo più vicino a Cuba tra disdette dei vacanzieri e il ricordo della crisi dei missili: “Non c’è nessun pericolo”",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:8f0798e34bf7",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Il reportage dall’Avana, le ferite di un popolo che ha perso il suo sorriso: “Bombardano chi ha fame”",
+      "url": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_avana_attacco_usa_reportage-425837181/",
+      "image": null,
+      "summary": "Blackout, prezzi folli ai mercati. E il custode del sito colpito: “C’erano solo pentole”",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:9e57dc1ec42f",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Primarie con il doppio turno, si fa strada l’ipotesi 7 e 21 marzo",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/primarie_campo_largo_doppio_turno_marzo_voto_sedicenni-425836926/",
+      "image": null,
+      "summary": "In attesa delle regole si profila il ballottaggio in presenza di più di due candidati. Appello per il voto dei più giovani",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:c96ac1e45dba",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Ruffini: “Spero ancora che per il centro ci sia un candidato unico”",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/ruffini_primarie_campo_largo_centro_candidato_unico_intervista-425837032/",
+      "image": null,
+      "summary": "Il fondatore e presidente del movimento “Più Uno”: “Avere solo due opzioni ai gazebo sarebbe un suicidio politico: chi trova la porta chiusa domani resta a casa”",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:fc3c5efd7698",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "La poesia del 2027, dalle primarie che finiscono pari e patta al mare che sforna caciucco",
+      "url": "https://www.repubblica.it/cultura/2026/12/31/news/la_poesia_del_2027_michele_serra_dalle_primarie_al_mare_che_sforna_caciucco-425836506/",
+      "image": null,
+      "summary": "Piccoli tiktoker crescono, la verità sulla sfida Conte-Schlein, un caldo terminale. E poi lo scenario internazionale. Ecco i versi che anticipano i prossimi dodici mesi",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:8b234edd2388",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "FdI dà la linea ai parlamentari sulle bombe Usa su Cuba: “Solo un’operazione chirurgica”",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/fdi_bombe_usa_cuba_operazione_chirurgica-425836955/",
+      "image": null,
+      "summary": "Invito a minimizzare l’attacco americano sottolineando le differenze da Kiev. Diverso l’approccio leghista: preoccupato Giorgetti",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:f63ec26beb5b",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Quando gli imperi bussavano alle porte dell’Avana",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/quando_gli_imperi_bussavano_alle_porte_cuba_gorbaciov_obama_castro-425836911/",
+      "image": null,
+      "summary": "Da Gorbaciov a Obama, due volte nella storia Urss e Usa sono sbarcati nell’isola: la prima segnò una fine, la seconda sembrò un inizio",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:025607cd6dfb",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Alessandro Gassmann: “Ero un bullo, ora amo anche le piante. In politica? Da vecchio”",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/31/news/alessandro_gassmann_ero_un_bullo_ora_amo_anche_le_piante_in_politica_da_vecchio-425836510/",
+      "image": null,
+      "summary": "Incontro con l’attore che con il film “Campioni” ha dominato il Natale in streaming. E che qui si racconta senza filtri. “Mio padre Vittorio era forte negli studi, io per niente: per questo lui diventava sarcastico, m...",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "repubblica:b4f74ca2763d",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Giorgia Spada: “Le CAR-T mi hanno guarito, è proprio vero che la scienza salva”",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/31/news/giorgia_spada_le_car-t_mi_hanno_guarito_e_proprio_vero_che_la_scienza_salva-425835275/",
+      "image": null,
+      "summary": "Un trapianto di midollo per leucemia linfoblastica acuta, la malattia che ritorna ed è resistente alla chemioterapia. L’intervento al Bambino Gesù un anno fa e adesso i progetti per il futuro",
+      "date": "2026-12-31T00:00:00.0000000Z"
+    },
+    {
+      "id": "ansa:1c2c4869e1a0",
       "sourceId": "ansa",
       "source": "ANSA",
       "platform": "rss",
       "category": "notizie",
-      "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
+      "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
       "image": null,
-      "summary": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
-      "date": "2026-12-30T22:22:45.0000000Z"
+      "summary": "Nel colloquio telefonico il presidente russo ha sottolineato che 'Mosca non vuole un breve armistizio ma una pace solida'",
+      "date": "2026-12-30T23:39:15.0000000Z"
     },
     {
       "id": "ansa:74537c0e5aee",
@@ -24,7 +156,43 @@
       "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
       "image": null,
       "summary": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
-      "date": "2026-12-30T22:12:46.0000000Z"
+      "date": "2026-12-30T23:13:42.0000000Z"
+    },
+    {
+      "id": "repubblica:42d3473bcfb0",
+      "sourceId": "repubblica",
+      "source": "la Repubblica",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "La scuola di Valditara, il ministro della delazione",
+      "url": "https://www.repubblica.it/commenti/2026/12/31/news/la_scuola_di_valditara_il_ministro_della_delazione-425837159/",
+      "image": null,
+      "summary": "L’errore è credere che per tutelare lo spirito critico dei nostri figli sia necessario metterli di fronte a idee inoffensive. Invece di sfidarli a pensare con la loro testa, a prescindere da quel che dicono un prof, u...",
+      "date": "2026-12-30T23:01:00.0000000Z"
+    },
+    {
+      "id": "open:880081e504c2",
+      "sourceId": "open",
+      "source": "Open",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "Il sindaco che non vieta i botti a Capodanno: «Le ordinanze, per avere senso, devono poter essere fatte rispettare» title",
+      "url": "https://www.open.online/2026/12/30/san-colombano-belmonte-sindaco-no-ordinanza-botti-capodanno/",
+      "image": "https://static.open.online/wp-content/uploads/2026/12/capodanno.jpg",
+      "summary": "A San Colombano Belmonte, nel Torinese, il sindaco spiega che a mezzanotte non ci saranno vigili per far rispettare il divieto e si appella quindi al buonsenso dei cittadini: «Se potete, evitate» L'articolo Il sindaco...",
+      "date": "2026-12-30T22:45:09.0000000Z"
+    },
+    {
+      "id": "ansa:71bf46a567ae",
+      "sourceId": "ansa",
+      "source": "ANSA",
+      "platform": "rss",
+      "category": "notizie",
+      "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
+      "image": null,
+      "summary": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
+      "date": "2026-12-30T22:22:45.0000000Z"
     },
     {
       "id": "open:9c4a1ad379bb",
@@ -39,30 +207,6 @@
       "date": "2026-12-30T21:58:09.0000000Z"
     },
     {
-      "id": "repubblica:21631de12350",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Musetti, quanto vale la racchetta d’oro del Six Kings Slam",
-      "url": "https://www.repubblica.it/sport/tennis/2026/12/30/news/valore_racchetta_oro_six_kings_slam_musetti-425837081/",
-      "image": null,
-      "summary": "Oltre al premio da 6 milioni riservato al tennista trionfatore dell’esibizione, Lorenzo porta a casa 4 chili d’oro lavorati a mano",
-      "date": "2026-12-30T21:41:48.0000000Z"
-    },
-    {
-      "id": "ansa:1c2c4869e1a0",
-      "sourceId": "ansa",
-      "source": "ANSA",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
-      "image": null,
-      "summary": "Nel colloquio telefonico il presidente russo ha sottolineato che 'Mosca non vuole un breve armistizio ma una pace solida'",
-      "date": "2026-12-30T21:20:47.0000000Z"
-    },
-    {
       "id": "open:e2d986f460ce",
       "sourceId": "open",
       "source": "Open",
@@ -73,18 +217,6 @@
       "image": "https://static.open.online/wp-content/uploads/2026/12/musetti.jpg",
       "summary": "Non solo la celebre racchetta d'oro e un montepremi da 4,5 milioni di dollari in palio per l'azzurro c'era molto di più. E tutto parte dagli Australian Open L'articolo Six Kings Slam, Musetti batte Djokovic: sogno azz...",
       "date": "2026-12-30T21:17:54.0000000Z"
-    },
-    {
-      "id": "repubblica:8095da1fb50c",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "La democrazia incerta, italiani in preda all’ansia e più lontani dallo Stato",
-      "url": "https://www.repubblica.it/politica/2026/12/30/news/democrazia_incerta_italiani_ansia_e_piu_lontani_dallo_stato-425836978/",
-      "image": null,
-      "summary": "Su 100 cittadini, 70 si dicono insicuri, 55 perduti. E 40 vedono come un pericolo la parte avversa in politica",
-      "date": "2026-12-30T20:27:44.0000000Z"
     },
     {
       "id": "open:a391e7df3b3e",
@@ -159,30 +291,6 @@
       "date": "2026-12-30T19:03:00.0000000Z"
     },
     {
-      "id": "repubblica:dac9057b08a9",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Italiano di 32 anni ucciso dalla polizia a Berlino: “Aveva minacciato gli agenti”",
-      "url": "https://milano.repubblica.it/cronaca/2026/12/30/news/italiano_32_anni_ucciso_polizia_berlino_bergamo_minacciato_agenti_arma_matteo_schiavi-425836716/",
-      "image": null,
-      "summary": "Il giovane, la cui famiglia vive a Bossico, in provincia di Bergamo, era stato sottoposto a un trattamento sanitario obbligatorio. Viveva in Germania da due anni",
-      "date": "2026-12-30T19:02:44.0000000Z"
-    },
-    {
-      "id": "repubblica:255cdd7fed00",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Trump: “Parliamo con Cuba, se sbagliano colpisco ancora”. Ma i suoi: raid non urgenti",
-      "url": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_colpiremo_ancora_ma_raid_non_urgenti-425836700/",
-      "image": null,
-      "summary": "Il presidente: Rubio in contatto con l’Avana, si teme l’escalation entro il 3 gennaio. I consigli di Putin sulla trattativa con Diaz-Canel e la dubbia pista dei droni iraniani",
-      "date": "2026-12-30T19:01:42.0000000Z"
-    },
-    {
       "id": "skytg24:8GKSyZqE05U",
       "sourceId": "skytg24",
       "source": "Sky TG24",
@@ -207,18 +315,6 @@
       "summary": "",
       "videoId": "yJJmulnN14M",
       "date": "2026-12-30T18:56:14.0000000Z"
-    },
-    {
-      "id": "repubblica:767ea9961a8a",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Spataro: “Il caso Abu Omar un segnale dell’Egitto all’Italia su Regeni, ma pesa il segreto di Stato”",
-      "url": "https://www.repubblica.it/cronaca/2026/12/30/news/spataro_intervista_abu_omar_arresto_egitto-425836681/",
-      "image": null,
-      "summary": "Il pm che a Milano aveva indagato sul sequestro dell’imam da parte della Cia, nel 2003: “Potrebbe essere stata una scelta del Cairo per dimostrare di essere sensibile alle esigenze della nostra giustizia”",
-      "date": "2026-12-30T18:54:09.0000000Z"
     },
     {
       "id": "skytg24:DCnYBnOgqD4",
@@ -297,30 +393,6 @@
       "date": "2026-12-30T17:53:16.0000000Z"
     },
     {
-      "id": "repubblica:c3087e345be9",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Mitter: “Ora Pechino aumenterà la pressione per far cadere Taiwan”",
-      "url": "https://www.repubblica.it/esteri/2026/12/30/news/rana_mitter_intervista_cina_taiwan_raid_usa_cuba-425836504/",
-      "image": null,
-      "summary": "Lo storico di Harvard: “Xi userà l’aggressione Usa a L’Avana e l’indebolimento del diritto internazionale serrando la morsa all’isola”",
-      "date": "2026-12-30T17:51:02.0000000Z"
-    },
-    {
-      "id": "repubblica:00585c580db8",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Six Kings Slam, Musetti batte Djokovic in finale (6-2 5-7 7-6) e diventa l’uomo da sei milioni",
-      "url": "https://www.repubblica.it/sport/tennis/2026/12/30/diretta/diretta_six_kings_slam_musetti_djokovic-425836498/",
-      "image": null,
-      "summary": "Il toscano ha battuto il campione vincitore di ventiquattro Slam in carriera",
-      "date": "2026-12-30T17:49:41.0000000Z"
-    },
-    {
       "id": "open:7c1c0392bbfb",
       "sourceId": "open",
       "source": "Open",
@@ -331,30 +403,6 @@
       "image": "https://static.open.online/wp-content/uploads/2026/12/trump-attacca-macron-g20-Fact-checking.jpg",
       "summary": "La clip con la reazione di Macron è stata generata da una foto originale di AFP L'articolo Questo video di Donald Trump che attacca Emmanuel Macron al G20 è IA proviene da Open.",
       "date": "2026-12-30T17:37:36.0000000Z"
-    },
-    {
-      "id": "repubblica:9c827fd9e913",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Monito della Cina agli Usa dopo l’attacco a Cuba: “Aperto il vaso di Pandora”",
-      "url": "https://www.repubblica.it/esteri/2026/12/30/news/monito_cina_usa_dopo_attacco_cuba_aperto_vaso_di_pandora-425836442/",
-      "image": null,
-      "summary": "L’attacco a Cuba rinforza l’idea del pianeta diviso in sfere di influenza: i timori di un affondo del Dragone nel Pacifico",
-      "date": "2026-12-30T17:35:37.0000000Z"
-    },
-    {
-      "id": "repubblica:bf8ed79812c9",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "La telefonata Trump-Putin: “Ripartono i negoziati su Kiev”",
-      "url": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/",
-      "image": null,
-      "summary": "I due leader: “A gennaio round a Abu Dhabi”. Mosca però non vuole l’Italia Parigi: “Abbatteremo i missili sopra l’Ucraina”",
-      "date": "2026-12-30T17:33:58.0000000Z"
     },
     {
       "id": "open:cf3256a4bb65",
@@ -381,30 +429,6 @@
       "date": "2026-12-30T17:30:50.0000000Z"
     },
     {
-      "id": "open:7521e803e654",
-      "sourceId": "open",
-      "source": "Open",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Perché questo sarà un Capodanno diverso: cosa succederà alle 00:30 quando il mondo della musica si fermerà per Crans-Montana title",
-      "url": "https://www.open.online/2026/12/30/capodanno-crans-montana-minuto-di-silenzio-rai-mediaset-concerti/",
-      "image": "https://static.open.online/wp-content/uploads/2026/12/capodanno-crans-montana.jpg",
-      "summary": "Rai e Medaset osserveranno dai loro palchi un minuto di silenzio, in ricordo delle vittime del rogo e delle loro famiglie. Anche Assomusica aderisce all'iniziativa. Il ministro Mazzi: «Perché nella notte di Capodanno ...",
-      "date": "2026-12-30T17:29:36.0000000Z"
-    },
-    {
-      "id": "repubblica:7c4c8386e79c",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "L’addio alla Lega del militante simbolo, Elio Fagioli: “Salvini ha abbandonato il Nord”",
-      "url": "https://www.repubblica.it/politica/2026/12/30/news/lega_elio_fagioli_salvini_addio-425836379/",
-      "image": null,
-      "summary": "Presente da 25 anni a tutte le feste, ha ricevuto perfino un voto nelle elezioni per il capo dello Stato. Lo strappo dopo che il segretario ha commissariato metà partito in Lombardia: “Non rinnovo la tessera e non li ...",
-      "date": "2026-12-30T17:06:00.0000000Z"
-    },
-    {
       "id": "breakingitaly:HzJV2H807MQ",
       "sourceId": "breakingitaly",
       "source": "Breaking Italy",
@@ -416,18 +440,6 @@
       "summary": "",
       "videoId": "HzJV2H807MQ",
       "date": "2026-12-30T17:00:27.0000000Z"
-    },
-    {
-      "id": "repubblica:7717b86403e6",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "La fiducia, i giovani e la pace: l’anticipazione del 12esimo discorso di fine 2026 di Mattarella",
-      "url": "https://www.repubblica.it/politica/2026/12/30/news/discorso_mattarella_fine_anno_temi-425836344/",
-      "image": null,
-      "summary": "Sarà un messaggio breve, meno di un quarto d'ora, dalla Galleria dei Busti, e molto personale.",
-      "date": "2026-12-30T16:55:21.0000000Z"
     },
     {
       "id": "skytg24:jh731g52agE",
@@ -493,18 +505,6 @@
       "summary": "",
       "videoId": "2w7lYUG4rsU",
       "date": "2026-12-30T16:19:16.0000000Z"
-    },
-    {
-      "id": "repubblica:e7d13ecb25ab",
-      "sourceId": "repubblica",
-      "source": "la Repubblica",
-      "platform": "rss",
-      "category": "notizie",
-      "title": "Buffon: “Studio 7 ore al giorno per diplomarmi, di notte non dormo perché penso a Rosso Malpelo”",
-      "url": "https://www.repubblica.it/sport/calcio/2026/12/30/news/buffon_podcast_studio_diploma-425836200/",
-      "image": null,
-      "summary": "L’ex portiere della Juve e della Nazionale si è iscritto all’ultimo anno di ragioneria: “Ho la testa in un delirio esistenziale. Quello di cui vado meno orgoglioso è di essermi comprato il diploma”",
-      "date": "2026-12-30T16:04:22.0000000Z"
     },
     {
       "id": "skytg24:1GJOQRMz-GA",

@@ -1,6 +1,6 @@
 {
   "category": "tecnologia",
-  "updated": "2026-12-30T22:26:28.4353733Z",
+  "updated": "2026-12-31T02:56:54.1076503Z",
   "items": [
     {
       "id": "tomshw:def0aefbcf4e",
@@ -147,18 +147,6 @@
       "date": "2026-12-30T17:00:10.0000000Z"
     },
     {
-      "id": "tomshw:bd7c0fa46a5b",
-      "sourceId": "tomshw",
-      "source": "Tom's Hardware",
-      "platform": "rss",
-      "category": "tecnologia",
-      "title": "Rinnovi e disdette dei contratti fornitori: l'agente n8n che ti avvisa in tempo",
-      "url": "https://www.tomshw.it/aioperator/rinnovi-e-disdette-dei-contratti-fornitori-lagente-n8n-che-ti-avvisa-in-tempo",
-      "image": "https://cdn.tomshw.it/storage/media/2026/12/131340/04-acq23-cover.jpg",
-      "summary": "Un contratto con rinnovo tacito si prolunga quando la disdetta arriva oltre il termine di preavviso, anche se il servizio non ti serve più. La data da presidiare è quindi l'ultimo giorno utile, che ca...",
-      "date": "2026-12-30T17:00:00.0000000Z"
-    },
-    {
       "id": "tomshw:ed3b28d179fd",
       "sourceId": "tomshw",
       "source": "Tom's Hardware",
@@ -168,6 +156,18 @@
       "url": "https://www.tomshw.it/altro/samsung-galaxy-watch-ultra2-vs-galaxy-watch-ultra-quale-scegliere",
       "image": "https://cdn.tomshw.it/storage/media/2026/12/131358/samsung-galaxy-watch-ultra2-vs-galaxy-watch-ultra-quale-scegliere.png",
       "summary": "Il Samsung Galaxy Watch Ultra2 ha una batteria più capiente e uno schermo più leggibile sotto il sole. Il salto ha senso per chi passa molte ore all’aperto e deve ricaricare l’orologio tra un’uscita e...",
+      "date": "2026-12-30T17:00:00.0000000Z"
+    },
+    {
+      "id": "tomshw:bd7c0fa46a5b",
+      "sourceId": "tomshw",
+      "source": "Tom's Hardware",
+      "platform": "rss",
+      "category": "tecnologia",
+      "title": "Rinnovi e disdette dei contratti fornitori: l'agente n8n che ti avvisa in tempo",
+      "url": "https://www.tomshw.it/aioperator/rinnovi-e-disdette-dei-contratti-fornitori-lagente-n8n-che-ti-avvisa-in-tempo",
+      "image": "https://cdn.tomshw.it/storage/media/2026/12/131340/04-acq23-cover.jpg",
+      "summary": "Un contratto con rinnovo tacito si prolunga quando la disdetta arriva oltre il termine di preavviso, anche se il servizio non ti serve più. La data da presidiare è quindi l'ultimo giorno utile, che ca...",
       "date": "2026-12-30T17:00:00.0000000Z"
     },
     {
@@ -500,19 +500,6 @@
       "date": "2026-12-14T18:00:48.0000000Z"
     },
     {
-      "id": "montemagno:NlcKYiMQhpM",
-      "sourceId": "montemagno",
-      "source": "Marco Montemagno",
-      "platform": "youtube",
-      "category": "tecnologia",
-      "title": "Marco Montemagno Live Stream",
-      "url": "https://www.youtube.com/watch?v=NlcKYiMQhpM",
-      "image": "https://i.ytimg.com/vi/NlcKYiMQhpM/hqdefault.jpg",
-      "summary": "",
-      "videoId": "NlcKYiMQhpM",
-      "date": "2026-12-05T08:59:09.0000000Z"
-    },
-    {
       "id": "techprincess:uk6Wmg1rgzs",
       "sourceId": "techprincess",
       "source": "Techprincess",
@@ -589,6 +576,19 @@
       "summary": "",
       "videoId": "frMAWT124mg",
       "date": "2026-11-25T20:16:07.0000000Z"
+    },
+    {
+      "id": "techprincess:633Hckh1r5c",
+      "sourceId": "techprincess",
+      "source": "Techprincess",
+      "platform": "youtube",
+      "category": "tecnologia",
+      "title": "Che senso ha comprare un RGB MiniLED di Hisense?",
+      "url": "https://www.youtube.com/watch?v=633Hckh1r5c",
+      "image": "https://i.ytimg.com/vi/633Hckh1r5c/hqdefault.jpg",
+      "summary": "",
+      "videoId": "633Hckh1r5c",
+      "date": "2026-11-25T19:08:20.0000000Z"
     }
   ]
 }
