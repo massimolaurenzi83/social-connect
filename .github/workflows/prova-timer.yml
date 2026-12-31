@@ -1,0 +1,14 @@
+# Prova della fase 0: non fa nulla, serve solo a misurare la puntualità del timer.
+name: Prova timer
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  segna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: date -u
