@@ -1,7 +1,31 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-31T10:26:00.4281908Z",
+  "updated": "2026-12-31T18:02:09.5792406Z",
   "items": [
+    {
+      "id": "cybersecurity360:95c9f06235b8",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Crittografia post-quantistica, il Nist accorcia i tempi per le imprese",
+      "url": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantistica-il-nist-accorcia-i-tempi-per-le-imprese/",
+      "image": null,
+      "summary": "Gli Stati Uniti chiedono interventi immediati su tre famiglie di algoritmi e fissano a fine 2027 il primo termine per alcune curve ellittiche. Per le imprese italiane la verifica parte dai sistemi in uso e dai contrat...",
+      "date": "2026-12-31T12:42:41.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:6e7abced5480",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Attacco ad Alpitour, il falso hotel conosce i dettagli della vacanza",
+      "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-alpitour-il-falso-hotel-conosce-i-dettagli-della-vacanza/",
+      "image": null,
+      "summary": "Alpitour ha confermato un accesso abusivo ai dati delle prenotazioni. I falsi hotel sfruttano informazioni reali per chiedere i dati delle carte. I precedenti Booking.com e le campagne Reservation Hijack mostrano risc...",
+      "date": "2026-12-31T11:06:20.0000000Z"
+    },
     {
       "id": "cybersecurity360:935efa20fd89",
       "sourceId": "cybersecurity360",
@@ -97,30 +121,6 @@
       "image": null,
       "summary": "Un'azienda non dovrebbe essere costretta a interrompere il proprio lavoro per cercare altrove la conformità normativa. Integrare la compliance GDPR nei processi ordinari significa ripensare il modo in cui si assumono ...",
       "date": "2026-12-30T10:12:12.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:639a4d515f64",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/il-ciso-e-i-primi-5-secondi-davanti-al-cda-dalla-competenza-tecnica-alla-leadership-strategica/",
-      "image": null,
-      "summary": "Comunicare il rischio informatico, costruire fiducia e accompagnare il Consiglio di amministrazione verso decisioni consapevoli. Cosa possono imparare i professionisti della cyber security dalla psicologia sociale, da...",
-      "date": "2026-12-30T09:51:06.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:ec138e5fe0fd",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Cyber security in Europa: cosa cambia tra CSA, RED e CRA",
-      "url": "https://www.cybersecurity360.it/legal/cyber-security-in-europa-cosa-cambia-tra-csa-red-e-cra/",
-      "image": null,
-      "summary": "Il sistema normativo europeo è in profonda trasformazione e punta a consolidarsi e semplificarsi: ENISA si conferma come centro operativo della cyber security dell'Ue e il CRA come riferimento orizzontale unico per la...",
-      "date": "2026-12-30T08:00:00.0000000Z"
     }
   ]
 }

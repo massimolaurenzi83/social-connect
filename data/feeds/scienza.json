@@ -1,7 +1,67 @@
 {
   "category": "scienza",
-  "updated": "2026-12-31T10:26:00.4266986Z",
+  "updated": "2026-12-31T18:02:09.5261401Z",
   "items": [
+    {
+      "id": "media-inaf:24d3130df4b9",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Quattordici tavole per il prossimo giro del Sole",
+      "url": "https://www.media.inaf.it/2026/12/31/calendario-inaf-2027/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/copertina-calendario-150x150.png",
+      "summary": "Niente dodici mesi: il calendario 2027 dell’Inaf ha quattordici tavole, e ognuna dura il tempo che il Sole impiega ad attraversare una costellazione. Si parte dal Sagittario e al Sagittario si ritorna, passando per Of...",
+      "date": "2026-12-31T15:50:46.0000000Z"
+    },
+    {
+      "id": "focus:7201da2fcc70",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Quando Pisa e Firenze vivevano in due anni diversi",
+      "url": "https://www.focus.it/cultura/storia/quando-bastava-andare-da-firenze-a-pisa-per-cambiare-anno",
+      "image": "https://www.focus.it/images/2026/12/28/capodanno-pisano_w630.jpg?imbypass=true",
+      "summary": "Fino al 1749 le due città toscane festeggiarono il Capodanno il 25 marzo, ma di due anni diversi, nonostante appartenessero allo stesso Granducato.",
+      "date": "2026-12-31T12:00:00.0000000Z"
+    },
+    {
+      "id": "media-inaf:45b0508f2d38",
+      "sourceId": "media-inaf",
+      "source": "MEDIA INAF",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Alla scoperta dell’ignoto con l’aiuto dell’Ai",
+      "url": "https://www.media.inaf.it/2026/12/31/rubin-observatory-intelligenza-artificiale/",
+      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/iaverarubin-150x150.png",
+      "summary": "Non soltanto analizzare i dati astronomici, ma anche suggerire agli scienziati quali fenomeni celesti osservare e come farlo. È il nuovo approccio all’intelligenza artificiale proposto per affrontare le sfide scientif...",
+      "date": "2026-12-31T10:58:48.0000000Z"
+    },
+    {
+      "id": "focus:cb7ba9b6029d",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Capodanno, vigilia: perché queste date?",
+      "url": "https://www.focus.it/cultura/storia/vigilia-di-capodanno-perche-si-festeggia-il-31-dicembre-e-non-e-stato-sempre-cosi",
+      "image": "https://www.focus.it/images/2026/12/31/capodanno-a-londra_w630.jpg?imbypass=true",
+      "summary": "Google celebra la vigilia di Capodanno con un Doodle. Ma perché l'ultimo giorno dell'anno cade proprio il 31 dicembre? La spiegazione risale all'antica Roma.",
+      "date": "2026-12-31T10:00:00.0000000Z"
+    },
+    {
+      "id": "focus:cc30a54de4a4",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "IA, le previsioni per il 2027",
+      "url": "https://www.focus.it/tecnologia/intelligenza-artificiale/abbiamo-messo-alla-prova-l-ia-sul-2027-in-italia-le-10-previsioni-di-gemini-dopo-il-caso-americano-di-claude",
+      "image": "https://www.focus.it/images/2026/12/29/previsioni-ia-gemini-per-il-2027-in-italia_w630.jpeg?imbypass=true",
+      "summary": "Un esperimento statunitense con il chatbot Claude ha provato a indovinare gli eventi chiave del 2027 mese per mese: abbiamo replicato la sfida in chiave italiana con Gemini, vincolando il modello a dati reali e dossie...",
+      "date": "2026-12-31T09:00:00.0000000Z"
+    },
     {
       "id": "geopop:gACCSNTDl-c",
       "sourceId": "geopop",
@@ -89,18 +149,6 @@
       "date": "2026-12-30T10:00:00.0000000Z"
     },
     {
-      "id": "focus:6cc72600d63b",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Giovanni Marfia | Cervello in quota: che succede quando voliamo?",
-      "url": "https://www.focus.it/talks/cervello-in-quota-che-succede-quando-voliamo",
-      "image": "https://www.focus.it/images/2026/12/16/cover-cervello-in-quota_w630.jpg?imbypass=true",
-      "summary": "A Focus Live 2026 Giovanni Marfia ha raccontato come cervello e corpo reagiscono al volo ad alta quota e allo spazio, tra cali di ossigeno, accelerazioni, microgravità e radiazioni cosmiche.",
-      "date": "2026-12-30T07:00:00.0000000Z"
-    },
-    {
       "id": "focus:cbdc5ee8af00",
       "sourceId": "focus",
       "source": "Focus",
@@ -110,6 +158,18 @@
       "url": "https://www.focus.it/ambiente/animali/dopo-43-anni-abbiamo-ritrovato-una-lucciola-perduta",
       "image": "https://www.focus.it/images/2026/12/24/pyractomena-angulata_w630.jpeg?imbypass=true",
       "summary": "Nel Delaware e in Virginia, due scienziati hanno riscoperto una lucciola che non veniva osservata da più di 40 anni.",
+      "date": "2026-12-30T07:00:00.0000000Z"
+    },
+    {
+      "id": "focus:6cc72600d63b",
+      "sourceId": "focus",
+      "source": "Focus",
+      "platform": "rss",
+      "category": "scienza",
+      "title": "Giovanni Marfia | Cervello in quota: che succede quando voliamo?",
+      "url": "https://www.focus.it/talks/cervello-in-quota-che-succede-quando-voliamo",
+      "image": "https://www.focus.it/images/2026/12/16/cover-cervello-in-quota_w630.jpg?imbypass=true",
+      "summary": "A Focus Live 2026 Giovanni Marfia ha raccontato come cervello e corpo reagiscono al volo ad alta quota e allo spazio, tra cali di ossigeno, accelerazioni, microgravità e radiazioni cosmiche.",
       "date": "2026-12-30T07:00:00.0000000Z"
     },
     {
@@ -199,18 +259,6 @@
       "date": "2026-12-29T11:00:00.0000000Z"
     },
     {
-      "id": "focus:8a23c261effc",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "C'è vita all'interno delle nubi di Venere?",
-      "url": "https://www.focus.it/scienza/spazio/catturare-le-nubi-di-venere-per-analizzarle-c-e-vita-al-loro-interno",
-      "image": "https://www.focus.it/images/2026/12/28/venere_w630.jpg?imbypass=true",
-      "summary": "La missione per prelevare campioni dalle nubi di Venere e portarli sulla Terra, se approvata, potrebbe cambiare il modo in cui esploriamo lo Spazio.",
-      "date": "2026-12-29T08:00:00.0000000Z"
-    },
-    {
       "id": "media-inaf:c2674cc87ba5",
       "sourceId": "media-inaf",
       "source": "MEDIA INAF",
@@ -221,18 +269,6 @@
       "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/christina-koch-views-earth-150x150.jpg",
       "summary": "La diplomazia dello spazio non passa più solo dalle Nazioni Unite, ma da una rete di accordi, forum e alleanze. Su Science, Saadia Pekkanen dell’Università di Washington propone una mappa per orientarsi, basata su qua...",
       "date": "2026-12-29T06:58:23.0000000Z"
-    },
-    {
-      "id": "focus:e00fe9767417",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Quando ridono gli animali? Dipende",
-      "url": "https://www.focus.it/ambiente/animali/quando-ridono-gli-animali-dipende",
-      "image": "https://www.focus.it/images/2026/12/24/scimpanze_w630.jpg?imbypass=true",
-      "summary": "Uno studio sulle espressioni di gioia degli animali dimostra che per alcuni sono legate al gioco, per altri anche ad altre situazioni.",
-      "date": "2026-12-29T05:00:00.0000000Z"
     },
     {
       "id": "geopop:OIGdQtZN31s",
@@ -246,18 +282,6 @@
       "summary": "",
       "videoId": "OIGdQtZN31s",
       "date": "2026-12-28T17:30:09.0000000Z"
-    },
-    {
-      "id": "focus:5bb56f877bbe",
-      "sourceId": "focus",
-      "source": "Focus",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Fomo: perché il cervello vive male l'esclusione",
-      "url": "https://www.focus.it/comportamento/psicologia/cos-e-la-fomo-e-perche-il-cervello-vive-l-esclusione-come-un-dolore-fisico",
-      "image": "https://www.focus.it/images/2026/12/22/fomo-capodanno_w630.jpg?imbypass=true",
-      "summary": "Dalle file per un krapfen in rifugio ai \"sold out\" online: come la Fomo, la paura di restare tagliati fuori dal gruppo, attiva le aree cerebrali del dolore (e i trucchi del marketing per farci cadere in trappola).",
-      "date": "2026-12-28T11:00:00.0000000Z"
     },
     {
       "id": "media-inaf:f07505664cdf",
@@ -358,18 +382,6 @@
       "date": "2026-12-23T12:54:23.0000000Z"
     },
     {
-      "id": "media-inaf:57a01c4f8588",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "Incontri e scontri galattici immortalati da Vst",
-      "url": "https://www.media.inaf.it/2026/12/23/atlante-galassie-peculiari-vst/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/Gemini_Generated_Image_f11603f42f315cc9-150x150.jpeg",
-      "summary": "Lo spettacolo delle galassie interagenti, catturato – su grande campo e in tre stadi diversi del processo di fusione – nelle nuove, pittoresche immagini del Vlt Survey Telescope (Vst), che ritraggono Arp 93, Arp 153 (...",
-      "date": "2026-12-23T09:53:00.0000000Z"
-    },
-    {
       "id": "geopop:CNhu6xtMgdQ",
       "sourceId": "geopop",
       "source": "Geopop",
@@ -407,18 +419,6 @@
       "summary": "",
       "videoId": "lP3dSjSYj2c",
       "date": "2026-12-22T17:30:34.0000000Z"
-    },
-    {
-      "id": "media-inaf:ead9721faeac",
-      "sourceId": "media-inaf",
-      "source": "MEDIA INAF",
-      "platform": "rss",
-      "category": "scienza",
-      "title": "È una “stella” laser la prima luce di Micado",
-      "url": "https://www.media.inaf.it/2026/12/22/prima-luce-micado/",
-      "image": "https://www.media.inaf.it/wp-content/uploads/2026/12/20261217_103150-150x150.jpg",
-      "summary": "Il 14 dicembre Micado ha visto la prima luce nei laboratori del Max Planck Institute nella periferia di Monaco di Baviera. È la prima volta che lo strumento viene assemblato in tutte le sue parti, raffreddato alla tem...",
-      "date": "2026-12-22T16:18:20.0000000Z"
     },
     {
       "id": "geopop:4-K2f2nm6WY",
