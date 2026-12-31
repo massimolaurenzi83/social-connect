@@ -1,7 +1,43 @@
 {
   "category": "cybersecurity",
-  "updated": "2026-12-31T02:56:54.0447610Z",
+  "updated": "2026-12-31T10:26:00.4281908Z",
   "items": [
+    {
+      "id": "cybersecurity360:935efa20fd89",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "DORA: quali test fare, con quali priorità e periodicità",
+      "url": "https://www.cybersecurity360.it/legal/dora-quali-test-fare-con-quali-priorita-e-periodicita/",
+      "image": null,
+      "summary": "Eseguire più test non significa necessariamente aumentare la resilienza digitale. Il regolamento DORA impone di ripensare le strategie di testing in funzione del rischio, della criticità dei servizi e della capacità d...",
+      "date": "2026-12-31T08:50:54.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:a679d04d1305",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende",
+      "url": "https://www.cybersecurity360.it/legal/privacy-dati-personali/omnibus-iv-e-gdpr-meno-adempimenti-e-stessa-accountability-cosa-cambia-per-le-aziende/",
+      "image": null,
+      "summary": "Dal 18 gennaio 2027 il regolamento UE 2026/2835 modifica il GDPR, ampliando la deroga all'obbligo di tenuta del registro dei trattamenti per le organizzazioni con meno di 1.000 addetti. La semplificazione documentale ...",
+      "date": "2026-12-31T07:02:00.0000000Z"
+    },
+    {
+      "id": "cybersecurity360:f69d2995d095",
+      "sourceId": "cybersecurity360",
+      "source": "Cybersecurity360",
+      "platform": "rss",
+      "category": "cybersecurity",
+      "title": "VPN economica, Surfshark parte da 2,09 euro al mese: offerta invernale fino al 4 gennaio 2027",
+      "url": "https://www.cybersecurity360.it/cultura-cyber/vpn-economica-surfshark-offerta-prezzi/",
+      "image": null,
+      "summary": "Surfshark propone una VPN economica da 2,09 euro al mese con l'offerta invernale valida fino al 4 gennaio 2027. Il piano biennale Starter comprende tre mesi aggiuntivi, connessioni illimitate e strumenti per la sicure...",
+      "date": "2026-12-31T06:23:00.0000000Z"
+    },
     {
       "id": "cybersecurity360:188b72f12db7",
       "sourceId": "cybersecurity360",
@@ -85,42 +121,6 @@
       "image": null,
       "summary": "Il sistema normativo europeo è in profonda trasformazione e punta a consolidarsi e semplificarsi: ENISA si conferma come centro operativo della cyber security dell'Ue e il CRA come riferimento orizzontale unico per la...",
       "date": "2026-12-30T08:00:00.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:41b0eff018cb",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/codice-di-gemini-4-carbon-copiato-che-cosa-rivelano-le-carte-di-google/",
-      "image": null,
-      "summary": "Un attaccante ha copiato da un ambiente di test di Google codice di versioni di Gemini 4 Hydrogen e Gemini 4 Carbon. A novembre l'azienda aveva scritto di non poter escludere che Carbon, senza protezioni esterne, supe...",
-      "date": "2026-12-29T20:32:46.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:482b5a697d67",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Phishing SPID, la falsa riattivazione punta al conto corrente",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/phishing-spid-la-falsa-riattivazione-punta-al-conto-corrente/",
-      "image": null,
-      "summary": "Il CERT-AgID ha individuato una campagna di phishing SPID che riproduce le schermate di sei servizi finanziari italiani. Un operatore può adattare le richieste in tempo reale. Come riconoscere la falsa riattivazione e...",
-      "date": "2026-12-29T15:24:32.0000000Z"
-    },
-    {
-      "id": "cybersecurity360:e90e310b1c55",
-      "sourceId": "cybersecurity360",
-      "source": "Cybersecurity360",
-      "platform": "rss",
-      "category": "cybersecurity",
-      "title": "Attacco a CSE, che cosa si sa del blocco su milioni di conti correnti",
-      "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-a-cse-che-cosa-si-sa-del-blocco-su-milioni-di-conti-correnti/",
-      "image": null,
-      "summary": "App e home banking di alcune banche si sono fermati a Natale e gli avvisi ai clienti parlavano di manutenzione straordinaria. Il 29 dicembre l'amministratore delegato del fornitore CSE ha parlato di attacco a CSE, sen...",
-      "date": "2026-12-29T11:51:13.0000000Z"
     }
   ]
 }
