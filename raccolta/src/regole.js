@@ -1,7 +1,9 @@
 // Piccole regole sui contenuti: pubblicità travestita da notizia e argomento letto dall'indirizzo.
 const VENDITA = /\b(?:in sconto|scontat[oaie]|a soli|coupon|in promo(?:zione)?|minimo storico|codice sconto|su Amazon|in offerta|offerte? (?:Amazon|del giorno|imperdibil[ei]|di oggi)|prezzo (?:bomba|shock|stracciato|più basso))\b/i;
 const PREZZO = /\d\s*(?:€|euro\b|%)|€\s*\d|\bAmazon\b|\beBay\b|\bminimo storico\b|\bcoupon\b/i;
-export const offerta = titolo => VENDITA.test(titolo) && PREZZO.test(titolo);
+const LISTINO = /\d{2,},\d{2}\s*€|€\s*\d{2,},\d{2}/; // un prezzo al centesimo è un annuncio, non una notizia
+const RICHIAMO = /\b(?:iscriviti|seguici|segui|unisciti|abbonati)\b.{0,60}\b(?:canale|whatsapp|telegram|newsletter|instagram|facebook)\b|fonti preferite/i;
+export const offerta = titolo => LISTINO.test(titolo) || RICHIAMO.test(titolo) || (VENDITA.test(titolo) && PREZZO.test(titolo));
 
 const SEZIONI = {
   politica: 'politica', cronaca: 'cronaca', cronache: 'cronaca', esteri: 'mondo', mondo: 'mondo', world: 'mondo', europa: 'mondo',

@@ -47,8 +47,8 @@ test('avvisi sotto i 40 KB anche con 2.000 storie, prima quelle con più fonti',
   assert.equal(a.storie[0][0], 's_1399'); assert.equal(a.storie[0][3], 5); assert.ok(a.storie.length > 280, String(a.storie.length));
 });
 test('le offerte commerciali si riconoscono, le notizie sui prezzi no', () => {
-  for (const t of ['Nuova VPN senza limiti: c\'è Surfshark in promo a 2,09 euro', 'Ravensburger Labyrinth Super Mario, due giochi a soli 41,35€', 'Echo Dot al minimo storico su Amazon', 'Cuffie Sony in offerta: sconto del 40%']) assert.ok(offerta(t), t);
-  for (const t of ['Bollette, sconto in arrivo: 200 euro per le famiglie', 'Dazi al 35% sulle auto dal Canada', 'Juve, offerta di 40 milioni per Bernasconi', 'Sciopero dei treni: cosa sapere']) assert.ok(!offerta(t), t);
+  for (const t of ['Nuova VPN senza limiti: c\'è Surfshark in promo a 2,09 euro', 'Ravensburger Labyrinth Super Mario, due giochi a soli 41,35€', 'Echo Dot al minimo storico su Amazon', 'Cuffie Sony in offerta: sconto del 40%', 'UGREEN NASync DH2300 con UPS a 274,03€ per proteggere i file', 'Fonti preferite di Google: aggiungi subito FcInterNews.it', 'Le notizie sul tuo telefono: iscriviti al canale WhatsApp di FcInterNews', 'Seguici su Telegram per non perdere le novità']) assert.ok(offerta(t), t);
+  for (const t of ['Bollette, sconto in arrivo: 200 euro per le famiglie', 'Dazi al 35% sulle auto dal Canada', 'Juve, offerta di 40 milioni per Bernasconi', 'Sciopero dei treni: cosa sapere', 'Benzina, il self torna sotto 1,80 euro', 'WhatsApp cambia i canali: cosa succede', 'Meta chiude la newsletter dei giornalisti']) assert.ok(!offerta(t), t);
 });
 test('l\'indirizzo dell\'articolo dice l\'argomento', () => {
   assert.equal(sottoDaIndirizzo('https://www.ansa.it/sito/notizie/sport/tennis/2027/01/01/x.html', 'notizie'), 'tennis');

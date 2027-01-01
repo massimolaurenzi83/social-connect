@@ -65,6 +65,7 @@ jobs:
         if: steps.pages.outputs.tipo == 'workflow'
         run: |
           cp -r app "$RUNNER_TEMP/sito"
+          sed -i "s/__VERSIONE__/${GITHUB_SHA::12}/" "$RUNNER_TEMP/sito/sw.js"
           cp -r "$RUNNER_TEMP/dati/dati" "$RUNNER_TEMP/sito/dati"
       - uses: actions/upload-pages-artifact@v5
         if: steps.pages.outputs.tipo == 'workflow'

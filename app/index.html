@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; connect-src 'self' https://massimolaurenzi83.github.io https://raw.githubusercontent.com https://api.bsky.app; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Social Connect</title>
+<meta name="description" content="Notizie, video e post da oltre 160 fonti italiane, riuniti per storia. Senza account.">
+<meta name="theme-color" content="#0d0f16">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone/icona-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Social Connect">
+<link rel="preload" href="font/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <div class="palco">
+    <main class="view on" id="flusso" tabindex="-1"></main>
+    <div class="bar on" id="bar"><div class="rail" id="rail"></div><div class="stato" id="stato" aria-live="polite"></div></div>
+    <section class="view" id="esplora"></section>
+    <section class="view" id="segui"></section>
+    <section class="view" id="salvati"></section>
+  </div>
+  <nav class="dock" id="dock"></nav>
+  <div class="sc" id="sc"></div>
+  <aside class="sh" id="sh"></aside>
+  <div class="avviso" id="avviso" role="status"></div>
+  <div class="lk" id="lk" role="dialog" aria-modal="true"></div>
+  <div class="ld" id="ld"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+<noscript>Per vedere le notizie serve JavaScript attivo.</noscript>
+</body>
+</html>

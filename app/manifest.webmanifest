@@ -1,0 +1,20 @@
+{
+  "id": "/social-connect/",
+  "name": "Social Connect",
+  "short_name": "Social Connect",
+  "description": "Notizie, video e post da oltre 160 fonti italiane, riuniti per storia.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0d26",
+  "theme_color": "#0d0f16",
+  "categories": ["news"],
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone/icona-piena-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icone/icona.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
