@@ -1,0 +1,14 @@
+{
+  "name": "social-connect-raccolta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test --test-reporter=dot \"prove/*.test.js\"" },
+  "dependencies": {
+    "entities": "8.1.0",
+    "fast-xml-parser": "5.12.1",
+    "image-size": "2.4.0",
+    "node-html-parser": "9.0.23"
+  }
+}

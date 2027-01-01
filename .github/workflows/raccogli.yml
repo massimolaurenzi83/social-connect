@@ -1,0 +1,85 @@
+# Legge le fonti, raggruppa le storie e pubblica i dati. Lo avvia il timer ogni 5 minuti;
+# l'orologio di GitHub, più lento, resta come riserva.
+name: Raccogli notizie
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13,43 * * * *"
+  push:
+    branches: [main]
+    paths: ["app/**", "raccolta/**", ".github/workflows/raccogli.yml"]
+
+permissions: {}
+
+concurrency:
+  group: raccogli
+  cancel-in-progress: false
+
+jobs:
+  raccogli:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      pages: ${{ steps.pages.outputs.tipo }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: raccolta/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: raccolta
+
+      - name: Riprende la memoria del giro prima
+        run: |
+          mkdir -p "$RUNNER_TEMP/dati"
+          if git fetch -q --depth 1 origin dati; then
+            git show FETCH_HEAD:memoria.json.gz > "$RUNNER_TEMP/dati/memoria.json.gz" || rm -f "$RUNNER_TEMP/dati/memoria.json.gz"
+          fi
+
+      - name: Raccoglie
+        run: node src/raccogli.js "$RUNNER_TEMP/dati" "$RUNNER_TEMP/dati/dati"
+        working-directory: raccolta
+
+      - name: Salva sul ramo dati, sempre con un solo commit
+        run: |
+          export GIT_INDEX_FILE="$RUNNER_TEMP/indice"
+          git config user.name "social-connect-bot"
+          git config user.email "actions@github.com"
+          git --work-tree="$RUNNER_TEMP/dati" add -A -f .
+          commit=$(git commit-tree "$(git write-tree)" -m "Dati del $(date -u +%FT%TZ)")
+          git push -q --force origin "$commit:refs/heads/dati"
+
+      - name: Controlla come è pubblicato il sito
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tipo=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)" >> "$GITHUB_OUTPUT"
+
+      - name: Prepara il sito
+        if: steps.pages.outputs.tipo == 'workflow'
+        run: |
+          cp -r app "$RUNNER_TEMP/sito"
+          cp -r "$RUNNER_TEMP/dati/dati" "$RUNNER_TEMP/sito/dati"
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.pages.outputs.tipo == 'workflow'
+        with:
+          path: ${{ runner.temp }}/sito
+          retention-days: 1
+
+  pubblica:
+    needs: raccogli
+    if: needs.raccogli.outputs.pages == 'workflow'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v5
