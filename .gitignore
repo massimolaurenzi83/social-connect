@@ -2,3 +2,19 @@ Thumbs.db
 Desktop.ini
 *.log
 .vscode/
+
+# Documenti di progetto e dati locali: il repository è pubblico
+docs/superpowers/
+docs/prove/
+.superpowers/
+tools/hp.local
+.env
+node_modules/
+*.jks
+*.keystore
+prove/fase0/apk/android/
+prove/fase0/apk/www/
+.wrangler/
+firma/
+apk/android/
+apk/www/

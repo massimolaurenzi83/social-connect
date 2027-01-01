@@ -1,51 +1,28 @@
 # Social Connect
 
-Web app (PWA) che aggrega contenuti e notifiche da più piattaforme social e fonti di informazione in un'unica vista per categorie, con interfaccia in stile Amazon Fire TV.
+Notizie, video e post da oltre 160 fonti italiane, da scorrere a schermo intero. Ogni storia riunisce le testate, i video e i post che ne parlano. Nessun account, nessuna statistica.
 
-## Caratteristiche
+| Cartella | Cosa contiene |
+|---|---|
+| `app/` | l'app web, in JavaScript senza framework: sito, installazione su iPhone e base dell'app Android |
+| `raccolta/` | legge le fonti, pulisce, sceglie le foto, riunisce le storie e scrive i file dei dati |
+| `apk/` | ricetta che costruisce l'app Android con Capacitor e il modulo per le notifiche |
+| `timer/` | Worker Cloudflare che avvia la raccolta ogni 5 minuti |
+| `prove/` | prove dell'app, nel browser e sul telefono |
 
-- **Home stile Fire TV**: tema scuro, riga piattaforme, hero in evidenza, righe orizzontali per categoria
-- **Feed aggregato** da fonti reali: RSS/news italiane, YouTube, Reddit, Bluesky, Mastodon
-- **Tre livelli di integrazione piattaforme**:
-  - Livello 1 — feed completo dentro l'app (YouTube, Reddit, Bluesky, Mastodon, RSS)
-  - Livello 2 — post pubblici incorporati (Instagram, Facebook, X, TikTok)
-  - Livello 3 — tile launcher con deep-link all'app nativa (tutte)
-- **Onboarding per argomenti**: scegli le categorie, il feed è subito pronto (nessun login richiesto)
-- **Centro notifiche unificato** per i nuovi contenuti delle fonti seguite
-- **Blocco app biometrico** opzionale (WebAuthn / passkey)
-- **Multilingua** (italiano/inglese), predisposta per altre lingue
-- **PWA installabile** su smartphone
-- **Zero backend**: hosting su GitHub Pages, aggregazione automatica dei feed via GitHub Actions
+## Come funziona
+1. Il timer avvia `.github/workflows/raccogli.yml` ogni 5 minuti.
+2. La raccolta scrive i dati nel ramo `dati`, sempre con un solo commit, e pubblica sito e dati.
+3. Sito e app Android leggono gli stessi file.
+4. Una volta al giorno `controllo.yml` segnala le fonti ferme.
 
-## Architettura
-
+## Prove
 ```
-index.html            App single-page
-css/style.css         Stili (mobile-first, tema scuro Fire TV)
-js/                   Logica applicativa (vanilla JS, nessuna build)
-data/catalog.json     Catalogo curato di fonti per categoria
-data/feeds/*.json     Feed aggregati (generati da tools/aggregate.ps1)
-i18n/*.json           Traduzioni interfaccia
-tools/aggregate.ps1   Aggregatore feed (PowerShell, gira in locale e in CI)
-tools/serve.ps1       Server statico locale per lo sviluppo
-.github/workflows/    Aggiornamento automatico dei feed ogni 30 minuti
+cd raccolta && npm ci && npm test
+node --test "prove/app/*.test.mjs"
 ```
 
-## Sviluppo locale
+## Togliere un contenuto o una fonte
+`raccolta/blocchi.json` contiene gli indirizzi e le persone da escludere per tutti; `raccolta/catalogo.json` le fonti. Con `"foto": false` una fonte resta senza foto.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File tools/serve.ps1   # http://localhost:8090
-powershell -ExecutionPolicy Bypass -File tools/aggregate.ps1   # rigenera data/feeds
-```
-
-## Deploy
-
-Push su GitHub → attivare GitHub Pages sul branch `main` → il workflow `aggregate.yml` aggiorna i feed ogni 30 minuti.
-
-## Roadmap
-
-1. **MVP attuale**: aggregatore per categorie, launcher piattaforme, notifiche in-app, PWA
-2. Account utente + sincronizzazione preferenze (backend serverless)
-3. Collegamento account personali via OAuth (YouTube, Reddit, ...) — feed personali
-4. Pubblicità nativa (tile sponsorizzate)
-5. App nativa Android con notifiche di sistema unificate (accesso notifiche)
+I contenuti appartengono alle rispettive testate e ai rispettivi autori. Carattere Archivo con licenza SIL Open Font 1.1.

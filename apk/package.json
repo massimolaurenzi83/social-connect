@@ -1,0 +1,19 @@
+{
+  "name": "social-connect-apk",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "costruisci": "node costruisci.mjs" },
+  "dependencies": {
+    "@aparajita/capacitor-biometric-auth": "11.0.0",
+    "@capacitor/android": "9.2.1",
+    "@capacitor/app": "9.0.3",
+    "@capacitor/browser": "9.0.3",
+    "@capacitor/core": "9.2.1",
+    "@capacitor/share": "9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1",
+    "sharp": "0.34.5"
+  }
+}

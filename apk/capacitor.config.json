@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.massimolaurenzi83.socialconnect",
+  "appName": "Social Connect",
+  "webDir": "www",
+  "backgroundColor": "#0d0f16",
+  "plugins": {
+    "SystemBars": { "style": "DARK", "insetsHandling": "css" }
+  }
+}

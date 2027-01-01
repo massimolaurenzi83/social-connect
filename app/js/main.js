@@ -5,7 +5,7 @@ import * as blocco from './blocco.js';
 import { cerca } from './commenti.js';
 import { indirizzoSegnalazione } from './contatti.js';
 import { basi, creaDati } from './dati.js';
-import { condividi, finestra, nativo } from './nativo.js';
+import { barre, condividi, finestra, nativo } from './nativo.js';
 import { componi, contieneParola, filtra, mescola, punteggio, testiDi, tipoDi } from './ordine.js';
 import { MAX_PAROLE, MAX_SALVATI, apri as apriPreferenze, azzera, salva as scriviPreferenze } from './stato.js';
 import { T, lingua } from './testi.js';
@@ -31,7 +31,14 @@ const trova = id => st.storie.find(s => s.id === id) ?? p.salvati.find(s => s.id
 function aspetto() {
   const i = p.impostazioni, t = i.aspetto === 0 ? (chiaro.matches ? 'light' : 'dark') : i.aspetto === 2 ? 'light' : 'dark';
   document.documentElement.dataset.theme = t; document.documentElement.lang = lingua;
-  A.style.setProperty('--z', [0.88, 1, 1.18][i.testo]);
+  A.style.setProperty('--z', [0.88, 1, 1.18][i.testo]); coloraBarre();
+}
+// Orario e batteria: chiari sulle foto del flusso, scuri sulle schermate chiare. Dove l'app non arriva ai bordi lo sfondo è sempre scuro.
+let aiBordi;
+function coloraBarre() {
+  if (!nativo()) return;
+  aiBordi ??= parseFloat(getComputedStyle($('bar')).paddingTop) > 17;
+  barre(!aiBordi || st.vista === 'flusso' || document.documentElement.dataset.theme === 'dark');
 }
 function tinta(id) { st.tinta = id; viste.colora($('dock'), id); viste.colora($('bar'), id); }
 
@@ -146,7 +153,7 @@ function vai(v, spingi = true) {
   st.vista = v;
   if (v !== 'flusso') { viste.colora($(v), st.tinta ?? 'tecnologia'); video.ferma(); RIEMPI[v](); }
   document.querySelectorAll('.view').forEach(e => e.classList.toggle('on', e.id === v));
-  $('bar').classList.toggle('on', v === 'flusso'); $('dock').innerHTML = viste.barra(v);
+  $('bar').classList.toggle('on', v === 'flusso'); $('dock').innerHTML = viste.barra(v); coloraBarre();
   if (v === 'flusso') { if (st.daRifare) { st.daRifare = false; flusso(); } else if (st.carta?.isConnected) { const c = st.carta; st.carta = null; attiva(c); } }
 }
 async function impostazioni(spingi = true) {
@@ -205,10 +212,13 @@ function blocca() {
   L.innerHTML = `<img src="icone/icona.svg" alt=""><b>${T('bloccata')}</b><button data-a="sblocca">${viste.ic('dito')}${T('sblocca')}</button><p role="alert"></p>`;
   L.classList.add('on'); L.querySelector('button').focus(); sblocca();
 }
-let verificando = false;
+// Ogni tocco su "Sblocca" apre una verifica nuova: una richiesta annullata non deve lasciare nessuno chiuso fuori.
+let tentativo = 0;
 async function sblocca() {
-  if (verificando) return; verificando = true;
-  const ok = await blocco.verifica(p.impostazioni.credenziale, T('sblocca')); verificando = false;
+  const questo = ++tentativo, m0 = $('lk').querySelector('p'); if (m0) m0.textContent = '';
+  const ok = await blocco.verifica(p.impostazioni.credenziale, T('sblocca'));
+  if (!ok && questo !== tentativo) return;
+  if (!$('lk').classList.contains('on')) return;
   if (!ok) { const m = $('lk').querySelector('p'); if (m) m.textContent = T('bloccoFallito'); return; }
   $('lk').classList.remove('on'); $('lk').innerHTML = '';
   const s = st.carta && trova(st.carta.dataset.id); if (s) avviaVideo(st.carta, s);
