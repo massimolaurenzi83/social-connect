@@ -2,7 +2,7 @@
 import { ARGOMENTI, SOTTO, argomento } from './argomenti.js';
 import { tipoDi } from './ordine.js';
 import { T, lingua } from './testi.js';
-import { esc, fa, sicuro } from './testo.js';
+import { esc, fa, perStile, sicuro, video as codiceVideo } from './testo.js';
 
 const D = {
   flusso: '<path d="M5 4h14v11H5zM8 19h8"/>', esplora: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>', segui: '<path d="M12 5v14M5 12h14"/>', salvati: '<path d="M7 4h10v16l-5-4-5 4z"/>',
@@ -14,22 +14,24 @@ export const ic = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">$
 const RETE = '<svg class="wv" viewBox="0 0 512 512" aria-hidden="true"><g fill="currentColor" stroke="currentColor" stroke-width="22" stroke-linecap="round"><path d="M256 264V96M256 264l148-102M256 264l136 128M256 264 120 392M256 264 108 162"/><g stroke="none"><circle cx="256" cy="264" r="70"/><circle cx="256" cy="96" r="40"/><circle cx="404" cy="162" r="46"/><circle cx="392" cy="392" r="50"/><circle cx="120" cy="392" r="46"/><circle cx="108" cy="162" r="50"/></g></g></svg>';
 
 export const nomeArgomento = a => lingua === 'it' ? a.nome : a.en;
-export const nomeSotto = s => SOTTO[s]?.[lingua === 'it' ? 0 : 1] ?? s;
+export const nomeSotto = s => SOTTO[s]?.[lingua === 'it' ? 0 : 1] ?? '';
 export const tinte = id => { const a = argomento(id); return `style="--c:${a.colore};--c2:${a.colore2};--on:${a.testo};--go:${a.testo === '#ffffff' ? '#000' : '#fff'}"`; };
 export const colora = (e, id) => { const a = argomento(id); e.style.setProperty('--c', a.colore); e.style.setProperty('--c2', a.colore2); e.style.setProperty('--on', a.testo); };
 
-const logoDi = p => p.rete ?? (p.tipo === 'video' ? 'youtube' : null);
+const RETI = new Set(['youtube', 'telegram', 'bluesky', 'mastodon']);
+const logoDi = p => RETI.has(p.rete) ? p.rete : p.tipo === 'video' ? 'youtube' : null;
+const numero = x => Math.max(0, Math.trunc(Number(x)) || 0);
 const segno = p => logoDi(p) ? `<img src="loghi/${logoDi(p)}.svg" alt="">` : `<i class="fi" aria-hidden="true">${esc((p.fonte || '?')[0].toUpperCase())}</i>`;
-const firma = (s, altre = true) => `<div class="by">${segno(s.principale)}<span>${esc(s.principale.fonte)}, ${fa(s.data, Date.now(), lingua)}${altre && s.fonti > 1 ? ` ${s.fonti === 2 ? T('fonteE1') : T('fonteE', { n: s.fonti - 1 })}` : ''}</span></div>`;
+const firma = (s, altre = true) => `<div class="by">${segno(s.principale)}<span>${esc(s.principale.fonte)}, ${fa(s.data, Date.now(), lingua)}${altre && numero(s.fonti) > 1 ? ` ${numero(s.fonti) === 2 ? T('fonteE1') : T('fonteE', { n: numero(s.fonti) - 1 })}` : ''}</span></div>`;
 const foto = (u, pigra = true) => `<img src="${esc(sicuro(u))}" alt="" referrerpolicy="no-referrer" decoding="async" ${pigra ? 'loading="lazy"' : ''}>`;
 const parole = t => esc(t).split(/\s+/).map((x, i) => `<span style="--i:${Math.min(i, 16)}">${x}</span>`).join(' ');
 const corpo = t => t.length < 50 ? 42 : t.length < 80 ? 35 : t.length < 120 ? 30 : 25;
 
 export function carta(x, n, salvate) {
   if (x.tipo !== 'storia') return avvisoFlusso(x);
-  const { s } = x, tipo = tipoDi(s), pieno = !s.video && !s.foto, copertina = esc(sicuro(s.foto?.url ?? (s.video ? `https://i.ytimg.com/vi/${s.video.youtube}/hqdefault.jpg` : '')));
+  const { s } = x, tipo = tipoDi(s), pieno = !s.video && !s.foto, fonti = numero(s.fonti), copertina = perStile(s.foto?.url ?? (s.video ? `https://i.ytimg.com/vi/${codiceVideo(s.video.youtube)}/hqdefault.jpg` : ''));
   const sopra = tipo === 'video' ? `<div class="bl" style="background-image:url('${copertina}')"></div><div class="vd" style="background-image:url('${copertina}')"></div>` : s.foto ? `<div class="ph">${foto(s.foto.url, n > 1)}</div>` : '';
-  return `<article class="k ${pieno ? `testo ${tipo}` : tipo === 'video' ? `vid ${s.video.breve ? 'alto' : ''}` : ''}" data-id="${esc(s.id)}" ${tinte(s.argomento)}>${sopra}<div class="co">${pieno ? RETE : ''}${s.fonti > 1 ? `<button class="fo" data-a="apri">${ic('fonti')}${T('fontiN', { n: s.fonti })}</button>` : ''}<h2 style="--f:${corpo(s.titolo)}px">${parole(s.titolo)}</h2>${pieno && s.estratto ? `<p>${esc(s.estratto)}</p>` : ''}${firma(s, false)}<div class="ac"><button class="go" data-a="apri">${tipo === 'video' ? T('guarda') : tipo === 'post' ? T('leggiPost') : T('leggi')}</button>${tipo === 'video' ? `<button data-a="audio" aria-label="${T('audio')}">${ic('muto')}</button>` : ''}<button class="sv ${salvate.has(s.id) ? 'on' : ''}" data-a="salva" aria-label="${T('salva')}" aria-pressed="${salvate.has(s.id)}">${ic('salvati')}</button><button data-a="condividi" aria-label="${T('condividi')}">${ic('condividi')}</button></div></div></article>`;
+  return `<article class="k ${pieno ? `testo ${tipo}` : tipo === 'video' ? `vid ${s.video.breve ? 'alto' : ''}` : ''}" data-id="${esc(s.id)}" ${tinte(s.argomento)}>${sopra}<div class="co">${pieno ? RETE : ''}${fonti > 1 ? `<button class="fo" data-a="apri">${ic('fonti')}${T('fontiN', { n: fonti })}</button>` : ''}<h2 style="--f:${corpo(s.titolo)}px">${parole(s.titolo)}</h2>${pieno && s.estratto ? `<p>${esc(s.estratto)}</p>` : ''}${firma(s, false)}<div class="ac"><button class="go" data-a="apri">${tipo === 'video' ? T('guarda') : tipo === 'post' ? T('leggiPost') : T('leggi')}</button>${tipo === 'video' ? `<button data-a="audio" aria-label="${T('audio')}">${ic('muto')}</button>` : ''}<button class="sv ${salvate.has(s.id) ? 'on' : ''}" data-a="salva" aria-label="${T('salva')}" aria-pressed="${salvate.has(s.id)}">${ic('salvati')}</button><button data-a="condividi" aria-label="${T('condividi')}">${ic('condividi')}</button></div></div></article>`;
 }
 function avvisoFlusso(x) {
   const v = { pari: ['tecnologia', T('pariTitolo'), T('pariTesto'), `<button class="go" data-a="avanti">${T('pariNuove')}</button>`], invito: ['scienza', T('invitoTitolo'), T('invitoTesto'), `<button class="go" data-a="scegli">${T('invitoSi')}</button><button data-a="invito-no" style="width:auto;padding:0 16px">${T('invitoNo')}</button>`], vuoto: ['tecnologia', T('vuotoTitolo'), x.testo ?? T('vuotoTesto'), `<button class="go" data-a="scegli">${T('invitoSi')}</button>`] }[x.tipo];
@@ -66,10 +68,10 @@ const altro = a => { const dentro = `<span class="lo">${segno(a)}</span><span>${
 
 export function scheda(s, { vicine, salvata, lettore }) {
   const a = argomento(s.argomento), tipo = tipoDi(s), indirizzo = esc(sicuro(s.principale.articolo ?? s.principale.url));
-  const sopra = s.video ? `<div class="vs" id="vs" style="background-image:url('${esc(sicuro(s.foto?.url ?? ''))}')"></div>` : `<div class="vs" id="vs" hidden></div>`;
+  const sopra = s.video ? `<div class="vs" id="vs" style="background-image:url('${perStile(s.foto?.url ?? '')}')"></div>` : `<div class="vs" id="vs" hidden></div>`;
   return `<div class="x"><span class="tag">${nomeArgomento(a)}</span><div><button class="sq sv ${salvata ? 'on' : ''}" data-a="salva-scheda" aria-label="${T('salva')}" aria-pressed="${salvata}">${ic('salvati')}</button><button class="sq" data-a="condividi-scheda" aria-label="${T('condividi')}">${ic('condividi')}</button><button class="sq chiudi" data-a="chiudi" aria-label="${T('chiudi')}">${ic('x')}</button></div></div>${sopra}<h2>${esc(s.titolo)}</h2>${firma(s)}${s.estratto ? `<p class="tx">${esc(s.estratto)}</p>` : ''}<p class="nota" hidden>${T('nota')}</p><a class="cta" ${s.video && lettore ? 'hidden' : ''} href="${indirizzo}" target="_blank" rel="noopener">${tipo === 'video' ? T('apriVideo') : tipo === 'post' && !s.principale.articolo ? T('apriPost') : T('apriArticolo')}</a>${s.altri.length ? `<div class="g"><h3>${T('altri')}</h3>${s.altri.map(altro).join('')}</div>` : ''}<div id="talk"></div>${vicine.length ? `<h3>${T('ancora', { a: nomeArgomento(a) })}</h3>${vicine.map(riga).join('')}` : ''}<div class="fine"><button data-a="nascondi-storia">${T('nascondiStoria')}</button><button data-a="segnala" data-u="${indirizzo}">${T('segnala')}</button></div>`;
 }
-export const commenti = l => !l.length ? '' : `<h3>${T('persone')}</h3>` + l.map(p => { const u = `https://bsky.app/profile/${encodeURIComponent(p.author.handle)}/post/${encodeURIComponent(p.uri.split('/').pop())}`; return `<div class="cm">${p.author.avatar ? foto(p.author.avatar) : '<i></i>'}<div><b>${esc(p.author.displayName || p.author.handle)}</b>${esc(String(p.record.text).replace(/https?:\S+/g, '').trim().slice(0, 190))}<small>Bluesky, ${fa(p.record.createdAt, Date.now(), lingua)}, ${T('miPiace', { n: p.likeCount })}</small><div class="az"><button data-a="segnala" data-u="${esc(u)}" data-h="${esc(p.author.handle)}">${T('segnala')}</button><button data-a="nascondi-persona" data-h="${esc(p.author.handle)}">${T('nascondiPersona')}</button></div></div></div>`; }).join('');
+export const commenti = l => !l.length ? '' : `<h3>${T('persone')}</h3>` + l.map(p => { const u = `https://bsky.app/profile/${encodeURIComponent(p.author.handle)}/post/${encodeURIComponent(p.uri.split('/').pop())}`; return `<div class="cm">${p.author.avatar ? foto(p.author.avatar) : '<i></i>'}<div><b>${esc(p.author.displayName || p.author.handle)}</b>${esc(String(p.record.text).replace(/https?:\S+/g, '').trim().slice(0, 190))}<small>Bluesky, ${fa(p.record.createdAt, Date.now(), lingua)}, ${T('miPiace', { n: numero(p.likeCount) })}</small><div class="az"><button data-a="segnala" data-u="${esc(u)}" data-h="${esc(p.author.handle)}">${T('segnala')}</button><button data-a="nascondi-persona" data-h="${esc(p.author.handle)}">${T('nascondiPersona')}</button></div></div></div>`; }).join('');
 
 const scelta = (id, voci, attiva, ferme = []) => `<div class="sg" data-g="${id}">${voci.map((v, n) => `<button class="${n === attiva ? 'on' : ''}" aria-pressed="${n === attiva}" ${ferme.includes(n) ? 'disabled' : ''}>${v}</button>`).join('')}</div>`;
 export function impostazioni(i, { nativa, impronta }) {

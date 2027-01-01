@@ -3,6 +3,8 @@ export const esc = s => String(s ?? '').replace(/[&<>"'`]/g, c => `&#${c.charCod
 export function sicuro(url) {
   try { const u = new URL(String(url).replace(/^http:/, 'https:')); return u.protocol === 'https:' ? u.href : ''; } catch { return ''; }
 }
+// Dentro url('...') di uno stile anche apici e parentesi vanno chiusi.
+export const perStile = url => esc(sicuro(url).replace(/['()\\]/g, c => '%' + c.charCodeAt(0).toString(16)));
 export const video = id => /^[\w-]{11}$/.test(id ?? '') ? id : null;
 export const piatto = t => String(t ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
