@@ -1,19 +1,7 @@
 {
   "category": "motori",
-  "updated": "2026-12-31T23:27:38.7931634Z",
+  "updated": "2027-01-01T03:57:54.7850362Z",
   "items": [
-    {
-      "id": "insideevs:4ada5863c83b",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Questo enorme camion elettrico può sostituire la batteria in sei minuti",
-      "url": "https://insideevs.it/news/820491/camion-elettrico-battery-swap/",
-      "image": "https://cdn.motor1.com/images/mgl/6ZOg1E/s3/xcmg-znk95-autonomous-electric-mining-truck.jpg",
-      "summary": "Non meno di 300 di questi autocarri a cassone ribaltabile autonomi trasportano carbone nella miniera a cielo aperto di Yimin in Mongolia Interna",
-      "date": "2026-12-31T16:00:00.0000000Z"
-    },
     {
       "id": "motor1:28bccbb57f39",
       "sourceId": "motor1",
@@ -61,18 +49,6 @@
       "image": "https://cdn.motor1.com/images/mgl/2N4ppB/s3/renault-bridger-concept.jpg",
       "summary": "Secondo Autocar, il marchio valuta elettriche con generatore a benzina per i modelli più grandi e percorrenze oltre 1.000 km",
       "date": "2026-12-31T14:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:1a201256a255",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "BYD vuole conquistare gli USA e lancia un messaggio a Donald Trump",
-      "url": "https://insideevs.it/news/820503/byd-punta-al-mercato-americano/",
-      "image": "https://cdn.motor1.com/images/mgl/zxJ4Xq/s3/byd-shark-hero.jpg",
-      "summary": "BYD vuole conquistare gli USA e lancia un messaggio a Donald Trump",
-      "date": "2026-12-31T13:00:00.0000000Z"
     },
     {
       "id": "hdmotori:9c1a78d3aa44",
@@ -159,18 +135,6 @@
       "date": "2026-12-31T08:00:12.0000000Z"
     },
     {
-      "id": "insideevs:cc06c392eb8a",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Stellantis lascia StarPlus Energy, Samsung SDI si prende le batterie di Kokomo",
-      "url": "https://insideevs.it/news/820430/stellantis-starplus-energy-cessione/",
-      "image": "https://cdn.motor1.com/images/mgl/L36KwR/s3/stellantis-cede-a-samsung-le-batterie-di-star-plus-energy.jpg",
-      "summary": "La joint venture per le batterie di Kokomo passa sotto controllo Samsung SDI, mentre Stellantis punta su maggiore flessibilità",
-      "date": "2026-12-31T08:00:00.0000000Z"
-    },
-    {
       "id": "motor1:b9dd3d4381f2",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -180,6 +144,18 @@
       "url": "https://it.motor1.com/features/820345/sale-stradale-corrosione-auto-controlli/",
       "image": "https://cdn.motor1.com/images/mgl/vx7XQv/s3/sale-inverno-danni-auto.jpg",
       "summary": "Il cloruro di sodio raggiunge sottoscocca e passaruota e accelera la corrosione di acciaio e alluminio se resta a lungo sull’auto",
+      "date": "2026-12-31T08:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:cc06c392eb8a",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Stellantis lascia StarPlus Energy, Samsung SDI si prende le batterie di Kokomo",
+      "url": "https://insideevs.it/news/820430/stellantis-starplus-energy-cessione/",
+      "image": "https://cdn.motor1.com/images/mgl/L36KwR/s3/stellantis-cede-a-samsung-le-batterie-di-star-plus-energy.jpg",
+      "summary": "La joint venture per le batterie di Kokomo passa sotto controllo Samsung SDI, mentre Stellantis punta su maggiore flessibilità",
       "date": "2026-12-31T08:00:00.0000000Z"
     },
     {
@@ -351,18 +327,6 @@
       "date": "2026-12-30T15:00:44.0000000Z"
     },
     {
-      "id": "motor1:05bb7ed2849e",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Cosa rende questa Bugatti Mistral più unica che mai?",
-      "url": "https://it.motor1.com/news/820341/bugatti-mistral-royale-modello-1930er/",
-      "image": "https://cdn.motor1.com/images/mgl/W8blzg/s3/bugatti-w16-mistral-royale---hommage-an-den-type-41-royale.jpg",
-      "summary": "Ispirata alla Type 41 del 1926, questa Mistral celebra i 100 anni della Royale con colori e dettagli esclusivi",
-      "date": "2026-12-30T14:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:b2b046e5c72c",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -372,6 +336,18 @@
       "url": "https://insideevs.it/news/820409/byd-ricarica-colonnine-cina/",
       "image": "https://cdn.motor1.com/images/mgl/wlkxo6/s3/byd-flash-chargers-in-freezing-cold.jpg",
       "summary": "In Cina la rete Flash Charging cresce oltre gli obiettivi: fino a 1.500 kW e ricariche dal 10 al 97% in nove minuti",
+      "date": "2026-12-30T14:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:05bb7ed2849e",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Cosa rende questa Bugatti Mistral più unica che mai?",
+      "url": "https://it.motor1.com/news/820341/bugatti-mistral-royale-modello-1930er/",
+      "image": "https://cdn.motor1.com/images/mgl/W8blzg/s3/bugatti-w16-mistral-royale---hommage-an-den-type-41-royale.jpg",
+      "summary": "Ispirata alla Type 41 del 1926, questa Mistral celebra i 100 anni della Royale con colori e dettagli esclusivi",
       "date": "2026-12-30T14:00:00.0000000Z"
     },
     {
@@ -529,6 +505,30 @@
       "image": "https://cdn.motor1.com/images/mgl/AkOYN2/s3/byd-god-s-eye-in-europe.jpg",
       "summary": "In Cina arriva la navigazione assistita in città per God’s Eye C: aggiornamento a distanza e nessun abbonamento",
       "date": "2026-12-29T15:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:1b55528de1a6",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Quanta autonomia ha l'auto a energia solare?",
+      "url": "https://insideevs.it/news/820296/aptera-auto-solare-autonomia-test/",
+      "image": "https://cdn.motor1.com/images/mgl/eoWkBN/s3/aptera-tg-drive.jpg",
+      "summary": "Un viaggio in California mostra il contributo reale dei pannelli solari sull'Aptera: 2,5 kWh raccolti e circa 40 km di autonomia teorica",
+      "date": "2026-12-29T13:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:366b2a7030a3",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "9 cose più 1 da sapere  prima di comprare un’auto elettrica nel 2027",
+      "url": "https://insideevs.it/features/820295/auto-elettrica-2027-guida/",
+      "image": "https://cdn.motor1.com/images/mgl/vx7XwQ/s3/9-cose-piu-1-da-sapere-sull-auto-elettrica-2027.jpg",
+      "summary": "Modelli in arrivo, bonus rimasti, bollo e ricarica. Le cose da controllare prima di scegliere un’elettrica, con il consiglio finale",
+      "date": "2026-12-29T11:00:00.0000000Z"
     }
   ]
 }
