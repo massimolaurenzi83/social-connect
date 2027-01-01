@@ -1,7 +1,20 @@
 {
   "category": "scienza",
-  "updated": "2027-01-01T12:27:36.3157176Z",
+  "updated": "2027-01-01T20:19:36.3847897Z",
   "items": [
+    {
+      "id": "curiuss:iK9vJaiWOmM",
+      "sourceId": "curiuss",
+      "source": "CURIUSS",
+      "platform": "youtube",
+      "category": "scienza",
+      "title": "La carica dei 101 Aneddoti - CURIUSS",
+      "url": "https://www.youtube.com/watch?v=iK9vJaiWOmM",
+      "image": "https://i.ytimg.com/vi/iK9vJaiWOmM/hqdefault.jpg",
+      "summary": "",
+      "videoId": "iK9vJaiWOmM",
+      "date": "2027-01-01T16:00:11.0000000Z"
+    },
     {
       "id": "focus:a59dd0e0ca59",
       "sourceId": "focus",
@@ -588,19 +601,6 @@
       "summary": "",
       "videoId": "PjoHsNNhkjc",
       "date": "2026-10-29T19:00:24.0000000Z"
-    },
-    {
-      "id": "curiuss:e8p5tg55yDE",
-      "sourceId": "curiuss",
-      "source": "CURIUSS",
-      "platform": "youtube",
-      "category": "scienza",
-      "title": "Big Bang (serie completa) - CURIUSS",
-      "url": "https://www.youtube.com/watch?v=e8p5tg55yDE",
-      "image": "https://i.ytimg.com/vi/e8p5tg55yDE/hqdefault.jpg",
-      "summary": "",
-      "videoId": "e8p5tg55yDE",
-      "date": "2026-10-08T19:00:00.0000000Z"
     }
   ]
 }
