@@ -1,7 +1,43 @@
 {
   "category": "motori",
-  "updated": "2027-01-02T01:22:05.6286015Z",
+  "updated": "2027-01-02T07:59:11.7466875Z",
   "items": [
+    {
+      "id": "hdmotori:528289642e87",
+      "sourceId": "hdmotori",
+      "source": "HDmotori",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Horacio Pagani bloccato nella neve con la sua Ferrari da oltre 2 milioni di euro",
+      "url": "https://www.hdmotori.it/horacio-pagani-bloccato-neve-ferrari-275-gtb/",
+      "image": null,
+      "summary": "Disavventura a St. Moritz per Horacio Pagani, rimasto bloccato nella neve con la Ferrari 275 GTB/4 che debuttò al Salone di Parigi del 1966 The post Horacio Pagani bloccato nella neve con la sua Ferrari da oltre 2 mil...",
+      "date": "2027-01-02T07:30:27.0000000Z"
+    },
+    {
+      "id": "motor1:c0930d8af8cc",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "La Subaru del 1987 con le telecamere al posto degli specchi",
+      "url": "https://it.motor1.com/news/816666/subaru-f-624-estremo-storia-concept/",
+      "image": "https://cdn.motor1.com/images/mgl/ko8gKB/s3/subaru-f-624-estremo-concept-1987.jpg",
+      "summary": "Il concept F-624 Estremo immagina una berlina con schermi, accesso senza chiave e quattro ruote sterzanti, spinta da un boxer biturbo",
+      "date": "2027-01-02T06:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:896398d7a889",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "CATL porta le sue batterie agli ioni di sodio in Europa con la francese Entech",
+      "url": "https://insideevs.it/news/820496/catl-batterie-ioni-sodio-europa/",
+      "image": "https://cdn.motor1.com/images/mgl/mMYmeo/s3/catl-firma-accordo-per-batterie-ioni-sodio-in-europa.jpg",
+      "summary": "Il colosso cinese firma un accordo per la distribuzione dei nuovi accumulatori nel Vecchio Continente. Si parte dalla Francia",
+      "date": "2027-01-02T06:00:00.0000000Z"
+    },
     {
       "id": "motor1:eadde6fc663e",
       "sourceId": "motor1",
@@ -171,18 +207,6 @@
       "date": "2027-01-01T10:00:04.0000000Z"
     },
     {
-      "id": "motor1:a61809f56918",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Perché le migliori supercar del mondo sono realizzate in fibra di carbonio",
-      "url": "https://it.motor1.com/news/820311/perche-supercar-usano-telaio-monoscocca/",
-      "image": "https://cdn.motor1.com/images/mgl/Rq6g0r/s3/02-2023-09-06_bolide_bxp_rolling_chassis_shots_nurburgring_0002.jpeg.jpg",
-      "summary": "Dalla fibra di carbonio alla rigidità torsionale, ecco perché il telaio monoscocca è fondamentale per le supercar moderne",
-      "date": "2027-01-01T10:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:db79e638d195",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -192,6 +216,18 @@
       "url": "https://insideevs.it/news/820487/durata-batterie-auto-elettriche/",
       "image": "https://cdn.motor1.com/images/mgl/AkOYjW/s3/le-auto-elettriche-usate-nascondono-una-sorpresa-le-batterie-durano-di-piu.jpg",
       "summary": "Secondo Carly, quasi 9 elettriche su 10 mantengono oltre il 90% di salute della batteria. Ma le più anziane richiedono attenzione",
+      "date": "2027-01-01T10:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:a61809f56918",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Perché le migliori supercar del mondo sono realizzate in fibra di carbonio",
+      "url": "https://it.motor1.com/news/820311/perche-supercar-usano-telaio-monoscocca/",
+      "image": "https://cdn.motor1.com/images/mgl/Rq6g0r/s3/02-2023-09-06_bolide_bxp_rolling_chassis_shots_nurburgring_0002.jpeg.jpg",
+      "summary": "Dalla fibra di carbonio alla rigidità torsionale, ecco perché il telaio monoscocca è fondamentale per le supercar moderne",
       "date": "2027-01-01T10:00:00.0000000Z"
     },
     {
@@ -243,18 +279,6 @@
       "date": "2027-01-01T08:00:00.0000000Z"
     },
     {
-      "id": "insideevs:ee57ebad710a",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Qual è la velocità massima del Tesla Cybercab?",
-      "url": "https://insideevs.it/news/820489/tesla-cybercab-velocita-massima-limitata-tempo/",
-      "image": "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg",
-      "summary": "Secondo lo YouTuber Marques Brownlee l'auto a guida autonoma di Tesla tocca gli 80 km/h",
-      "date": "2027-01-01T06:00:00.0000000Z"
-    },
-    {
       "id": "motor1:fb6fbd2a639f",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -267,16 +291,16 @@
       "date": "2027-01-01T06:00:00.0000000Z"
     },
     {
-      "id": "insideevs:4ada5863c83b",
+      "id": "insideevs:ee57ebad710a",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
       "platform": "rss",
       "category": "motori",
-      "title": "Questo enorme camion elettrico può sostituire la batteria in sei minuti",
-      "url": "https://insideevs.it/news/820491/camion-elettrico-battery-swap/",
-      "image": "https://cdn.motor1.com/images/mgl/6ZOg1E/s3/xcmg-znk95-autonomous-electric-mining-truck.jpg",
-      "summary": "Non meno di 300 di questi autocarri a cassone ribaltabile autonomi trasportano carbone nella miniera a cielo aperto di Yimin in Mongolia Interna",
-      "date": "2026-12-31T16:00:00.0000000Z"
+      "title": "Qual è la velocità massima del Tesla Cybercab?",
+      "url": "https://insideevs.it/news/820489/tesla-cybercab-velocita-massima-limitata-tempo/",
+      "image": "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg",
+      "summary": "Secondo lo YouTuber Marques Brownlee l'auto a guida autonoma di Tesla tocca gli 80 km/h",
+      "date": "2027-01-01T06:00:00.0000000Z"
     },
     {
       "id": "motor1:28bccbb57f39",
@@ -288,6 +312,18 @@
       "url": "https://it.motor1.com/features/820329/gomme-4-stagioni-inverno-michelin-scelta/",
       "image": "https://cdn.motor1.com/images/mgl/y21qQ7/s3/michelin-crossclimate-3.jpg",
       "summary": "Clima, percorrenze e abitudini di guida: ecco perché sul mio SUV ibrido ho montato delle all season al posto delle classiche invernali",
+      "date": "2026-12-31T16:00:00.0000000Z"
+    },
+    {
+      "id": "insideevs:4ada5863c83b",
+      "sourceId": "insideevs",
+      "source": "InsideEVs Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Questo enorme camion elettrico può sostituire la batteria in sei minuti",
+      "url": "https://insideevs.it/news/820491/camion-elettrico-battery-swap/",
+      "image": "https://cdn.motor1.com/images/mgl/6ZOg1E/s3/xcmg-znk95-autonomous-electric-mining-truck.jpg",
+      "summary": "Non meno di 300 di questi autocarri a cassone ribaltabile autonomi trasportano carbone nella miniera a cielo aperto di Yimin in Mongolia Interna",
       "date": "2026-12-31T16:00:00.0000000Z"
     },
     {
@@ -339,18 +375,6 @@
       "date": "2026-12-31T13:00:00.0000000Z"
     },
     {
-      "id": "hdmotori:9c1a78d3aa44",
-      "sourceId": "hdmotori",
-      "source": "HDmotori",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Mercedes 300 SL con cui correva Stirling Moss può diventare la più costosa di sempre",
-      "url": "https://www.hdmotori.it/mercedes-300-sl-stirling-mosso-costo/",
-      "image": null,
-      "summary": "All'asta a Parigi la Mercedes 300 SL Sportabteilung con cui Stirling Moss arrivò secondo al Tour de France del 1956. La stima raggiunge i 10 milioni di euro The post La Mercedes 300 SL con cui correva Stirling Moss pu...",
-      "date": "2026-12-31T12:00:58.0000000Z"
-    },
-    {
       "id": "motor1:435259288ce2",
       "sourceId": "motor1",
       "source": "Motor1 Italia",
@@ -373,18 +397,6 @@
       "image": null,
       "summary": "Citroen Saxo, la nonnina delle auto elettriche moderne, ha compiuto 30 anni. Fu lanciata nel 1996 nello scetticismo… L'articolo Citroen Saxo, una nonnina elettrica, compie 30 anni proviene da Vaielettrico .",
       "date": "2026-12-31T10:04:15.0000000Z"
-    },
-    {
-      "id": "motor1:273307662de3",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Il papà della Bugatti Tourbillon ha una Veyron davvero speciale",
-      "url": "https://it.motor1.com/news/820417/bugatti-veyron-frank-heyl-personalizzata/",
-      "image": "https://cdn.motor1.com/images/mgl/YAbn6W/s3/frank-heyl-custom-bugatti-veyron.jpg",
-      "summary": "Frank Heyl mostra su Instagram la sua Veyron “Le Directeur”, con carrozzeria verde, interni esclusivi e schizzi sul tetto",
-      "date": "2026-12-31T10:00:00.0000000Z"
     },
     {
       "id": "insideevs:cc06c392eb8a",
@@ -517,18 +529,6 @@
       "image": "https://cdn.motor1.com/images/mgl/YAqewj/s3/opel-corsa-electric-gs-2025-im-test.jpg",
       "summary": "Dalla nuova Start alla GSE con differenziale autobloccante: quanto costa e cosa offre la compatta elettrica di Opel",
       "date": "2026-12-30T11:00:00.0000000Z"
-    },
-    {
-      "id": "insideevs:66e0f39f0873",
-      "sourceId": "insideevs",
-      "source": "InsideEVs Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "L'importante indagine sulle maniglie Tesla si sta allargando",
-      "url": "https://insideevs.it/news/820404/tesla-indagine-maniglie-portiere-modelli/",
-      "image": "https://cdn.motor1.com/images/mgl/Kb7M2G/s3/the-retractable-door-handles-of-the-tesla-model-s.jpg",
-      "summary": "L'analisi ingegneristica della NHTSA ora copre cinque modelli Tesla, concentrandosi su maniglie elettroniche che possono guastarsi dopo una perdita di potenza a 12 volt",
-      "date": "2026-12-30T08:30:00.0000000Z"
     }
   ]
 }
