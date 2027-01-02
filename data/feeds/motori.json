@@ -1,7 +1,19 @@
 {
   "category": "motori",
-  "updated": "2027-01-01T20:19:36.3720553Z",
+  "updated": "2027-01-02T01:22:05.6286015Z",
   "items": [
+    {
+      "id": "motor1:eadde6fc663e",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Lancia Gamma (2027), perché comprarla e perché no",
+      "url": "https://it.motor1.com/reviews/819548/lancia-gamma-perche-comprarla-video/",
+      "image": "https://cdn.motor1.com/images/mgl/0epA93/s3/o6ow79w36gm.jpg",
+      "summary": "Personalità e abitacolo curato, però l'infotainment è datato e il piano black fa riflessi",
+      "date": "2027-01-02T00:00:00.0000000Z"
+    },
     {
       "id": "vaielettrico:67655fd32c56",
       "sourceId": "vaielettrico",
@@ -231,18 +243,6 @@
       "date": "2027-01-01T08:00:00.0000000Z"
     },
     {
-      "id": "motor1:fb6fbd2a639f",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "Design auto 2026: le idee che hanno convinto le giurie",
-      "url": "https://it.motor1.com/news/820078/design-auto-premi-2026/",
-      "image": "https://cdn.motor1.com/images/mgl/3WB86p/s3/premi-design-auto-2026.jpg",
-      "summary": "Dalla Mazda6e all'Audi Concept C, vi racconto che cosa hanno premiato le giurie internazionali e perché hanno scelto auto così diverse",
-      "date": "2027-01-01T06:00:00.0000000Z"
-    },
-    {
       "id": "insideevs:ee57ebad710a",
       "sourceId": "insideevs",
       "source": "InsideEVs Italia",
@@ -252,6 +252,18 @@
       "url": "https://insideevs.it/news/820489/tesla-cybercab-velocita-massima-limitata-tempo/",
       "image": "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg",
       "summary": "Secondo lo YouTuber Marques Brownlee l'auto a guida autonoma di Tesla tocca gli 80 km/h",
+      "date": "2027-01-01T06:00:00.0000000Z"
+    },
+    {
+      "id": "motor1:fb6fbd2a639f",
+      "sourceId": "motor1",
+      "source": "Motor1 Italia",
+      "platform": "rss",
+      "category": "motori",
+      "title": "Design auto 2026: le idee che hanno convinto le giurie",
+      "url": "https://it.motor1.com/news/820078/design-auto-premi-2026/",
+      "image": "https://cdn.motor1.com/images/mgl/3WB86p/s3/premi-design-auto-2026.jpg",
+      "summary": "Dalla Mazda6e all'Audi Concept C, vi racconto che cosa hanno premiato le giurie internazionali e perché hanno scelto auto così diverse",
       "date": "2027-01-01T06:00:00.0000000Z"
     },
     {
@@ -373,18 +385,6 @@
       "image": "https://cdn.motor1.com/images/mgl/YAbn6W/s3/frank-heyl-custom-bugatti-veyron.jpg",
       "summary": "Frank Heyl mostra su Instagram la sua Veyron “Le Directeur”, con carrozzeria verde, interni esclusivi e schizzi sul tetto",
       "date": "2026-12-31T10:00:00.0000000Z"
-    },
-    {
-      "id": "motor1:130db9e9b975",
-      "sourceId": "motor1",
-      "source": "Motor1 Italia",
-      "platform": "rss",
-      "category": "motori",
-      "title": "La Celica da rally debutta a Tokyo insieme a Yaris e Corolla GR!",
-      "url": "https://it.motor1.com/news/820463/toyota-celica-rally-debutto-tokyo-2027/",
-      "image": "https://cdn.motor1.com/images/mgl/9mWwjp/s3/toyota-al-salone-di-tokyo.jpg",
-      "summary": "La nuova Celica Rally1 sarà la protagonista dello stand giapponese, insieme alle edizioni speciali di GR Yaris e GR Corolla",
-      "date": "2026-12-31T09:00:00.0000000Z"
     },
     {
       "id": "insideevs:cc06c392eb8a",
